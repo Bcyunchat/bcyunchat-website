@@ -1,0 +1,618 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+@font-face { font-family: 'Haskoy'; src: url('../../../_nuxt/Haskoy-Regular.DOSYiNbJ.woff2') format('woff2'); font-weight: 400; }
+@font-face { font-family: 'Haskoy'; src: url('../../../_nuxt/Haskoy-Medium.Dwq4AwOr.woff2') format('woff2'); font-weight: 500; }
+@font-face { font-family: 'Haskoy'; src: url('../../../_nuxt/Haskoy-SemiBold.lXw-4p4_.woff2') format('woff2'); font-weight: 600; }
+@font-face { font-family: 'Haskoy'; src: url('../../../_nuxt/Haskoy-Light.CVyuZxxZ.woff2') format('woff2'); font-weight: 300; }
+body { font-family: 'Haskoy', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
+</style>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="initial-scale=1">
+    <meta name= "turbolinks-cache-control" content= "no-cache">
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    
+    <script src="https://d3smg0hrzo6i7w.cloudfront.net/vite/assets/portal-BcTZYISb.js" crossorigin="anonymous" type="module"></script><link rel="modulepreload" href="https://d3smg0hrzo6i7w.cloudfront.net/vite/assets/_commonjsHelpers-BosuxZz1.js" as="script" crossorigin="anonymous">
+<link rel="modulepreload" href="https://d3smg0hrzo6i7w.cloudfront.net/vite/assets/_plugin-vue_export-helper-Ct0-attb.js" as="script" crossorigin="anonymous">
+<link rel="modulepreload" href="https://d3smg0hrzo6i7w.cloudfront.net/vite/assets/vue-dompurify-html-B9EYdvnm.js" as="script" crossorigin="anonymous">
+<link rel="modulepreload" href="https://d3smg0hrzo6i7w.cloudfront.net/vite/assets/module-Cu2JgH9m.js" as="script" crossorigin="anonymous">
+<link rel="modulepreload" href="https://d3smg0hrzo6i7w.cloudfront.net/vite/assets/utils.esm-CRXih5GK.js" as="script" crossorigin="anonymous">
+<link rel="modulepreload" href="https://d3smg0hrzo6i7w.cloudfront.net/vite/assets/useKeyboardNavigableList-D8YsYd7t.js" as="script" crossorigin="anonymous">
+<link rel="modulepreload" href="https://d3smg0hrzo6i7w.cloudfront.net/vite/assets/colorHelper-DkkSNPxc.js" as="script" crossorigin="anonymous">
+<link rel="modulepreload" href="https://d3smg0hrzo6i7w.cloudfront.net/vite/assets/Icon-2QukDJBp.js" as="script" crossorigin="anonymous"><link rel="stylesheet" href="https://d3smg0hrzo6i7w.cloudfront.net/vite/assets/portal-CaFWQ8AG.css" media="screen" />
+    <style>
+      .appearance-menu[data-current-theme="system"] .check-mark-icon:is(.light-theme, .dark-theme),
+      .appearance-menu[data-current-theme="dark"] .check-mark-icon:is(.light-theme, .system-theme),
+      .appearance-menu[data-current-theme="light"] .check-mark-icon:is(.dark-theme, .system-theme) {
+        display: none;
+      }
+    </style>
+    <meta name="csrf-param" content="authenticity_token" />
+<meta name="csrf-token" content="Tiyx895kI-Yy0zfPO0UGRGwQvlvjPzj6xfK24Lkr0yAVzL27-l3po6ss0oGRz7aj6rtFgNvbgx87XT8Ou4yh4g" />
+        <title>Lesson 3 (a): Mastering core features | User Guide | Chatwoot</title>
+    <meta name="title" content="Lesson 3A: Mastering core features – Chatwoot 101">
+    <meta property="og:title" content="Lesson 3A: Mastering core features – Chatwoot 101">
+    <meta name="twitter:title" content="Lesson 3A: Mastering core features – Chatwoot 101">
+    <meta name="description" content="The first part of the third lesson explains the core features of Chatwoot. How to find and use them effectively for smooth customer communication.">
+    <meta property="og:description" content="The first part of the third lesson explains the core features of Chatwoot. How to find and use them effectively for smooth customer communication.">
+    <meta name="twitter:description" content="The first part of the third lesson explains the core features of Chatwoot. How to find and use them effectively for smooth customer communication.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="og:image" content="https://gen-img-cdn.chatwoot.com/og?clientRef=cw-content&title=Lesson+3+%28a%29%3A+Mastering+core+features&portalName=User+Guide+%7C+Chatwoot">
+    <meta property="og:image" content="https://gen-img-cdn.chatwoot.com/og?clientRef=cw-content&title=Lesson+3+%28a%29%3A+Mastering+core+features&portalName=User+Guide+%7C+Chatwoot">
+    <meta name="twitter:image" content="https://gen-img-cdn.chatwoot.com/og?clientRef=cw-content&title=Lesson+3+%28a%29%3A+Mastering+core+features&portalName=User+Guide+%7C+Chatwoot">
+
+    
+      <link rel="icon" href="/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBNEVwb0E9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--947d794f0cacca7844edffb4faf94798049ed9cb/square.png">
+
+
+    <script>
+      if (localStorage.theme === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+        // we can use document.body here but that would mean pushing this script inside the body
+        // since the body is not created yet. This is done to avoid FOUC, at a tiny cost of Time to Interactive
+        document.documentElement.classList.add('dark')
+      } else {
+        document.documentElement.classList.remove('dark')
+        document.documentElement.classList.add('light')
+      }
+    </script>
+  </head>
+  <body>
+    <div id="portal" class="antialiased">
+      <main class="flex flex-col min-h-screen bg-white main-content dark:bg-slate-900" role="main">
+          <header class="sticky top-0 z-50 w-full bg-white shadow-sm dark:bg-slate-900">
+  <nav class="hidden sm:flex max-w-5xl px-4 mx-auto md:px-8" aria-label="Top">
+    <div class="flex items-center w-full py-5 overflow-hidden">
+      <a href="/hc/user-guide/en" class="flex items-center min-w-0 h-10">
+          <img src="/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBNEVwb0E9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--947d794f0cacca7844edffb4faf94798049ed9cb/square.png" class="w-auto h-10 ltr:mr-2 rtl:ml-2" draggable="false" />
+        <span class="text-lg font-semibold text-slate-900 truncate dark:text-white hidden lg:block">User Guide | Chatwoot</span>
+      </a>
+    </div>
+
+    <div class="flex items-center justify-between gap-2 sm:gap-5">
+        <div class="px-1 py-2 ltr:ml-8 rtl:mr-8 cursor-pointer block">
+          <div class="flex-grow flex-shrink-0">
+            <a id="header-action-button" target="_blank" rel="noopener noreferrer nofollow" href="https://www.chatwoot.com/" class="flex flex-row items-center gap-1 text-sm font-medium whitespace-nowrap text-slate-800 dark:text-slate-100 stroke-slate-700 dark:stroke-slate-200">
+              <svg width="15" height="16" viewBox="0 0 15 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M6.5 3H3.5C2.94772 3 2.5 3.44772 2.5 4V12C2.5 12.5523 2.94772 13 3.5 13H11.5C12.0523 13 12.5 12.5523 12.5 12V9" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M9.5 3H12.3C12.4105 3 12.5 3.08954 12.5 3.2V6" stroke-linecap="round"/>
+<path d="M12 3.5L6 9.5" stroke-width="1.2" stroke-linecap="round"/>
+</svg>
+
+              Website
+            </a>
+          </div>
+        </div>
+
+      <div class="relative flex-grow flex-shrink-0 px-1 py-2 cursor-pointer">
+        <button id="toggle-appearance" class="flex justify-between min-w-[76px] flex-row items-center stroke-slate-700 dark:stroke-slate-200 text-slate-800 dark:text-slate-100 gap-1" type="button">
+          <div data-theme="system" class="flex-row items-center gap-1 theme-button hidden">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 4H4C3.44772 4 3 4.44773 3 5.00002V10.0001C3 10.5524 3.44772 11.0002 4 11.0002H12C12.5523 11.0002 13 10.5524 13 10.0001V5.00002C13 4.44773 12.5523 4 12 4Z" stroke-width="1.00001" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M6 13H10" stroke-width="1.00001" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8 11V13" stroke-width="1.00001" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+            <span class="text-sm font-medium">System</span>
+          </div>
+          <div data-theme="light" class="flex-row items-center gap-1 theme-button hidden">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M8.0001 10.3998C9.32559 10.3998 10.4001 9.32529 10.4001 7.99982C10.4001 6.67436 9.32559 5.59985 8.0001 5.59985C6.67462 5.59985 5.6001 6.67436 5.6001 7.99982C5.6001 9.32529 6.67462 10.3998 8.0001 10.3998Z" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8 2V3.19998" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8 12.8V14" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M3.75806 3.75781L4.60406 4.6038" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M11.396 11.3958L12.242 12.2417" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M2 7.99976H3.2" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M12.8 7.99976H14.0001" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4.60406 11.3958L3.75806 12.2417" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M12.242 3.75781L11.396 4.6038" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+            <span class="text-sm font-medium">Light</span>
+          </div>
+          <div data-theme="dark" class="flex-row items-center gap-1 theme-button hidden">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M8 3C7.33696 3.66304 6.96447 4.56232 6.96447 5.5C6.96447 6.43768 7.33696 7.33696 8 8C8.66304 8.66304 9.56232 9.03553 10.5 9.03553C11.4377 9.03553 12.337 8.66304 13 8C13 8.9889 12.7068 9.9556 12.1573 10.7778C11.6079 11.6001 10.827 12.241 9.91342 12.6194C8.99979 12.9978 7.99446 13.0969 7.02455 12.9039C6.05465 12.711 5.16373 12.2348 4.46447 11.5355C3.76521 10.8363 3.289 9.94535 3.09608 8.97545C2.90315 8.00555 3.00217 7.00021 3.3806 6.08658C3.75904 5.17295 4.39991 4.39206 5.22215 3.84265C6.0444 3.29324 7.01109 3 8 3Z" stroke-width="1.11111" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+            <span class="text-sm font-medium">Dark</span>
+          </div>
+          <div class="flex items-center px-1 pointer-events-none">
+            <svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M3 4.5L6 7.5L9 4.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+          </div>
+        </button>
+        <div id="appearance-dropdown" 
+             data-current-theme="" 
+             class="appearance-menu absolute hidden flex-col w-32 h-auto bg-white border border-solid rounded dark:bg-slate-900 top-9 ltr:right-1 rtl:left-1 border-slate-100 dark:border-slate-800 shadow-lg transition-all duration-200 ease-out opacity-0 scale-95 data-[dropdown-open=true]:opacity-100 data-[dropdown-open=true]:scale-100 data-[dropdown-open=true]:flex" 
+             aria-hidden="true" 
+             data-dropdown="appearance-dropdown">
+          <button class="desktop-theme-button flex flex-row items-center justify-between gap-1 px-2 py-2 border-b border-solid border-slate-100 dark:border-slate-800 stroke-slate-700 dark:stroke-slate-200 text-slate-800 dark:text-slate-100 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors" data-theme="system">
+            <div class="flex flex-row items-center gap-1">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 4H4C3.44772 4 3 4.44773 3 5.00002V10.0001C3 10.5524 3.44772 11.0002 4 11.0002H12C12.5523 11.0002 13 10.5524 13 10.0001V5.00002C13 4.44773 12.5523 4 12 4Z" stroke-width="1.00001" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M6 13H10" stroke-width="1.00001" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8 11V13" stroke-width="1.00001" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+              <span class="text-xs font-medium">System</span>
+            </div>
+            <span class="check-mark-icon system-theme">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M12.2121 5L5.87879 11.3333L3 8.45455" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+            </span>
+          </button>
+          <button class="desktop-theme-button flex flex-row items-center justify-between gap-1 px-2 py-2 border-b border-solid border-slate-100 dark:border-slate-800 stroke-slate-700 dark:stroke-slate-200 text-slate-800 dark:text-slate-100 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors" data-theme="light">
+            <div class="flex flex-row items-center gap-1">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M8.0001 10.3998C9.32559 10.3998 10.4001 9.32529 10.4001 7.99982C10.4001 6.67436 9.32559 5.59985 8.0001 5.59985C6.67462 5.59985 5.6001 6.67436 5.6001 7.99982C5.6001 9.32529 6.67462 10.3998 8.0001 10.3998Z" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8 2V3.19998" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8 12.8V14" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M3.75806 3.75781L4.60406 4.6038" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M11.396 11.3958L12.242 12.2417" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M2 7.99976H3.2" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M12.8 7.99976H14.0001" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4.60406 11.3958L3.75806 12.2417" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M12.242 3.75781L11.396 4.6038" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+              <span class="text-xs font-medium">Light</span>
+            </div>
+            <span class="check-mark-icon light-theme">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M12.2121 5L5.87879 11.3333L3 8.45455" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+            </span>
+          </button>
+          <button class="desktop-theme-button flex flex-row items-center justify-between gap-1 px-2 py-2 stroke-slate-700 dark:stroke-slate-200 text-slate-800 dark:text-slate-100 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors rounded-b" data-theme="dark">
+            <div class="flex flex-row items-center gap-1">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M8 3C7.33696 3.66304 6.96447 4.56232 6.96447 5.5C6.96447 6.43768 7.33696 7.33696 8 8C8.66304 8.66304 9.56232 9.03553 10.5 9.03553C11.4377 9.03553 12.337 8.66304 13 8C13 8.9889 12.7068 9.9556 12.1573 10.7778C11.6079 11.6001 10.827 12.241 9.91342 12.6194C8.99979 12.9978 7.99446 13.0969 7.02455 12.9039C6.05465 12.711 5.16373 12.2348 4.46447 11.5355C3.76521 10.8363 3.289 9.94535 3.09608 8.97545C2.90315 8.00555 3.00217 7.00021 3.3806 6.08658C3.75904 5.17295 4.39991 4.39206 5.22215 3.84265C6.0444 3.29324 7.01109 3 8 3Z" stroke-width="1.11111" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+              <span class="text-xs font-medium">Dark</span>
+            </div>
+            <span class="check-mark-icon dark-theme">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M12.2121 5L5.87879 11.3333L3 8.45455" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+            </span>
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </nav>
+
+  <nav class="flex sm:hidden max-w-5xl px-4 mx-auto" aria-label="Mobile Top">
+    <div class="flex items-center justify-between w-full py-5">
+      <a href="/hc/user-guide/en" class="flex items-center min-w-0 h-10 text-lg font-semibold text-slate-900 dark:text-white">
+          <img src="/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBNEVwb0E9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--947d794f0cacca7844edffb4faf94798049ed9cb/square.png" class="w-auto h-10 ltr:mr-2 rtl:ml-2" draggable="false" />
+         <span class="text-lg font-semibold text-slate-900 truncate dark:text-white hidden">User Guide | Chatwoot</span>
+      </a>
+
+      <!-- Mobile Menu Component -->
+      
+<input type="checkbox" id="mobile-menu-toggle" class="peer/menu hidden" />
+
+<label for="mobile-menu-toggle" class="relative p-2 text-slate-700 dark:text-slate-200 cursor-pointer z-[60] hover:bg-slate-100 dark:hover:bg-slate-800 rounded-lg transition-colors" aria-label="Toggle menu">
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+    <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 12h16M4 6h16M4 18h16"/>
+</svg>
+
+</label>
+
+<div class="fixed inset-0 z-[1000] invisible select-none opacity-0 peer-checked/menu:visible peer-checked/menu:opacity-100 transition-all duration-300 sm:hidden">
+  <div class="w-full h-full bg-white dark:bg-slate-900 shadow-xl transition-transform duration-300 ease-out">
+    <div class="flex flex-col h-full">
+      <div class="flex items-center justify-end py-5 px-4 border-b border-slate-100 dark:border-slate-800">
+        <label for="mobile-menu-toggle" class="p-2 text-slate-700 dark:text-slate-200 cursor-pointer hover:bg-slate-100 dark:hover:bg-slate-800 rounded-lg transition-colors" aria-label="Close menu">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+    <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18 6L6 18M6 6l12 12"/>
+</svg>
+
+        </label>
+      </div>
+
+      <div class="flex-1 overflow-y-auto px-5 pb-5 pt-2 flex flex-col gap-4">
+
+        <!-- Theme Switcher Section -->
+        <div class="flex flex-col gap-2">
+          <h3 class="text-base font-medium text-slate-700 dark:text-slate-300 my-2">
+            Appearance
+          </h3>
+          <div id="mobile-appearance-dropdown" data-current-theme="" class="appearance-menu space-y-1">
+            <button class="mobile-theme-button group flex items-center gap-3 justify-start w-full py-2 hover:text-slate-700 dark:hover:text-slate-200 text-slate-800 dark:text-slate-100 transition-colors stroke-slate-800 dark:stroke-slate-100" data-theme="system">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 4H4C3.44772 4 3 4.44773 3 5.00002V10.0001C3 10.5524 3.44772 11.0002 4 11.0002H12C12.5523 11.0002 13 10.5524 13 10.0001V5.00002C13 4.44773 12.5523 4 12 4Z" stroke-width="1.00001" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M6 13H10" stroke-width="1.00001" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8 11V13" stroke-width="1.00001" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+              <span class="text-lg font-medium">System</span>
+              <span class="check-mark-icon system-theme">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M12.2121 5L5.87879 11.3333L3 8.45455" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+              </span>
+            </button>
+            <button class="mobile-theme-button group flex items-center gap-3 justify-start w-full py-2 hover:text-slate-700 dark:hover:text-slate-200 text-slate-800 dark:text-slate-100 transition-colors stroke-slate-800 dark:stroke-slate-100" data-theme="light">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M8.0001 10.3998C9.32559 10.3998 10.4001 9.32529 10.4001 7.99982C10.4001 6.67436 9.32559 5.59985 8.0001 5.59985C6.67462 5.59985 5.6001 6.67436 5.6001 7.99982C5.6001 9.32529 6.67462 10.3998 8.0001 10.3998Z" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8 2V3.19998" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8 12.8V14" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M3.75806 3.75781L4.60406 4.6038" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M11.396 11.3958L12.242 12.2417" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M2 7.99976H3.2" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M12.8 7.99976H14.0001" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4.60406 11.3958L3.75806 12.2417" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M12.242 3.75781L11.396 4.6038" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+              <span class="text-lg font-medium">Light</span>
+              <span class="check-mark-icon light-theme">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M12.2121 5L5.87879 11.3333L3 8.45455" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+              </span>
+            </button>
+            <button class="mobile-theme-button group flex items-center gap-3 justify-start py-2 hover:text-slate-700 dark:hover:text-slate-200 text-slate-800 dark:text-slate-100 transition-colors stroke-slate-800 dark:stroke-slate-100" data-theme="dark">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M8 3C7.33696 3.66304 6.96447 4.56232 6.96447 5.5C6.96447 6.43768 7.33696 7.33696 8 8C8.66304 8.66304 9.56232 9.03553 10.5 9.03553C11.4377 9.03553 12.337 8.66304 13 8C13 8.9889 12.7068 9.9556 12.1573 10.7778C11.6079 11.6001 10.827 12.241 9.91342 12.6194C8.99979 12.9978 7.99446 13.0969 7.02455 12.9039C6.05465 12.711 5.16373 12.2348 4.46447 11.5355C3.76521 10.8363 3.289 9.94535 3.09608 8.97545C2.90315 8.00555 3.00217 7.00021 3.3806 6.08658C3.75904 5.17295 4.39991 4.39206 5.22215 3.84265C6.0444 3.29324 7.01109 3 8 3Z" stroke-width="1.11111" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+              <span class="text-lg font-medium">Dark</span>
+              <span class="check-mark-icon dark-theme">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M12.2121 5L5.87879 11.3333L3 8.45455" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+              </span>
+            </button>
+          </div>
+        </div>
+
+
+        <!-- Locale Switcher -->
+
+        <span class="h-px bg-slate-100/70 dark:bg-slate-800/70 w-full"></span>
+
+        <!-- Homepage Link -->
+          <a href="https://www.chatwoot.com/" target="_blank" rel="noopener noreferrer nofollow" class="flex items-center gap-3 py-2 cursor-pointer stroke-slate-800 dark:stroke-slate-100 text-slate-800 dark:text-slate-100 hover:text-slate-700 dark:hover:text-slate-200 transition-colors">
+            <svg width="15" height="16" viewBox="0 0 15 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M6.5 3H3.5C2.94772 3 2.5 3.44772 2.5 4V12C2.5 12.5523 2.94772 13 3.5 13H11.5C12.0523 13 12.5 12.5523 12.5 12V9" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M9.5 3H12.3C12.4105 3 12.5 3.08954 12.5 3.2V6" stroke-linecap="round"/>
+<path d="M12 3.5L6 9.5" stroke-width="1.2" stroke-linecap="round"/>
+</svg>
+
+            <span class="text-lg font-medium">Visit website</span>
+          </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+    </div>
+  </nav>
+</header>
+
+        
+<div id="portal-bg" class="bg-white dark:bg-slate-900 shadow-inner">
+  <div id="portal-bg-gradient" class="pt-8 pb-8 md:pt-14 md:pb-6">
+    <div class="max-w-5xl px-4 md:px-8 mx-auto flex flex-col">
+      
+<div class="flex flex-row items-center gap-px mb-6">
+  <a
+    class="text-slate-500 dark:text-slate-200 text-sm gap-1 hover:cursor-pointer false leading-8 font-semibold"
+    href="/hc/user-guide/en" 
+  >
+    Home
+  </a>
+  <span class="w-4 h-4 [&>svg]:w-3 [&>svg]:h-3 flex items-center justify-center text-xs text-slate-500 dark:text-slate-300"><svg
+  class="w-4 h-4 fill-current text-slate-500 dark:text-slate-400"
+  width="24"
+  height="24"
+  fill="none"
+  viewBox="0 0 24 24"
+  xmlns="http://www.w3.org/2000/svg">
+    <path
+      d="M8.47 4.22a.75.75 0 0 0 0 1.06L15.19 12l-6.72 6.72a.75.75 0 1 0 1.06 1.06l7.25-7.25a.75.75 0 0 0 0-1.06L9.53 4.22a.75.75 0 0 0-1.06 0Z"
+    />
+</svg>
+</span>
+    <a class="text-slate-500 dark:text-slate-200 text-sm gap-1 whitespace-nowrap hover:cursor-pointer false leading-8 font-semibold" href="/hc/user-guide/en/categories/chatwoot-101">
+    Chatwoot 101
+    </a>
+    <span class="w-4 h-4 [&>svg]:w-3 [&>svg]:h-3 flex items-center justify-center text-xs text-slate-500 dark:text-slate-300"><svg
+  class="w-4 h-4 fill-current text-slate-500 dark:text-slate-400"
+  width="24"
+  height="24"
+  fill="none"
+  viewBox="0 0 24 24"
+  xmlns="http://www.w3.org/2000/svg">
+    <path
+      d="M8.47 4.22a.75.75 0 0 0 0 1.06L15.19 12l-6.72 6.72a.75.75 0 1 0 1.06 1.06l7.25-7.25a.75.75 0 0 0 0-1.06L9.53 4.22a.75.75 0 0 0-1.06 0Z"
+    />
+</svg>
+</span>
+    <span class="min-w-0 overflow-hidden text-sm font-semibold text-slate-800 dark:text-slate-100 text-ellipsis whitespace-nowrap">Lesson 3 (a): Mastering core features</span>
+</div>
+<h1 class="text-3xl font-semibold leading-normal md:tracking-normal md:text-4xl text-slate-900 dark:text-white">
+  Lesson 3 (a): Mastering core features
+</h1>
+<div class="flex flex-col items-start justify-between w-full pt-6 md:flex-row md:items-center">
+  <div class="flex items-start space-x-1">
+    <span class="flex items-center text-base font-medium text-slate-600 dark:text-slate-400">
+     Last updated on Apr 10, 2024
+    </span>
+  </div>
+</div>
+
+    </div>
+  </div>
+</div>
+
+<div class="flex max-w-5xl w-full px-4 md:px-8 mx-auto">
+  <article id="cw-article-content" class="article-content flex-grow flex-2 mx-auto text-slate-800 dark:text-slate-50 text-lg max-w-3xl prose-h1:text-2xl prose-h2:text-xl prose-h2:mt-0 prose-h3:text-lg prose-code:[&>p]:p-1 prose-code:[&>p]:rounded-sm prose-code:[&>p]:bg-black-100 dark:prose-code:[&>p]:bg-black-600 prose-code:after:content-none prose-code:before:content-none prose dark:prose-invert break-words w-full pt-8 pb-12">
+    <p>So, you have your first inbox ready and know your way around the dashboard. Now let us learn everything about the core features of Chatwoot––where to find them and how to use them effectively. Once you learn this, you will be able to use Chatwoot smoothly.</p>
+<p>We like to call these features as “tools” to help you effectively communicate with your customers.</p>
+<h2><strong>Agents</strong></h2>
+<p>You would have entered Chatwoot through one of the two ways:</p>
+<ul>
+<li>
+<p>You signed up, and you are your account’s admin.</p>
+</li>
+<li>
+<p>You were invited on email by the admin of your account.</p>
+</li>
+</ul>
+<p>Regardless of your entry point, it’ll be helpful to understand what an Agent can do on Chatwoot.</p>
+<h3>What is an Agent on Chatwoot?</h3>
+<p>An Agent is anyone from your team who can answer customer conversations. They can be a member of your customer support team, your Engineering colleague, your co-founder, the marketer on your team, or anyone and everyone you want to bring to your Chatwoot account to help answer questions.</p>
+<h3>What differentiates an Agent from an Admin?</h3>
+<p>Permissions do. Agents can only access inboxes, canned responses, reports and conversations. They can assign conversations to other agents or themselves. They can also resolve conversations.</p>
+<p>Admins can do everything.</p>
+<h3>How to add an Agent to Chatwoot?</h3>
+<p>We have a <a href="https://www.chatwoot.com/hc/chatwoot-user-guide-cloud-version/articles/1677482414-adding-agents">detailed document</a> for this.</p>
+<h3>How to use the Agents feature?</h3>
+<p>There are two basic ways to do this, as explained below.</p>
+<ol>
+<li>
+<p><strong>Assign an agent to a conversation</strong></p>
+<p><strong>Step 1</strong>. On your dashboard, when you open a particular conversation, you’ll find a section that reads “Conversation Actions”. Click the <code>+</code> sign to expand it.</p>
+<p><strong>Step 2.</strong> You’ll see an option that reads “Assigned Agent” followed by a dropdown of all the Agents on your account. Use the search bar to narrow down on the name of the Agent you’re looking for. Or click on an Agent’s name to assign the conversation to them. You can also use the “Assign to me” option.</p>
+</li>
+</ol>
+<p><img src="https://app.chatwoot.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBeHNDVHc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--dbc3d1fbd627073242fa6906366508b199f8201a/assigning%20agent.png" alt="" /></p>
+<p><strong>2. Talking on Private Note</strong></p>
+<p><strong>Step 1</strong>. On your dashboard, when you open a particular conversation, look for the yellow colored option reading as “Private Note” to the right side of your reply box. Click on it. <strong>Anything you send here is NOT readable or accessible by the customer.</strong> This exists to talk with other agents privately.</p>
+<p><strong>Step 2.</strong> Press “@” on your keyboard to mention teammates on Private Notes. Talk to them about anything you need to. You can also make use of rich text formatting, emoji, and attachments. Here is an example:</p>
+<p><img src="https://app.chatwoot.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBeWdDVHc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--a315a7e85381239701153d83d879607f549566db/private%20note.png" alt="" /></p>
+<h3>Agent Reports</h3>
+<p>Admins can access the Agents Overview dashboard. This shows various metrics associated with a particular Agent, such as volume of messages, First Response Time, Resolution Time, etc. Here’s how:</p>
+<p><strong>Step 1.</strong> Go to Reports → Agents → Select Agent. Select the name of the Agent you want to view the metrics from the dropdown.</p>
+<p><strong>Step 2.</strong> Select the period that you want to know these metrics for from the “Duration” dropdown.</p>
+<p><strong>Step 3.</strong> Hover over the title of any of the metrics and click on it. It’ll show you a bar graph of the performance of that metric over the selected period.</p>
+<p><strong>Imp</strong>: Toggle on the “Business Hours” to see reports adjusted accordingly.</p>
+<p><img src="https://app.chatwoot.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBem9DVHc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--f02c2012ccdc951a786b4151ae1948cf3d1a6256/agents%20overview.png" alt="" /></p>
+<p>You can also download these reports to your system using the green-coloured button towards the top-right of the screen.</p>
+<h2><strong>Teams</strong></h2>
+<p>You will always receive multiple types of queries, like bug reports, billing questions, feature requests, etc., from your customers. In your organization, you might have specific teams dealing with specific functions. This also means your Sales team shouldn’t see a conversation reporting a bug. And your Engineering team shouldn’t be having to answer the billing-related questions. The next best thing to do: group your Chatwoot agents into their respective teams and let your conversations automatically go to relevant teams.</p>
+<h3>What is a Team on Chatwoot?</h3>
+<p>An (internal) team is a set of certain agents added to your account who usually take care of a certain kind of conversation––tech-related, billing-related, product-related, etc. You can create a team of agents to take care of each of these categories of queries. Say you can create an Engineering team for answering tech-related queries, a Finance team for billing-related queries, and the Customer Success team for product-related ones.</p>
+<p><strong>Can an Agent be a part of multiple teams?</strong></p>
+<p>Yes.</p>
+<h3>How to add a Team to Chatwoot?</h3>
+<p>We have a <a href="https://www.chatwoot.com/docs/user-guide/add-teams-settings">detailed document</a> for this.</p>
+<h3>How to use the Teams feature?</h3>
+<p>The main functions of keeping teams on Chatwoot is to be able to:</p>
+<ul>
+<li>
+<p>Assign them conversations</p>
+</li>
+<li>
+<p>Have an organized dashboard</p>
+</li>
+</ul>
+<p>To assign conversations to a team from the dashboard, follow the steps as described below.</p>
+<p><strong>Step 1</strong>. On your dashboard, when you open a particular conversation, you’ll find a section that reads as “Conversation Actions”. Click on the “+” sign to expand it.</p>
+<p><strong>Step 2.</strong> You’ll see an option that reads “Assigned Team” followed by a dropdown of all the Teams on your account. Use the search bar to narrow down on the name of the team you’re looking for, or click on a team’s name to assign the conversation to it.</p>
+<p><img src="https://app.chatwoot.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBMEVDVHc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--9cbc41158c269076124701662d501b1958f4c230/assigning%20team.png" alt="" /></p>
+<p><strong>Using Automation to assign conversations to Teams</strong></p>
+<p>If you happen to identify a pattern about the kind of conversations that always get assigned to a particular team, you can define automation rules to let certain conversations be assigned to certain teams automatically.</p>
+<p>Here are a few examples to help you understand:</p>
+<p>→ Whenever a conversation is created, and the Browser language is Spanish, assign the conversation to the Spanish team.</p>
+<p><img src="https://app.chatwoot.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBMGNDVHc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--6838e4e21af816a625cd9f61b9b5085582ff5933/automation-spanish-queries.png" alt="" /></p>
+<p>→ Whenever a message is created containing the word “bug”, assign the conversation to the Engineering team.</p>
+<p><img src="https://app.chatwoot.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBMVFDVHc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--f58789fe98015dc00f053f86c2f0805941cc3f8f/automation-engineering.png" alt="" /></p>
+<p>→ Whenever a conversation is updated, and the Inbox is Email, AND Email Subject line contains the word “refund”, assign the conversation to the Customer Support team.</p>
+<p><img src="https://app.chatwoot.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBMXNDVHc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--a78331a1b722a4ba28d84b4d1a5efdf86f31a9f9/automation-customer-support-team.png" alt="" /></p>
+<h3>Team Reports</h3>
+<p>Admins can access the Team Overview dashboard. This shows you various metrics associated with a particular team, such as volume of messages, First Response Time, Resolution Time, etc. Here’s how:</p>
+<p><strong>Step 1.</strong> Go to Reports → Team → Select Team. Select the name of the team you want to view the metrics for from the dropdown.</p>
+<p><strong>Step 2.</strong> Select the period that you want to know these metrics for from the “Duration” dropdown.</p>
+<p><strong>Step 3.</strong> Hover over the title of any of the metrics and click on it. It’ll show you a bar graph of the performance of that metric over the selected period.</p>
+<p><strong>Imp</strong>: Toggle on the “Business Hours” to see reports adjusted accordingly.</p>
+<p><img src="https://app.chatwoot.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBMkVDVHc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--8c4c8d7f9eea5330203d6a0369929cdd8c4a7433/team%20overview.png" alt="" /></p>
+<p>You can also download these reports to your system.</p>
+<h2><strong>Contacts</strong></h2>
+<p>Your Contacts comprise two types of people:</p>
+<ol>
+<li>
+<p>The people who have ever messaged you on Chatwoot</p>
+</li>
+<li>
+<p>The ones you upload manually</p>
+</li>
+</ol>
+<p>When you visit the <code>All Contacts</code> tab, you can view the list of these people with all the available information like email IDs, phone numbers, geographies, associated conversations.</p>
+<p><img src="https://app.chatwoot.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBMlVDVHc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--1f0ac264735f55edf119031a81bec4d2c47c7899/contacts.png" alt="" /></p>
+<h3>Contact Filters</h3>
+<p>You can view only specific contacts based on your conditions using certain filters. Just click the <code>Filter</code> button on your Contacts screen to view a list of available filters, as shown in the screenshot below.</p>
+<p><img src="https://app.chatwoot.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBMmtDVHc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--7178278dc572ca699317c6c4722fdab6e746e23d/contact%20filters.png" alt="" /></p>
+<h3>Contact Segments</h3>
+<p>If you need to use the same filters again and again, rather save it as a segment. Read the <a href="https://www.chatwoot.com/docs/user-guide/features/segments/#save-a-new-segment">docs</a> on this.</p>
+<h3>Importing Contacts</h3>
+<p>You can bulk import contacts from a CSV file. Just use <code>Import</code> button on the top-right corner of your screen.</p>
+<h2><strong>Labels</strong></h2>
+<p>Your team manages multiple conversations every single day. No two conversations are the same, but they can be similar. Looking at your conversations at the end of the day, you can categorize several conversations under categories like <em>bug-report, new-customer, spam, feature request,</em> etc.</p>
+<p>You might want to hand over such conversations to relevant teams, or analyze the type of requests you receive the most a month later. Doing that manually is painful. Instead, you can label your conversations while chatting with your customers. You can simply select relevant labels (which you have to create only once) from your chat’s sidebar. This simple practice will let you categorize your conversations and ditch the grunt work.</p>
+<h3>What is a Label on Chatwoot?</h3>
+<p>It is like a digital sticker to put on your conversations and categorize them. Labels are created on the account-level and can be used across.</p>
+<h3>How to create custom Labels?</h3>
+<p>We have a <a href="https://www.chatwoot.com/docs/user-guide/add-label-settings/">detailed document</a> for this.</p>
+<h3>How to use the Labels feature?</h3>
+<p>There are three basic ways to do this, as explained below.</p>
+<ol>
+<li>
+<p><strong>Assign a label to a conversation</strong></p>
+<p><strong>Step 1</strong>. On your dashboard, when you open a particular conversation, you’ll find a section that reads “Conversation Actions”. Click on the <code>+</code> sign to expand it.</p>
+<p><strong>Step 2.</strong> You’ll see an option that reads “Conversation Labels” followed by an associated button. Click on that to view the list of labels added to your account. Select as many as relevant.</p>
+<p><img src="https://app.chatwoot.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBM1FDVHc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--c75435e568c7e513a9320928278c3dd0cda67bc7/adding%20labels%20to%20conversations.png" alt="" /></p>
+</li>
+<li>
+<p><strong>Assign a label to a contact</strong></p>
+<p>Just like any conversation, you can label a contact too. Simply navigate to the dedicated contact’s page and add the label through the “Contact Labels” section.</p>
+<p><img src="https://app.chatwoot.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBMzRDVHc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--21fc00599ad9c46c4aa95bf27bc6a0e4d535455b/contact%20labels.png" alt="" /></p>
+</li>
+</ol>
+<p>3. <strong>Categorize data through Labels</strong></p>
+<p>You can filter the following views by Labels:</p>
+<p><strong>Conversations</strong></p>
+<p><img src="https://app.chatwoot.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBNGdDVHc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--97f55a4da757047944d76feb8c41fdf813ecf8cc/labelled%20conversations.png" alt="" /></p>
+<p><strong>Contacts</strong></p>
+<p><img src="https://app.chatwoot.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBNG9DVHc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--75581ceb41395da2677b892d7fbe0551d6fadd34/labelled%20contacts.png" alt="" /></p>
+<h3>Label Reports</h3>
+<p>Admins can access the Labels Overview dashboard. This shows you various metrics associated with a particular label, such as volume of messages, First Response Time, Resolution Time, etc. Here’s how:</p>
+<p><strong>Step 1.</strong> Go to Reports → Labels → Select Label. Select the name of the label you want to view the metrics for from the dropdown.</p>
+<p><strong>Step 2.</strong> Select the period that you want to know these metrics for from the “Duration” dropdown.</p>
+<p><strong>Step 3.</strong> Hover over the title of any of the metrics and click on it. It’ll show you a bar graph of the performance of that metric over the selected period.</p>
+<p><strong>Imp</strong>: Toggle on the “Business Hours” to see reports adjusted accordingly.</p>
+<p><img src="https://app.chatwoot.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBNDhDVHc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--87abf3e419dbabdcbfcc6188259d1cb7276a8952/label%20overview.png" alt="" /></p>
+<p>You can also download these reports to your system.</p>
+<p>Continue learning the other core features in <a href="https://www.chatwoot.com/hc/chatwoot-user-guide-cloud-version/articles/1677237449-lesson-3-b-mastering-core-features">lesson 3B</a> (<em>it's the second-last lesson!</em>)</p>
+
+  </article>
+  <div class="flex-1" id="cw-hc-toc"></div>
+</div>
+<style>
+  .article-content li > p {
+    margin: 0;
+  }
+</style>
+
+      </main>
+    </div>
+    <script>
+      (function() {
+        let viewTracked = false;
+        const trackView = function() {
+          if (!viewTracked) {
+            viewTracked = true;
+            const img = new Image();
+            img.src = 'https://chatwoot.help/hc/user-guide/articles/1677235281-lesson-3-a-mastering-core-features.png';
+          }
+        };
+        
+        const addTrackingListeners = function() {
+          const events = ['mouseenter', 'touchstart', 'focus'];
+          events.forEach(event => {
+            document.body.addEventListener(event, function() {
+              setTimeout(trackView, 5000);
+            }, { once: true });
+          });
+        };
+        addTrackingListeners();
+      })();
+    </script>
+  <script defer src="https://static.cloudflareinsights.com/beacon.min.js/v67327c56f0bb4ef8b305cae61679db8f1769101564043" integrity="sha512-rdcWY47ByXd76cbCFzznIcEaCN71jqkWBBqlwhF1SY7KubdLKZiEGeP7AyieKZlGP9hbY/MhGrwXzJC/HulNyg==" data-cf-beacon='{"version":"2024.11.0","token":"7fea5c869aa34b1a9387150586287aae","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+  <style>
+  html.dark {
+    --dynamic-portal-bg: color-mix(in srgb, #1462A8 20%, black);
+    --dynamic-portal-bg-gradient: linear-gradient(to bottom, transparent, #151718);
+    --dynamic-hover-bg-color: color-mix(in srgb, #1462A8 5%, #1B1B1B);
+  }
+
+  html.light {
+    --dynamic-portal-bg: color-mix(in srgb, #1462A8 20%, white);
+    --dynamic-portal-bg-gradient: linear-gradient(to bottom, transparent, white);
+    --dynamic-hover-bg-color: color-mix(in srgb, #1462A8 5%, #F9F9F9);
+  }
+
+  /* Portal background */
+  #portal-bg {
+    background: var(--dynamic-portal-bg);
+  }
+  /* Portal background gradient */
+  #portal-bg-gradient {
+    background-image: var(--dynamic-portal-bg-gradient);
+  }
+  /* Category block item hover color */
+  #category-item:hover {
+    background-color: var(--dynamic-hover-bg-color);
+  }
+
+  /* Header section */
+  #header-action-button:hover,
+  #toggle-appearance:hover,
+  #toggle-theme-button:hover {
+    color: var(--dynamic-hover-color);
+    stroke: var(--dynamic-hover-color);
+  }
+  #category-block:hover {
+    border-color: var(--dynamic-hover-color);
+  }
+  #category-block:hover #category-name  {
+    color: var(--dynamic-hover-color);
+  }
+  </style>
+
+  <script>
+    window.portalConfig = {
+      portalSlug: 'user-guide',
+      portalColor: '#1462A8',
+      theme: '',
+      customDomain: 'www.chatwoot.com',
+      hostURL: 'https://app.chatwoot.com',
+      localeCode: 'en',
+      searchTranslations: {
+        searchPlaceholder: 'Search for article by title or body...',
+        emptyPlaceholder: 'No results found.',
+        loadingPlaceholder: 'Searching...',
+        resultsTitle: 'Search results',
+      },
+      isPlainLayoutEnabled: 'false',
+      tocHeader: 'On this page'
+    };
+  </script>
+  
+    <script>
+      (function(d,t) {
+        var BASE_URL="https://app.chatwoot.com";
+        var g=d.createElement(t),s=d.getElementsByTagName(t)[0];
+        g.src=BASE_URL+"/packs/js/sdk.js";
+        g.async = true;
+        s.parentNode.insertBefore(g,s);
+        g.onload=function(){
+          window.chatwootSDK.run({
+            websiteToken: '4cWzuf9i9jxN9tbnv8K9STKU',
+            baseUrl: BASE_URL
+          })
+        }
+      })(document,"script");
+    </script>
+    
+</html>

@@ -1,0 +1,2917 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+@font-face { font-family: 'Haskoy'; src: url('../../../../_nuxt/Haskoy-Regular.DOSYiNbJ.woff2') format('woff2'); font-weight: 400; }
+@font-face { font-family: 'Haskoy'; src: url('../../../../_nuxt/Haskoy-Medium.Dwq4AwOr.woff2') format('woff2'); font-weight: 500; }
+@font-face { font-family: 'Haskoy'; src: url('../../../../_nuxt/Haskoy-SemiBold.lXw-4p4_.woff2') format('woff2'); font-weight: 600; }
+@font-face { font-family: 'Haskoy'; src: url('../../../../_nuxt/Haskoy-Light.CVyuZxxZ.woff2') format('woff2'); font-weight: 300; }
+body { font-family: 'Haskoy', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
+</style>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="initial-scale=1">
+    <meta name= "turbolinks-cache-control" content= "no-cache">
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    
+    <script src="https://d3smg0hrzo6i7w.cloudfront.net/vite/assets/portal-BcTZYISb.js" crossorigin="anonymous" type="module"></script><link rel="modulepreload" href="https://d3smg0hrzo6i7w.cloudfront.net/vite/assets/_commonjsHelpers-BosuxZz1.js" as="script" crossorigin="anonymous">
+<link rel="modulepreload" href="https://d3smg0hrzo6i7w.cloudfront.net/vite/assets/_plugin-vue_export-helper-Ct0-attb.js" as="script" crossorigin="anonymous">
+<link rel="modulepreload" href="https://d3smg0hrzo6i7w.cloudfront.net/vite/assets/vue-dompurify-html-B9EYdvnm.js" as="script" crossorigin="anonymous">
+<link rel="modulepreload" href="https://d3smg0hrzo6i7w.cloudfront.net/vite/assets/module-Cu2JgH9m.js" as="script" crossorigin="anonymous">
+<link rel="modulepreload" href="https://d3smg0hrzo6i7w.cloudfront.net/vite/assets/utils.esm-CRXih5GK.js" as="script" crossorigin="anonymous">
+<link rel="modulepreload" href="https://d3smg0hrzo6i7w.cloudfront.net/vite/assets/useKeyboardNavigableList-D8YsYd7t.js" as="script" crossorigin="anonymous">
+<link rel="modulepreload" href="https://d3smg0hrzo6i7w.cloudfront.net/vite/assets/colorHelper-DkkSNPxc.js" as="script" crossorigin="anonymous">
+<link rel="modulepreload" href="https://d3smg0hrzo6i7w.cloudfront.net/vite/assets/Icon-2QukDJBp.js" as="script" crossorigin="anonymous"><link rel="stylesheet" href="https://d3smg0hrzo6i7w.cloudfront.net/vite/assets/portal-CaFWQ8AG.css" media="screen" />
+    <style>
+      .appearance-menu[data-current-theme="system"] .check-mark-icon:is(.light-theme, .dark-theme),
+      .appearance-menu[data-current-theme="dark"] .check-mark-icon:is(.light-theme, .system-theme),
+      .appearance-menu[data-current-theme="light"] .check-mark-icon:is(.dark-theme, .system-theme) {
+        display: none;
+      }
+    </style>
+    <meta name="csrf-param" content="authenticity_token" />
+<meta name="csrf-token" content="PxC_uQf3lvibUx10vGBAqeOa1_0FQE-Hw-yDK4qtMJ8DmRaTS9zs8cUxubIm0i-kcDtMsv0-o1UTjJltVJ0fiw" />
+        <title>Advanced features explained | User Guide | Chatwoot</title>
+  <meta name="title" content="Advanced features explained | User Guide | Chatwoot">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="og:image" content="https://gen-img-cdn.chatwoot.com/og?clientRef=cw-content&title=Advanced+features+explained&portalName=User+Guide+%7C+Chatwoot">
+    <meta property="og:image" content="https://gen-img-cdn.chatwoot.com/og?clientRef=cw-content&title=Advanced+features+explained&portalName=User+Guide+%7C+Chatwoot">
+    <meta name="twitter:image" content="https://gen-img-cdn.chatwoot.com/og?clientRef=cw-content&title=Advanced+features+explained&portalName=User+Guide+%7C+Chatwoot">
+
+    
+      <link rel="icon" href="/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBNEVwb0E9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--947d794f0cacca7844edffb4faf94798049ed9cb/square.png">
+
+
+    <script>
+      if (localStorage.theme === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+        // we can use document.body here but that would mean pushing this script inside the body
+        // since the body is not created yet. This is done to avoid FOUC, at a tiny cost of Time to Interactive
+        document.documentElement.classList.add('dark')
+      } else {
+        document.documentElement.classList.remove('dark')
+        document.documentElement.classList.add('light')
+      }
+    </script>
+  </head>
+  <body>
+    <div id="portal" class="antialiased">
+      <main class="flex flex-col min-h-screen bg-white main-content dark:bg-slate-900" role="main">
+          <header class="sticky top-0 z-50 w-full bg-white shadow-sm dark:bg-slate-900">
+  <nav class="hidden sm:flex max-w-5xl px-4 mx-auto md:px-8" aria-label="Top">
+    <div class="flex items-center w-full py-5 overflow-hidden">
+      <a href="/hc/user-guide/en" class="flex items-center min-w-0 h-10">
+          <img src="/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBNEVwb0E9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--947d794f0cacca7844edffb4faf94798049ed9cb/square.png" class="w-auto h-10 ltr:mr-2 rtl:ml-2" draggable="false" />
+        <span class="text-lg font-semibold text-slate-900 truncate dark:text-white hidden lg:block">User Guide | Chatwoot</span>
+      </a>
+    </div>
+
+    <div class="flex items-center justify-between gap-2 sm:gap-5">
+        <div class="px-1 py-2 ltr:ml-8 rtl:mr-8 cursor-pointer block">
+          <div class="flex-grow flex-shrink-0">
+            <a id="header-action-button" target="_blank" rel="noopener noreferrer nofollow" href="https://www.chatwoot.com/" class="flex flex-row items-center gap-1 text-sm font-medium whitespace-nowrap text-slate-800 dark:text-slate-100 stroke-slate-700 dark:stroke-slate-200">
+              <svg width="15" height="16" viewBox="0 0 15 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M6.5 3H3.5C2.94772 3 2.5 3.44772 2.5 4V12C2.5 12.5523 2.94772 13 3.5 13H11.5C12.0523 13 12.5 12.5523 12.5 12V9" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M9.5 3H12.3C12.4105 3 12.5 3.08954 12.5 3.2V6" stroke-linecap="round"/>
+<path d="M12 3.5L6 9.5" stroke-width="1.2" stroke-linecap="round"/>
+</svg>
+
+              Website
+            </a>
+          </div>
+        </div>
+
+      <div class="relative flex-grow flex-shrink-0 px-1 py-2 cursor-pointer">
+        <button id="toggle-appearance" class="flex justify-between min-w-[76px] flex-row items-center stroke-slate-700 dark:stroke-slate-200 text-slate-800 dark:text-slate-100 gap-1" type="button">
+          <div data-theme="system" class="flex-row items-center gap-1 theme-button hidden">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 4H4C3.44772 4 3 4.44773 3 5.00002V10.0001C3 10.5524 3.44772 11.0002 4 11.0002H12C12.5523 11.0002 13 10.5524 13 10.0001V5.00002C13 4.44773 12.5523 4 12 4Z" stroke-width="1.00001" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M6 13H10" stroke-width="1.00001" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8 11V13" stroke-width="1.00001" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+            <span class="text-sm font-medium">System</span>
+          </div>
+          <div data-theme="light" class="flex-row items-center gap-1 theme-button hidden">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M8.0001 10.3998C9.32559 10.3998 10.4001 9.32529 10.4001 7.99982C10.4001 6.67436 9.32559 5.59985 8.0001 5.59985C6.67462 5.59985 5.6001 6.67436 5.6001 7.99982C5.6001 9.32529 6.67462 10.3998 8.0001 10.3998Z" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8 2V3.19998" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8 12.8V14" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M3.75806 3.75781L4.60406 4.6038" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M11.396 11.3958L12.242 12.2417" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M2 7.99976H3.2" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M12.8 7.99976H14.0001" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4.60406 11.3958L3.75806 12.2417" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M12.242 3.75781L11.396 4.6038" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+            <span class="text-sm font-medium">Light</span>
+          </div>
+          <div data-theme="dark" class="flex-row items-center gap-1 theme-button hidden">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M8 3C7.33696 3.66304 6.96447 4.56232 6.96447 5.5C6.96447 6.43768 7.33696 7.33696 8 8C8.66304 8.66304 9.56232 9.03553 10.5 9.03553C11.4377 9.03553 12.337 8.66304 13 8C13 8.9889 12.7068 9.9556 12.1573 10.7778C11.6079 11.6001 10.827 12.241 9.91342 12.6194C8.99979 12.9978 7.99446 13.0969 7.02455 12.9039C6.05465 12.711 5.16373 12.2348 4.46447 11.5355C3.76521 10.8363 3.289 9.94535 3.09608 8.97545C2.90315 8.00555 3.00217 7.00021 3.3806 6.08658C3.75904 5.17295 4.39991 4.39206 5.22215 3.84265C6.0444 3.29324 7.01109 3 8 3Z" stroke-width="1.11111" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+            <span class="text-sm font-medium">Dark</span>
+          </div>
+          <div class="flex items-center px-1 pointer-events-none">
+            <svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M3 4.5L6 7.5L9 4.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+          </div>
+        </button>
+        <div id="appearance-dropdown" 
+             data-current-theme="" 
+             class="appearance-menu absolute hidden flex-col w-32 h-auto bg-white border border-solid rounded dark:bg-slate-900 top-9 ltr:right-1 rtl:left-1 border-slate-100 dark:border-slate-800 shadow-lg transition-all duration-200 ease-out opacity-0 scale-95 data-[dropdown-open=true]:opacity-100 data-[dropdown-open=true]:scale-100 data-[dropdown-open=true]:flex" 
+             aria-hidden="true" 
+             data-dropdown="appearance-dropdown">
+          <button class="desktop-theme-button flex flex-row items-center justify-between gap-1 px-2 py-2 border-b border-solid border-slate-100 dark:border-slate-800 stroke-slate-700 dark:stroke-slate-200 text-slate-800 dark:text-slate-100 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors" data-theme="system">
+            <div class="flex flex-row items-center gap-1">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 4H4C3.44772 4 3 4.44773 3 5.00002V10.0001C3 10.5524 3.44772 11.0002 4 11.0002H12C12.5523 11.0002 13 10.5524 13 10.0001V5.00002C13 4.44773 12.5523 4 12 4Z" stroke-width="1.00001" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M6 13H10" stroke-width="1.00001" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8 11V13" stroke-width="1.00001" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+              <span class="text-xs font-medium">System</span>
+            </div>
+            <span class="check-mark-icon system-theme">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M12.2121 5L5.87879 11.3333L3 8.45455" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+            </span>
+          </button>
+          <button class="desktop-theme-button flex flex-row items-center justify-between gap-1 px-2 py-2 border-b border-solid border-slate-100 dark:border-slate-800 stroke-slate-700 dark:stroke-slate-200 text-slate-800 dark:text-slate-100 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors" data-theme="light">
+            <div class="flex flex-row items-center gap-1">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M8.0001 10.3998C9.32559 10.3998 10.4001 9.32529 10.4001 7.99982C10.4001 6.67436 9.32559 5.59985 8.0001 5.59985C6.67462 5.59985 5.6001 6.67436 5.6001 7.99982C5.6001 9.32529 6.67462 10.3998 8.0001 10.3998Z" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8 2V3.19998" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8 12.8V14" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M3.75806 3.75781L4.60406 4.6038" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M11.396 11.3958L12.242 12.2417" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M2 7.99976H3.2" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M12.8 7.99976H14.0001" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4.60406 11.3958L3.75806 12.2417" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M12.242 3.75781L11.396 4.6038" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+              <span class="text-xs font-medium">Light</span>
+            </div>
+            <span class="check-mark-icon light-theme">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M12.2121 5L5.87879 11.3333L3 8.45455" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+            </span>
+          </button>
+          <button class="desktop-theme-button flex flex-row items-center justify-between gap-1 px-2 py-2 stroke-slate-700 dark:stroke-slate-200 text-slate-800 dark:text-slate-100 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors rounded-b" data-theme="dark">
+            <div class="flex flex-row items-center gap-1">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M8 3C7.33696 3.66304 6.96447 4.56232 6.96447 5.5C6.96447 6.43768 7.33696 7.33696 8 8C8.66304 8.66304 9.56232 9.03553 10.5 9.03553C11.4377 9.03553 12.337 8.66304 13 8C13 8.9889 12.7068 9.9556 12.1573 10.7778C11.6079 11.6001 10.827 12.241 9.91342 12.6194C8.99979 12.9978 7.99446 13.0969 7.02455 12.9039C6.05465 12.711 5.16373 12.2348 4.46447 11.5355C3.76521 10.8363 3.289 9.94535 3.09608 8.97545C2.90315 8.00555 3.00217 7.00021 3.3806 6.08658C3.75904 5.17295 4.39991 4.39206 5.22215 3.84265C6.0444 3.29324 7.01109 3 8 3Z" stroke-width="1.11111" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+              <span class="text-xs font-medium">Dark</span>
+            </div>
+            <span class="check-mark-icon dark-theme">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M12.2121 5L5.87879 11.3333L3 8.45455" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+            </span>
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </nav>
+
+  <nav class="flex sm:hidden max-w-5xl px-4 mx-auto" aria-label="Mobile Top">
+    <div class="flex items-center justify-between w-full py-5">
+      <a href="/hc/user-guide/en" class="flex items-center min-w-0 h-10 text-lg font-semibold text-slate-900 dark:text-white">
+          <img src="/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBNEVwb0E9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--947d794f0cacca7844edffb4faf94798049ed9cb/square.png" class="w-auto h-10 ltr:mr-2 rtl:ml-2" draggable="false" />
+         <span class="text-lg font-semibold text-slate-900 truncate dark:text-white hidden">User Guide | Chatwoot</span>
+      </a>
+
+      <!-- Mobile Menu Component -->
+      
+<input type="checkbox" id="mobile-menu-toggle" class="peer/menu hidden" />
+
+<label for="mobile-menu-toggle" class="relative p-2 text-slate-700 dark:text-slate-200 cursor-pointer z-[60] hover:bg-slate-100 dark:hover:bg-slate-800 rounded-lg transition-colors" aria-label="Toggle menu">
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+    <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 12h16M4 6h16M4 18h16"/>
+</svg>
+
+</label>
+
+<div class="fixed inset-0 z-[1000] invisible select-none opacity-0 peer-checked/menu:visible peer-checked/menu:opacity-100 transition-all duration-300 sm:hidden">
+  <div class="w-full h-full bg-white dark:bg-slate-900 shadow-xl transition-transform duration-300 ease-out">
+    <div class="flex flex-col h-full">
+      <div class="flex items-center justify-end py-5 px-4 border-b border-slate-100 dark:border-slate-800">
+        <label for="mobile-menu-toggle" class="p-2 text-slate-700 dark:text-slate-200 cursor-pointer hover:bg-slate-100 dark:hover:bg-slate-800 rounded-lg transition-colors" aria-label="Close menu">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+    <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18 6L6 18M6 6l12 12"/>
+</svg>
+
+        </label>
+      </div>
+
+      <div class="flex-1 overflow-y-auto px-5 pb-5 pt-2 flex flex-col gap-4">
+
+        <!-- Theme Switcher Section -->
+        <div class="flex flex-col gap-2">
+          <h3 class="text-base font-medium text-slate-700 dark:text-slate-300 my-2">
+            Appearance
+          </h3>
+          <div id="mobile-appearance-dropdown" data-current-theme="" class="appearance-menu space-y-1">
+            <button class="mobile-theme-button group flex items-center gap-3 justify-start w-full py-2 hover:text-slate-700 dark:hover:text-slate-200 text-slate-800 dark:text-slate-100 transition-colors stroke-slate-800 dark:stroke-slate-100" data-theme="system">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 4H4C3.44772 4 3 4.44773 3 5.00002V10.0001C3 10.5524 3.44772 11.0002 4 11.0002H12C12.5523 11.0002 13 10.5524 13 10.0001V5.00002C13 4.44773 12.5523 4 12 4Z" stroke-width="1.00001" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M6 13H10" stroke-width="1.00001" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8 11V13" stroke-width="1.00001" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+              <span class="text-lg font-medium">System</span>
+              <span class="check-mark-icon system-theme">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M12.2121 5L5.87879 11.3333L3 8.45455" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+              </span>
+            </button>
+            <button class="mobile-theme-button group flex items-center gap-3 justify-start w-full py-2 hover:text-slate-700 dark:hover:text-slate-200 text-slate-800 dark:text-slate-100 transition-colors stroke-slate-800 dark:stroke-slate-100" data-theme="light">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M8.0001 10.3998C9.32559 10.3998 10.4001 9.32529 10.4001 7.99982C10.4001 6.67436 9.32559 5.59985 8.0001 5.59985C6.67462 5.59985 5.6001 6.67436 5.6001 7.99982C5.6001 9.32529 6.67462 10.3998 8.0001 10.3998Z" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8 2V3.19998" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8 12.8V14" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M3.75806 3.75781L4.60406 4.6038" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M11.396 11.3958L12.242 12.2417" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M2 7.99976H3.2" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M12.8 7.99976H14.0001" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4.60406 11.3958L3.75806 12.2417" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M12.242 3.75781L11.396 4.6038" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+              <span class="text-lg font-medium">Light</span>
+              <span class="check-mark-icon light-theme">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M12.2121 5L5.87879 11.3333L3 8.45455" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+              </span>
+            </button>
+            <button class="mobile-theme-button group flex items-center gap-3 justify-start py-2 hover:text-slate-700 dark:hover:text-slate-200 text-slate-800 dark:text-slate-100 transition-colors stroke-slate-800 dark:stroke-slate-100" data-theme="dark">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M8 3C7.33696 3.66304 6.96447 4.56232 6.96447 5.5C6.96447 6.43768 7.33696 7.33696 8 8C8.66304 8.66304 9.56232 9.03553 10.5 9.03553C11.4377 9.03553 12.337 8.66304 13 8C13 8.9889 12.7068 9.9556 12.1573 10.7778C11.6079 11.6001 10.827 12.241 9.91342 12.6194C8.99979 12.9978 7.99446 13.0969 7.02455 12.9039C6.05465 12.711 5.16373 12.2348 4.46447 11.5355C3.76521 10.8363 3.289 9.94535 3.09608 8.97545C2.90315 8.00555 3.00217 7.00021 3.3806 6.08658C3.75904 5.17295 4.39991 4.39206 5.22215 3.84265C6.0444 3.29324 7.01109 3 8 3Z" stroke-width="1.11111" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+              <span class="text-lg font-medium">Dark</span>
+              <span class="check-mark-icon dark-theme">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M12.2121 5L5.87879 11.3333L3 8.45455" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+              </span>
+            </button>
+          </div>
+        </div>
+
+
+        <!-- Locale Switcher -->
+
+        <span class="h-px bg-slate-100/70 dark:bg-slate-800/70 w-full"></span>
+
+        <!-- Homepage Link -->
+          <a href="https://www.chatwoot.com/" target="_blank" rel="noopener noreferrer nofollow" class="flex items-center gap-3 py-2 cursor-pointer stroke-slate-800 dark:stroke-slate-100 text-slate-800 dark:text-slate-100 hover:text-slate-700 dark:hover:text-slate-200 transition-colors">
+            <svg width="15" height="16" viewBox="0 0 15 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M6.5 3H3.5C2.94772 3 2.5 3.44772 2.5 4V12C2.5 12.5523 2.94772 13 3.5 13H11.5C12.0523 13 12.5 12.5523 12.5 12V9" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M9.5 3H12.3C12.4105 3 12.5 3.08954 12.5 3.2V6" stroke-linecap="round"/>
+<path d="M12 3.5L6 9.5" stroke-width="1.2" stroke-linecap="round"/>
+</svg>
+
+            <span class="text-lg font-medium">Visit website</span>
+          </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+    </div>
+  </nav>
+</header>
+
+        
+<div id="portal-bg" class="bg-white dark:bg-slate-900">
+  <div id="portal-bg-gradient" class="pt-8 pb-8 md:pt-14 md:pb-6">
+    <div class="flex flex-col px-4 md:px-8 max-w-5xl w-full mx-auto gap-6 false">
+  <div class="flex items-center flex-row">
+    <a
+      class="text-slate-500 dark:text-slate-200 text-sm gap-1 false hover:cursor-pointer leading-8 font-semibold"
+      href="/hc/user-guide/en"
+    >
+      Home
+    </a>
+    <span class="w-4 h-4 [&>svg]:w-3 [&>svg]:h-3 flex items-center justify-center text-xs text-slate-500 dark:text-slate-300"><svg
+  class="w-4 h-4 fill-current text-slate-500 dark:text-slate-400"
+  width="24"
+  height="24"
+  fill="none"
+  viewBox="0 0 24 24"
+  xmlns="http://www.w3.org/2000/svg">
+    <path
+      d="M8.47 4.22a.75.75 0 0 0 0 1.06L15.19 12l-6.72 6.72a.75.75 0 1 0 1.06 1.06l7.25-7.25a.75.75 0 0 0 0-1.06L9.53 4.22a.75.75 0 0 0-1.06 0Z"
+    />
+</svg>
+</span>
+    <span class="text-sm text-slate-800 dark:text-slate-100 font-semibold">Advanced features explained</span>
+  </div>
+  <div class="flex justify-start flex-col items-start w-full gap-2">
+    <div class="flex flex-col gap-2">
+      <span class="text-4xl">🔎</span>
+      <h1 class="text-3xl font-bold tracking-wide leading-[52.5px] text-slate-900 dark:text-white">
+        Advanced features explained
+      </h1>
+    </div>
+    <div class="flex flex-row items-center gap-1">
+        <div class="flex flex-row items-center gap-1">
+    <div class="flex items-center ltr:flex-row rtl:flex-row-reverse -space-x-2">
+          <img src="https://app.chatwoot.com/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBd3FodGc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--d218a325af0ef45061eefd352f8efb9ac84275e8/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdCem9MWm05eWJXRjBTU0lKYW5CbFp3WTZCa1ZVT2hOeVpYTnBlbVZmZEc5ZlptbHNiRnNIYVFINk1BPT0iLCJleHAiOm51bGwsInB1ciI6InZhcmlhdGlvbiJ9fQ==--533c3ad7218e24c4b0e8f8959dc1953ce1d279b9/1707423736896.jpeg" alt="Pranav Raj" class="w-5 h-5 rounded-full border border-solid border-white dark:border-slate-900">
+
+          <img src="https://app.chatwoot.com/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBNEVHQ1E9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--356c8f20d17980487a5d2bd36b978f2c743f027a/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdCem9MWm05eWJXRjBTU0lJYW5CbkJqb0dSVlE2RTNKbGMybDZaVjkwYjE5bWFXeHNXd2RwQWZvdyIsImV4cCI6bnVsbCwicHVyIjoidmFyaWF0aW9uIn19--fabd060060e055c9dd6a8996dc0b9ef8a3776cf5/Muhsin_Photo.jpg" alt="Muhsin" class="w-5 h-5 rounded-full border border-solid border-white dark:border-slate-900">
+
+          <img src="https://app.chatwoot.com/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBK3I3U1E9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--1d9a53409ea46f46268a87cb4a0bc52e6344da35/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdCem9MWm05eWJXRjBTU0lJYW5CbkJqb0dSVlE2RTNKbGMybDZaVjkwYjE5bWFXeHNXd2RwQWZvdyIsImV4cCI6bnVsbCwicHVyIjoidmFyaWF0aW9uIn19--fabd060060e055c9dd6a8996dc0b9ef8a3776cf5/shivam.jpg" alt="Shivam Mishra" class="w-5 h-5 rounded-full border border-solid border-white dark:border-slate-900">
+
+    </div>
+
+
+    <span class="text-base font-medium text-slate-600 dark:text-slate-400">
+        By Pranav Raj
+         and 2 others
+    </span>
+  </div>
+
+      <span class="text-slate-600 dark:text-slate-400">•</span>
+      <span class="flex items-center text-base text-slate-600 dark:text-slate-400 font-medium">  19 articles
+</span>
+    </div>
+  </div>
+</div>
+
+  </div>
+</div>
+<section class="max-w-5xl w-full mx-auto px-4 md:px-8 py-6 flex flex-col items-center justify-center flex-grow">
+  <div class="w-full flex flex-col gap-6 flex-grow">
+    <div id="category-block" class="border border-solid border-slate-100 dark:border-slate-800 rounded-lg">
+      <a
+        class="p-4 text-slate-800 dark:text-slate-50 flex justify-between content-center hover:cursor-pointer"
+        href="/hc/user-guide/articles/1677688192-how-to-use-conversation-filters"
+      >
+        <div class="flex flex-col gap-5">
+          <div class="flex flex-col gap-1">
+            <h3 id="category-name" class="text-lg text-slate-900 tracking-[0.28px] dark:text-slate-50 font-semibold ">How to use Conversation Filters?</h3>
+            <p class="text-base font-normal text-slate-600 dark:text-slate-200 line-clamp-1 break-all">You can filter your conversations using different criteria. You can also use &quot;AND&quot; and &quot;OR&quot; operators to further refine
+your search.
+
+The available filters are listed below.
+
+1.  Conversation Status
+
+2.  Agent Assigned
+
+3.  Inbox
+
+4.  Team
+
+5.  Conversation Identifier
+
+6.  Labels
+
+7.  Campaigns
+
+8.  Created at
+
+9.  Last activity
+
+10. Browser Language
+
+11. Country
+
+12. Referrer Links
+
+13. Custom attributes added to your account.
+
+How to filter conversations?
+
+To filter your conversations, follow the following steps.
+
+Step 1. Click on the filter icon at the top of the message list.
+
+Step 2. A modal will open up, which lets you select the filter type, the operator (equal to, not equal to, present, not
+present) and the value. Select and apply your filters.
+
+Example
+
+To get all conversations &quot;Resolved&quot; by agent &quot;Fayaz&quot;, set filters as described below.
+
+1.  Set the filter type as &quot;Status&quot;, the operator as &quot;Equal to&quot; and the value as &quot;Resolved&quot;
+
+2.  Set the &quot;Assignee Name&quot; as the filter type, &quot;Equal to&quot; as the operator, and &quot;Fayaz&quot; as the value.
+
+3.  Hit the “Submit” button. The conversation list will now be filtered by the above criteria.
+    
+    You can apply as many filters as you want by combining them with AND and OR operators to create complex queries.
+    
+    Clear filters
+    
+    To clear the filters and go back to the original list, click on the &quot;Clear Filters&quot; button.
+</p>
+          </div>
+          <span class="text-sm text-slate-600 dark:text-slate-400 font-medium flex items-center">Last updated on Feb 25, 2024</span>
+        </div>
+      </a>
+    </div>
+    <div id="category-block" class="border border-solid border-slate-100 dark:border-slate-800 rounded-lg">
+      <a
+        class="p-4 text-slate-800 dark:text-slate-50 flex justify-between content-center hover:cursor-pointer"
+        href="/hc/user-guide/articles/1677688647-how-to-use-pre_chat-forms"
+      >
+        <div class="flex flex-col gap-5">
+          <div class="flex flex-col gap-1">
+            <h3 id="category-name" class="text-lg text-slate-900 tracking-[0.28px] dark:text-slate-50 font-semibold ">How to use pre-chat forms?</h3>
+            <p class="text-base font-normal text-slate-600 dark:text-slate-200 line-clamp-1 break-all">Pre chat form is used to collect information about a contact/conversation before initiating a conversation. The Pre chat
+form is available only in website live chat.
+
+How to add a pre-chat form?
+
+Step 1. Go to Settings → Inboxes. Click on the specific settings of a website inbox.
+
+Step 2. Go to the “Pre Chat Form” tab.
+
+There are two types of fields possible with the pre-chat form.
+
+1.  Standard fields: These are the primary contact fields––Email, Phone number, and Full name.
+
+2.  Custom fields: These are the fields that are created with custom attributes.
+
+The Pre chat form settings list down both the standard and custom fields.
+
+The columns in the settings of pre-chat forms are described below.
+
+  - Key
+    
+    Field unique identifier
+
+  - Type
+    
+    Type of the field (Text, List, Number, Date, Link, Boolean)
+
+  - Required
+    
+    Is the field required or not
+
+  - Label
+    
+    The label that will be displayed to the visitor on the widget
+
+  - Placeholder
+    
+    The placeholder value
+
+All the fields would be displayed under the pre-chat form settings by default. The admin will be able to do the
+following.
+
+  - Enable/disable fields
+
+  - Change the order of fields
+
+  - Update label/placeholder
+
+  - Enable/Disable validation
+
+Customize your pre-chat form according to your needs. In order to add more fields, add more custom attributes.
+
+What does a pre-chat form look like?
+
+Once the pre-chat form is enabled, it would ask your customers to fill out a form like the one shown below when they
+start a conversation through live chat.
+
+Also, read: Pre chat form + Automations = 🚀
+</p>
+          </div>
+          <span class="text-sm text-slate-600 dark:text-slate-400 font-medium flex items-center">Last updated on Apr 10, 2024</span>
+        </div>
+      </a>
+    </div>
+    <div id="category-block" class="border border-solid border-slate-100 dark:border-slate-800 rounded-lg">
+      <a
+        class="p-4 text-slate-800 dark:text-slate-50 flex justify-between content-center hover:cursor-pointer"
+        href="/hc/user-guide/articles/1677738682-how-to-use-campaigns"
+      >
+        <div class="flex flex-col gap-5">
+          <div class="flex flex-col gap-1">
+            <h3 id="category-name" class="text-lg text-slate-900 tracking-[0.28px] dark:text-slate-50 font-semibold ">How to use Campaigns?</h3>
+            <p class="text-base font-normal text-slate-600 dark:text-slate-200 line-clamp-1 break-all">The Campaigns feature is a way for you to send outbound messages to your customers. There are two types of campaigns in
+Chatwoot:
+
+I. Ongoing campaigns
+
+You can use ongoing campaigns to send frequent outbound messages via website live chat. You can set specific conditions
+that trigger these messages, like when a user spends a certain amount of time on a specific page. By sending these
+messages, you can increase the likelihood of conversions and keep the conversation flowing with your prospects.
+
+II. One-off campaigns
+
+You can use one-off campaigns to send an SMS campaign to a group of contacts. This is an effective way to reach many
+customers at once and make announcements or promote your products/services or specific offers.
+
+How to create an Ongoing Campaign?
+
+Step 1. Click on the &quot;Campaigns&quot; tab in the sidebar. Select &quot;Ongoing&quot; -&gt; &quot;Create an ongoing campaign&quot; button.
+
+Step 2. You will see a modal where you can input the campaign details. Here is an example of creating a campaign for the
+Pricing page:
+
+The fields seen in the form are explained below.
+
+1.  Title
+    
+    Name your campaign for internal reference.
+
+2.  Message
+    
+    Type your outbound message. This is precisely what your customers will see when the campaign is triggered.
+
+3.  Select Inbox
+    
+    Select your website inbox from the dropdown.
+
+4.  Sent by
+    
+    You can send your outbound messages either by a bot or an agent. Make your pick.
+
+5.  URL
+    
+    Enter the URL of the page where this campaign should be triggered.
+    
+    Imp: You can also enter wildcard URLs to run the campaign on subdomains or sub-directories. See this guide to learn
+    more about building a wildcard pattern.
+
+6.  Time on page (seconds)
+    
+    How many seconds should the visitor spend on the given URL before triggering the campaign?
+
+7.  Enable campaign
+    
+    The flag shows whether the campaign is enabled or not.
+
+Step 3. Test it out. Visit the URL specified in the campaign and wait for the time configured in the campaign.
+
+How to create a One-off Campaign?
+
+Step 1. Click on the &quot;Campaigns&quot; tab in the sidebar. Select &quot;One off&quot; -&gt; &quot;Create a one off campaign&quot; button.
+
+Step 2. You will see a modal where you can input the campaign details.
+
+The fields seen in the form are explained below.
+
+1.  Title
+    
+    Name your campaign for internal reference.
+
+2.  Message
+    
+    Type your SMS message to be sent to the customers.
+
+3.  Select Inbox
+    
+    Select your SMS inbox from the dropdown.
+
+4.  Audience
+    
+    You can send this campaign to your contacts grouped under a specific label.
+
+5.  Scheduled time
+    
+    Set a Campaign execution time.
+
+Once you have filled out the fields, click the &quot;Create&quot; button. It will appear on your One-off campaigns page.
+
+How to edit or delete campaigns?
+
+To edit or delete campaigns, open the list of campaigns by visiting &quot;Campaigns&quot; -&gt; Selecting the campaign type. Scroll
+laterally to find the edit and delete options.
+</p>
+          </div>
+          <span class="text-sm text-slate-600 dark:text-slate-400 font-medium flex items-center">Last updated on Apr 10, 2024</span>
+        </div>
+      </a>
+    </div>
+    <div id="category-block" class="border border-solid border-slate-100 dark:border-slate-800 rounded-lg">
+      <a
+        class="p-4 text-slate-800 dark:text-slate-50 flex justify-between content-center hover:cursor-pointer"
+        href="/hc/user-guide/articles/1677689344-how-to-use-interactive-messages"
+      >
+        <div class="flex flex-col gap-5">
+          <div class="flex flex-col gap-1">
+            <h3 id="category-name" class="text-lg text-slate-900 tracking-[0.28px] dark:text-slate-50 font-semibold ">How to create interactive messages?</h3>
+            <p class="text-base font-normal text-slate-600 dark:text-slate-200 line-clamp-1 break-all">Chatwoot lets you create interactive message types like cards and forms inside your Chatwoot Web Widget using the APIs.
+
+You can create these messages using the New Message API.
+
+Payload Samples​
+
+Use the following payload samples as the values to create various interactive messages.
+
+1. Options​
+
+{
+    &quot;content&quot;: &quot;Select one of the items below&quot;,
+    &quot;content_type&quot;: &quot;input_select&quot;,
+    &quot;content_attributes&quot;: {
+        &quot;items&quot;: [
+            { &quot;title&quot;: &quot;Option1&quot;, &quot;value&quot;: &quot;Option 1&quot; },
+            { &quot;title&quot;: &quot;Option2&quot;, &quot;value&quot;: &quot;Option 2&quot; }
+        ]
+    },
+    &quot;private&quot;:false
+}
+
+2. Form​
+
+{
+  &quot;content&quot;: &quot;form&quot;,
+  &quot;content_type&quot;: &quot;form&quot;,
+  &quot;content_attributes&quot;: {
+    &quot;items&quot;: [
+      {
+        &quot;name&quot;: &quot;email&quot;,
+        &quot;placeholder&quot;: &quot;Please enter your email&quot;,
+        &quot;type&quot;: &quot;email&quot;,
+        &quot;label&quot;: &quot;Email&quot;,
+        &quot;default&quot;: &quot;<span class="__cf_email__" data-cfemail="d1a9a8b291a9a8b2ffb2bebc">[email&#160;protected]</span>&quot;
+      },
+      {
+        &quot;name&quot;: &quot;text_aread&quot;,
+        &quot;placeholder&quot;: &quot;Please enter text&quot;,
+        &quot;type&quot;: &quot;text_area&quot;,
+        &quot;label&quot;: &quot;Large Text&quot;,
+        &quot;default&quot;: &quot;Sample text&quot;
+      },
+      {
+        &quot;name&quot;: &quot;text&quot;,
+        &quot;placeholder&quot;: &quot;Please enter text&quot;,
+        &quot;type&quot;: &quot;text&quot;,
+        &quot;label&quot;: &quot;text&quot;,
+        &quot;default&quot;: &quot;sample input&quot;
+      },
+      {
+        &quot;name&quot;: &quot;select&quot;,
+        &quot;label&quot;: &quot;Select Option&quot;,
+        &quot;type&quot;: &quot;select&quot;,
+        &quot;options&quot;: [
+          {
+            &quot;label&quot;: &quot;🌯 Burito&quot;,
+            &quot;value&quot;: &quot;Burito&quot;
+          },
+          {
+            &quot;label&quot;: &quot;🍝 Pasta&quot;,
+            &quot;value&quot;: &quot;Pasta&quot;
+          }
+        ]
+      }
+    ]
+  },
+  &quot;private&quot;: false
+}
+
+3. Cards​
+
+{
+   &quot;content&quot;: &quot;card message&quot;,
+   &quot;content_type&quot;:&quot;cards&quot;,
+   &quot;content_attributes&quot;:{
+      &quot;items&quot;:[
+         {
+            &quot;media_url&quot;:&quot;https://assets.ajio.com/medias/sys_master/root/hdb/h9a/13582024212510/-1117Wx1400H-460345219-white-MODEL.jpg&quot;,
+            &quot;title&quot;:&quot;Nike Shoes 2.0&quot;,
+            &quot;description&quot;:&quot;Running with Nike Shoe 2.0&quot;,
+            &quot;actions&quot;:[
+               {
+                  &quot;type&quot;:&quot;link&quot;,
+                  &quot;text&quot;:&quot;View More&quot;,
+                  &quot;uri&quot;:&quot;google.com&quot;
+               },
+               {
+                  &quot;type&quot;:&quot;postback&quot;,
+                  &quot;text&quot;:&quot;Add to cart&quot;,
+                  &quot;payload&quot;:&quot;ITEM_SELECTED&quot;
+               }
+            ]
+         }
+      ]
+   },
+   &quot;private&quot;:false
+}
+
+4. Articles​
+
+{
+    &quot;content&quot;: &quot;articles&quot;,
+    &quot;content_type&quot;: &quot;article&quot;,
+    &quot;content_attributes&quot;: {
+        &quot;items&quot;: [
+            { &quot;title&quot;: &quot;API start guide&quot;, &quot;description&quot;: &quot;A random start api guide&quot;, &quot;link&quot;: &quot;http://google.com&quot; },
+            { &quot;title&quot;: &quot;Development docs&quot;, &quot;description&quot;: &quot;Development docs and guidelines&quot;, &quot;link&quot;: &quot;http://google.com&quot; }
+        ]
+    },
+    &quot;private&quot;:false
+}
+</p>
+          </div>
+          <span class="text-sm text-slate-600 dark:text-slate-400 font-medium flex items-center">Last updated on Apr 10, 2024</span>
+        </div>
+      </a>
+    </div>
+    <div id="category-block" class="border border-solid border-slate-100 dark:border-slate-800 rounded-lg">
+      <a
+        class="p-4 text-slate-800 dark:text-slate-50 flex justify-between content-center hover:cursor-pointer"
+        href="/hc/user-guide/articles/1677689800-how-to-use-automation"
+      >
+        <div class="flex flex-col gap-5">
+          <div class="flex flex-col gap-1">
+            <h3 id="category-name" class="text-lg text-slate-900 tracking-[0.28px] dark:text-slate-50 font-semibold ">How to use Automation?</h3>
+            <p class="text-base font-normal text-slate-600 dark:text-slate-200 line-clamp-1 break-all">Chatwoot&#39;s automation feature streamlines team workflow by automating repetitive tasks and saving time. It allows for
+various actions such as assigning labels, and teams and routing conversations to the most suitable agent, enabling the
+team to focus on their core responsibilities and spend less time on manual tasks.
+
+How does Automation work?
+
+An automation rule is made up of three things––An Event, Conditions, and Actions. The Event is the trigger for
+automation to perform itself. The conditions are criteria that must be met before the actions are executed. The Actions
+are tasks that will be executed when the conditions are met.
+
+Automation Events
+
+Automation Events are triggers that initiate the execution of automation. Chatwoot currently offers three types of
+events.
+
+1.  Conversation created: A trigger/event initiated when a new conversation is created. This includes conversations
+    created in all channels.
+
+2.  Conversation updated: A trigger/event initiated when a conversation is updated.
+
+3.  Message created: A trigger/event initiated when a new message in a conversation is created.
+
+4.  Conversation opened: A trigger/event initiated when a previously snoozed, resolved, or pending conversation is
+    opened again.
+
+Automation Conditions
+
+Conditions are the criteria that must be met before the actions are performed. They are evaluated in the order they are
+defined.
+
+Conditions depend on the type of event you select. Here is a comprehensive list:
+
+Automation Actions
+
+Actions are tasks/processes that are executed whenever respective conditions are met. Chatwoot currently supports the
+following actions:
+
+  - Assign to agent
+
+  - Assign a team
+
+  - Add a label
+
+  - Send an email to team
+
+  - Send an email transcript
+
+  - Mute conversation
+
+  - Snooze conversation
+
+  - Resolve conversation
+
+  - Send Webhook Event
+
+  - Cancel
+
+  - Send Attachment
+
+  - Send a message
+
+These actions are available irrespective of the Events or Conditions you choose.
+
+How to create an Automation rule?
+
+Step 1. Go to Settings → Automation. Click on the “Add Automation Rule” button.
+
+Step 2. An automation rule creation modal will open up. Start filling the fields as listed below.
+
+1.  Give your automation a name to easily refer to it later.
+
+2.  Add a description (optional).
+
+3.  Select an event from the dropdown menu.
+
+4.  Add conditions. Use equal to or not equal to operators to define the conditions.
+
+5.  Add actions.
+
+You can add multiple conditions and actions as well. Use AND, OR operators to do this.
+
+Example
+
+You want to assign all new conversations to the France sales team whenever the Browser language is French. Here’s how
+you can create an automation rule for this –
+
+1.  Add a name and a description.
+
+2.  Select event as Conversation Created.
+
+3.  Add two conditions and join them with the AND operator. Condition 1: Conversation Status is Open, and
+    Condition 2: Browser Language is Francais (fr) from the dropdown.
+
+4.  Add an action - Assign a team and select the team France sales from the dropdown. (You need to create your team
+    first).
+    
+    How to pause, edit, clone, and delete automation rules?
+    
+    Your list of Automation rules appears under “Automations”. You can view this page by going to Settings → Automation.
+    You will find a set of quick actions here:
+    
+    To pause an automation rule:
+    
+    Toggle the switch off under the “Active” column.
+    
+    To edit a rule:
+    
+    Click on the pencil icon.
+    
+    To clone a rule:
+    
+    Click on the copy icon.
+    
+    To delete a rule:
+    
+    Click on the red cross icon.
+</p>
+          </div>
+          <span class="text-sm text-slate-600 dark:text-slate-400 font-medium flex items-center">Last updated on Apr 10, 2024</span>
+        </div>
+      </a>
+    </div>
+    <div id="category-block" class="border border-solid border-slate-100 dark:border-slate-800 rounded-lg">
+      <a
+        class="p-4 text-slate-800 dark:text-slate-50 flex justify-between content-center hover:cursor-pointer"
+        href="/hc/user-guide/articles/1677691027-how-to-setup-a-web_socket-connection"
+      >
+        <div class="flex flex-col gap-5">
+          <div class="flex flex-col gap-1">
+            <h3 id="category-name" class="text-lg text-slate-900 tracking-[0.28px] dark:text-slate-50 font-semibold ">How to setup a WebSocket connection?</h3>
+            <p class="text-base font-normal text-slate-600 dark:text-slate-200 line-clamp-1 break-all">WebSockets establish a continuous connection between the client and server, enabling bi-directional communication.
+Chatwoot utilizes this connection to provide real-time updates about platform events. To connect to the Chatwoot
+WebSocket, simply provide a token and follow the setup instructions outlined in this guide.
+
+Note: This feature is experimental, and the documentation may change with each release. Additionally, backward
+compatibility cannot be guaranteed, so it is important to ensure you are using the latest version of the implementation.
+
+Why should I use a WebSocket connection?
+
+A WebSocket connection allows for real-time data updates, making it ideal for clients such as an Android or iOS client
+SDK for Chatwoot. This helps update the dashboard without the need to reload the page. Hence, it can enhance the user
+experience and improve an agent&#39;s productivity.
+
+How to set up a WebSocket connection with Chatwoot?
+
+To set up a WebSocket connection with Chatwoot, you need to initiate a connection with the authentication PubSub token
+provided by Chatwoot. The URL for the connection is wss://&lt;your-installation-url&gt;/cable. If you are using Chatwoot
+Cloud, you can use wss://app.chatwoot.com/cable as the URL.
+
+A PubSub token is a token that is used to authenticate a client when connecting to a PubSub (publish-subscribe) service.
+The client must present this token to the service in order to establish a connection and begin publishing or subscribing
+to messages.
+
+There are two types of PubSub tokens available in Chatwoot, as listed below.
+
+1.  User PubSub Token: This token has the privileges of an agent/admin and would receive all of the events listed later
+    on the page. You can get the PubSub token by calling the Profile API.
+
+2.  Contact PubSub Token: Chatwoot generates a unique PubSub token for each session a contact has. This token can be
+    used to connect to the WebSocket and receive real-time updates for the same session. When a contact is created
+    through the public APIs, the pubsub_token is included in the response payload. This token only grants access to
+    events related to the current session, such as conversation.created,
+     conversation.status_changed, message.created, message.updated, conversation_typing_on, conversation_typing_off and presence.update.
+
+Please refer Client APIs to build real time customer facing integrations using Chatwoot.
+
+Note: This token may be rotated regularly based on your installation type. Please ensure that you are using the latest
+token.
+
+How to connect to Chatwoot WebSocket?
+
+To connect to the Chatwoot WebSocket, use the command subscribe and include your pubSubToken, accountId, and userId (if
+using a user token) in the connection request. Here is an example of how you can connect with Chatwoot.
+
+// Add a helper method to convert JSON to a string
+const stringify = (payload = {}) =&gt; JSON.stringify(payload);
+
+const pubSubToken = &quot;&lt;contact/user-pub-sub-token&gt;&quot;;
+const accountId = &quot;&lt;your-account-id-in-integer&gt;&quot;;
+const userId = &quot;&lt;user-id-in-integer-if-using-user-token&gt;&quot;;
+const connection = new WebSocket(
+  &quot;wss://app.chatwoot.com/cable&quot;
+);
+
+connection.send(
+  stringify({
+    command: &quot;subscribe&quot;,
+    identifier: stringify({
+      channel: &quot;RoomChannel&quot;,
+      pubsub_token: pubSubToken,
+      account_id: accountId,
+      user_id: userId,
+    }),
+  })
+);
+
+// The expected string in connection.send is of the format:
+// {&quot;command&quot;:&quot;subscribe&quot;,&quot;identifier&quot;:&quot;{\\&quot;channel\\&quot;:\\&quot;RoomChannel\\&quot;,\\&quot;pubsub_token\\&quot;:\\&quot;your-pubsub-token\\&quot;,\\&quot;account_id\\&quot;: account_id_integer,\\&quot;user_id\\&quot;:user_id_integer }&quot;}
+
+Publishing presence to the WebSocket server
+
+To keep your users’ status online in Chatwoot, you can send a presence update event to Chatwoot every 30 seconds. This
+action would keep the status of the agent/contact online.
+
+How to update the presence of an agent/admin?
+
+To update the presence of an agent or admin, send the following payload to the server:
+
+const userPayload = stringify({
+  command: &quot;message&quot;,
+  identifier: stringify({
+    channel: &quot;RoomChannel&quot;,
+    pubsub_token: &quot;&lt;user-pubsub-token&gt;&quot;,
+    account_id: accountId,
+    user_id: userId,
+  }),
+  data: stringify({ action: &quot;update_presence&quot; }),
+});
+
+connection.send(userPayload);
+// The expected string in connection.send is of the format:
+// {&quot;command&quot;:&quot;message&quot;,&quot;identifier&quot;:&quot;{\\&quot;channel\\&quot;:\\&quot;RoomChannel\\&quot;,\\&quot;pubsub_token\\&quot;:\\&quot;your-pubsub-token\\&quot;,\\&quot;account_id\\&quot;: account_id_integer,\\&quot;user_id\\&quot;:user_id_integer &quot;,&quot;data&quot;:&quot;{\\&quot;action\\&quot;:\\&quot;update_presence\\&quot;}&quot;}
+
+How to update the presence of a contact?
+
+To update the presence of a contact, send the following payload to the server:
+
+const agentPayload = stringify({
+  command: &quot;message&quot;,
+  identifier: stringify({
+    channel: &quot;RoomChannel&quot;,
+    pubsub_token: &quot;&lt;user-pubsub-token&gt;&quot;,
+  }),
+  data: stringify({ action: &quot;update_presence&quot; }),
+});
+
+connection.send(agentPayload);
+// The expected string in connection.send is of the format:
+// {&quot;command&quot;:&quot;message&quot;,&quot;identifier&quot;:&quot;{\\&quot;channel\\&quot;:\\&quot;RoomChannel\\&quot;,\\&quot;pubsub_token\\&quot;:\\&quot;your-pubsub-token\\&quot;,&quot;data&quot;:&quot;{\\&quot;action\\&quot;:\\&quot;update_presence\\&quot;}&quot;}
+
+WebSocket Payload
+
+Objects
+
+An event can contain any of the following objects as payload. Different types of objects supported in Chatwoot are as
+follows.
+
+Conversation
+
+The following payload will be returned for a conversation.
+
+{
+  &quot;additional_attributes&quot;: {
+    &quot;browser&quot;: {
+      &quot;device_name&quot;: &quot;string&quot;,
+      &quot;browser_name&quot;: &quot;string&quot;,
+      &quot;platform_name&quot;: &quot;string&quot;,
+      &quot;browser_version&quot;: &quot;string&quot;,
+      &quot;platform_version&quot;: &quot;string&quot;
+    },
+    &quot;referer&quot;: &quot;string&quot;,
+    &quot;initiated_at&quot;: {
+      &quot;timestamp&quot;: &quot;iso-datetime&quot;
+    }
+  },
+  &quot;can_reply&quot;: &quot;boolean&quot;,
+  &quot;channel&quot;: &quot;string&quot;,
+  &quot;id&quot;: &quot;integer&quot;,
+  &quot;inbox_id&quot;: &quot;integer&quot;,
+  &quot;contact_inbox&quot;: {
+    &quot;id&quot;: &quot;integer&quot;,
+    &quot;contact_id&quot;: &quot;integer&quot;,
+    &quot;inbox_id&quot;: &quot;integer&quot;,
+    &quot;source_id&quot;: &quot;string&quot;,
+    &quot;created_at&quot;: &quot;datetime&quot;,
+    &quot;updated_at&quot;: &quot;datetime&quot;,
+    &quot;hmac_verified&quot;: &quot;boolean&quot;
+  },
+  &quot;messages&quot;: [&quot;Array of message objects&quot;],
+  &quot;meta&quot;: {
+    &quot;sender&quot;: {
+      // Contact Object
+    },
+    &quot;assignee&quot;: {
+      // User Object
+    }
+  },
+  &quot;status&quot;: &quot;string&quot;,
+  &quot;unread_count&quot;: &quot;integer&quot;,
+  &quot;agent_last_seen_at&quot;: &quot;unix-timestamp&quot;,
+  &quot;contact_last_seen_at&quot;: &quot;unix-timestamp&quot;,
+  &quot;timestamp&quot;: &quot;unix-timestamp&quot;,
+  &quot;account_id&quot;: &quot;integer&quot;
+}
+
+Contact
+
+The following payload will be returned for a contact.
+
+{
+  &quot;additional_attributes&quot;: &quot;object&quot;,
+  &quot;custom_attributes&quot;: &quot;object&quot;,
+  &quot;email&quot;: &quot;string&quot;,
+  &quot;id&quot;: &quot;integer&quot;,
+  &quot;identifier&quot;: &quot;string or null&quot;,
+  &quot;name&quot;: &quot;string&quot;,
+  &quot;phone_number&quot;: &quot;string or null&quot;,
+  &quot;thumbnail&quot;: &quot;string&quot;
+}
+
+User
+
+The following payload will be returned for an agent/admin.
+
+{
+  &quot;id&quot;: &quot;integer&quot;,
+  &quot;name&quot;: &quot;string&quot;,
+  &quot;available_name&quot;: &quot;string&quot;,
+  &quot;avatar_url&quot;: &quot;string&quot;,
+  &quot;availability_status&quot;: &quot;string&quot;,
+  &quot;thumbnail&quot;: &quot;string&quot;
+}
+
+Message
+
+The following payload will be returned for a message.
+
+{
+  &quot;id&quot;: &quot;integer&quot;,
+  &quot;content&quot;: &quot;string&quot;,
+  &quot;account_id&quot;: &quot;integer&quot;,
+  &quot;inbox_id&quot;: &quot;integer&quot;,
+  &quot;message_type&quot;: &quot;integer&quot;,
+  &quot;created_at&quot;: &quot;unix-timestamp&quot;,
+  &quot;updated_at&quot;: &quot;datetime&quot;,
+  &quot;private&quot;: &quot;boolean&quot;,
+  &quot;status&quot;: &quot;string&quot;,
+  &quot;source_id&quot;: &quot;string / null&quot;,
+  &quot;content_type&quot;: &quot;string&quot;,
+  &quot;content_attributes&quot;: &quot;object&quot;,
+  &quot;sender_type&quot;: &quot;string&quot;,
+  &quot;sender_id&quot;: &quot;integer&quot;,
+  &quot;external_source_ids&quot;: &quot;object&quot;,
+  &quot;sender&quot;: {
+    &quot;type&quot;: &quot;string - contact/user&quot;
+    // User or Contact Object
+  }
+}
+
+Notification
+
+The following payload will be returned for a notification.
+
+{
+  &quot;id&quot;: &quot;integer&quot;,
+  &quot;notification_type&quot;: &quot;string&quot;,
+  &quot;primary_actor_type&quot;: &quot;string&quot;,
+  &quot;primary_actor_id&quot;: &quot;integer&quot;,
+  &quot;primary_actor&quot;: {
+    &quot;can_reply&quot;: &quot;boolean&quot;,
+    &quot;channel&quot;: &quot;string&quot;,
+    &quot;id&quot;: &quot;integer&quot;,
+    &quot;inbox_id&quot;: &quot;integer&quot;,
+    &quot;meta&quot;: {
+      &quot;assignee&quot;: {
+        &quot;id&quot;: &quot;integer&quot;,
+        &quot;name&quot;: &quot;string&quot;,
+        &quot;available_name&quot;: &quot;string&quot;,
+        &quot;avatar_url&quot;: &quot;string&quot;,
+        &quot;type&quot;: &quot;user&quot;,
+        &quot;availability_status&quot;: &quot;string&quot;,
+        &quot;thumbnail&quot;: &quot;string&quot;
+      },
+      &quot;hmac_verified&quot;: &quot;boolean&quot;
+    },
+    &quot;agent_last_seen_at&quot;: &quot;unix-timestamp&quot;,
+    &quot;contact_last_seen_at&quot;: &quot;unix-timestamp&quot;,
+    &quot;timestamp&quot;: &quot;unix-timestamp&quot;,
+  },
+  &quot;read_at&quot;: &quot;unix-timestamp&quot;,
+  &quot;secondary_actor&quot;: &quot;object/null&quot;,
+  &quot;created_at&quot;:&quot;unix-timestamp&quot;,
+  &quot;account_id&quot;: &quot;integer&quot;,
+  &quot;push_message_title&quot;: &quot;string&quot;
+}
+
+Identifier
+
+Each event will have an identifier attribute in the following format.
+
+{
+  &quot;identifier&quot;: &quot;{\\&quot;channel\\&quot;:\\&quot;RoomChannel\\&quot;,\\&quot;pubsub_token\\&quot;:\\&quot;token\\&quot;,\\&quot;account_id\\&quot;:id,\\&quot;user_id\\&quot;:user_id}&quot;
+}
+
+Message
+
+Each event will include a message attribute which we return the event name as well as the data associated with it. To
+see the list of events, refer the documentation below.
+
+Types of Events
+
+conversation.created
+
+This event is triggered when a new conversation is initiated. If subscribing to the contact&#39;s PubSub token, this event
+will only include data related to the specific session associated with the PubSub token.
+
+Available to: agent/admin, contact
+
+{
+  &quot;message&quot;: {
+    &quot;event&quot;: &quot;conversation.created&quot;,
+    &quot;data&quot;: {
+      // Conversation object will be available here
+    }
+  }
+}
+
+conversation.read
+
+This event is triggered and sent to the agents/admins who have access to the inbox, when a contact has read a message.
+
+Available to: agent/admin
+
+{
+  &quot;message&quot;: {
+    &quot;event&quot;: &quot;conversation.read&quot;,
+    &quot;data&quot;: {
+      // Conversation object will be available here
+    }
+  }
+}
+
+message.created
+
+This event is triggered and sent to the agents, admins, contacts when a new message is created in a conversation they
+have access to.
+
+Available to: agent/admin, contact
+
+{
+  &quot;message&quot;: {
+    &quot;event&quot;: &quot;message.created&quot;,
+    &quot;data&quot;: {
+      // Message object will be available here
+    }
+  }
+}
+
+message.updated
+
+This event is triggered and sent to the agents, admins, contacts when a message is updated in a conversation they have
+access to.
+
+Available to: agent/admin, contact
+
+{
+  &quot;message&quot;: {
+    &quot;event&quot;: &quot;message.updated&quot;,
+    &quot;data&quot;: {
+      // Message object will be available here
+    }
+  }
+}
+
+conversation.status_changed
+
+This event is sent to the agents, admins, contacts when a conversation status is updated.
+
+Available to: agent/admin, contact
+
+{
+  &quot;message&quot;: {
+    &quot;event&quot;: &quot;conversation.status_changed&quot;,
+    &quot;data&quot;: {
+      // Conversation object will be available here
+    }
+  }
+}
+
+conversation.typing_on
+
+This event is sent to the agents, admins, contacts when a contact or an agent starts typing a response.
+
+Available to: agent/admin, contact
+
+{
+  &quot;message&quot;: {
+    &quot;event&quot;: &quot;conversation.typing_on&quot;,
+    &quot;data&quot;: {
+      &quot;conversation&quot;: {
+        // Conversation object will be available here
+      },
+      &quot;user&quot;: {
+        // Contact / Agent,Admin User object will be available here.
+      },
+      &quot;is_private&quot;: &quot;boolean&quot;, // Shows whether the agent is typing a private note or not.
+      &quot;account_id&quot;: &quot;integer&quot;
+    }
+  }
+}
+
+conversation.typing_off
+
+This event is sent to the agents, admins, contacts when a contact or an agent ends typing a response.
+
+Available to: agent/admin, contact
+
+{
+  &quot;message&quot;: {
+    &quot;event&quot;: &quot;conversation.typing_off&quot;,
+    &quot;data&quot;: {
+      &quot;conversation&quot;: {
+        // Conversation object will be available here
+      },
+      &quot;user&quot;: {
+        // Contact / User object will be available here.
+      },
+      &quot;account_id&quot;: &quot;integer&quot;
+    }
+  }
+}
+
+assignee.changed
+
+This event is sent to the agents/admins with access to an inbox when the assigned agent is changed.
+
+Available to: agent/admin
+
+{
+  &quot;message&quot;: {
+    &quot;event&quot;: &quot;assignee.changed&quot;,
+    &quot;data&quot;: {
+      // Conversation object will be available here
+    }
+  }
+}
+
+team.changed
+
+This event is sent to the agents/admins with access to an inbox when the assigned team is changed.
+
+Available to: agent/admin
+
+{
+  &quot;message&quot;: {
+    &quot;event&quot;: &quot;team.changed&quot;,
+    &quot;data&quot;: {
+      // Conversation object will be available here
+    }
+  }
+}
+
+conversation.contact_changed
+
+This event is sent to the agents/admins when two contacts are merged all their conversations are consolidated under one
+contact.
+
+Available to: agent/admin
+
+{
+  &quot;message&quot;: {
+    &quot;event&quot;: &quot;conversation.contact_changed&quot;,
+    &quot;data&quot;: {
+      // Conversation object will be available here
+    }
+  }
+}
+
+contact.created
+
+This event is sent to the agents/admins when a contact is created.
+
+Available to: agent/admin
+
+{
+  &quot;message&quot;: {
+    &quot;event&quot;: &quot;contact.created&quot;,
+    &quot;data&quot;: {
+      // Contact object will be available here
+    }
+  }
+}
+
+contact.updated
+
+This event is sent to the agents/admins when a contact is updated.
+
+Available to: agent/admin
+
+{
+  &quot;message&quot;: {
+    &quot;event&quot;: &quot;contact.updated&quot;,
+    &quot;data&quot;: {
+      // Contact object will be available here
+    }
+  }
+}
+
+presence.update
+
+Available for both agent and the contact, this event provides real-time updates on the availability status of the users
+in the system. The event delivered to contacts will not include information about other contacts&#39; availability status.
+
+Available to: agent/admin
+
+{
+  &quot;message&quot;: {
+    &quot;event&quot;: &quot;presence.update&quot;,
+    &quot;data&quot;: {
+      &quot;account_id&quot;: &quot;integer&quot;,
+      &quot;users&quot;: {
+        &quot;user-id&quot;: &quot;string&quot;
+      },
+      &quot;contacts&quot;: {
+        &quot;contact-id&quot;: &quot;string&quot;
+      }
+    }
+  }
+}
+
+notification_created
+
+This event is sent to the agents/admins when a notification is created.
+
+Available to: agent/admin
+</p>
+          </div>
+          <span class="text-sm text-slate-600 dark:text-slate-400 font-medium flex items-center">Last updated on Apr 17, 2023</span>
+        </div>
+      </a>
+    </div>
+    <div id="category-block" class="border border-solid border-slate-100 dark:border-slate-800 rounded-lg">
+      <a
+        class="p-4 text-slate-800 dark:text-slate-50 flex justify-between content-center hover:cursor-pointer"
+        href="/hc/user-guide/articles/1679579699-template-variables"
+      >
+        <div class="flex flex-col gap-5">
+          <div class="flex flex-col gap-1">
+            <h3 id="category-name" class="text-lg text-slate-900 tracking-[0.28px] dark:text-slate-50 font-semibold ">How to use template variables?</h3>
+            <p class="text-base font-normal text-slate-600 dark:text-slate-200 line-clamp-1 break-all">With template variables, you can personalize your messages by inserting dynamic content tailored to each recipient. By
+adding placeholders in your messages, you can easily customize your communications with information such as a customer&#39;s
+name, order number, or other details.
+
+For e.g., If you send a message Hey {{ contact.name }}, how may I help you?, Chatwoot will pick the contact name and
+send a message like Hey John, how may I help you?.
+
+You can also utilize variables in canned responses, macros, and automation.
+
+Creating template variables
+
+To use a variable, type two double curly brackets {{ when composing a new message or creating a canned response. The
+variables will appear, and you can select the one you&#39;d like to use.
+
+The available template variables are:
+
+  - conversation.id
+    
+    ~ For the numeric version of the conversation ID.
+
+  - contact.id
+    
+    ~ For the numeric version of the contact ID.
+
+  - contact.name
+    
+    ~ For the contact&#39;s full name.
+
+  - contact.first_name
+
+  - contact.last_name
+
+  - contact.phone_number
+
+  - agent.name
+
+  - agent.first_name
+
+  - agent.last_name
+
+  - agent.phone_number
+
+What if I send a non-existent variable?
+
+If you try to send an undefined variable, Chatwoot will show a warning.
+
+How to add a fallback text?
+
+If a defined variable cannot be populated by the system, a fallback text can be used to replace the intended value. For
+e.g., if the variable contact.first_name cannot be populated, a suitable fallback text could be &#39;there&#39;.
+
+When defining a fallback text, make sure you surround it with single quotes. Here is an example: {{ contact.first_name
+|| &#39;there&#39;}}.
+</p>
+          </div>
+          <span class="text-sm text-slate-600 dark:text-slate-400 font-medium flex items-center">Last updated on May 15, 2023</span>
+        </div>
+      </a>
+    </div>
+    <div id="category-block" class="border border-solid border-slate-100 dark:border-slate-800 rounded-lg">
+      <a
+        class="p-4 text-slate-800 dark:text-slate-50 flex justify-between content-center hover:cursor-pointer"
+        href="/hc/user-guide/articles/1679978392-how-to-use-macros"
+      >
+        <div class="flex flex-col gap-5">
+          <div class="flex flex-col gap-1">
+            <h3 id="category-name" class="text-lg text-slate-900 tracking-[0.28px] dark:text-slate-50 font-semibold ">How to use Macros?</h3>
+            <p class="text-base font-normal text-slate-600 dark:text-slate-200 line-clamp-1 break-all">A macro is a set of sequential saved actions, like labeling a conversation, sending an email transcript, sending an
+attachment, etc., which you can define from your dashboard.
+
+As a support agent, you will find that you need to repeat the same set of actions often. Here is an example: Whenever
+you receive a demo request, you assign the Sales team, send a standard message on how to book a slot, add
+the Sales label, and snooze the conversation. Or, whenever you receive spam, you send the same message about how
+they&#39;ve come to the wrong place, assign the Spam label, and close the conversation.
+
+Doing all these actions one-by-one, and multiple times a day can be painful and time-consuming. Instead, you can run a
+macro.
+
+This guide explains, with examples, how to create macros––personal or public––and how to use them.
+
+How to create a macro?
+
+Step 1. Go to Settings -&gt; Macros -&gt; &quot;Add a new macro&quot;.
+
+Step 2. You&#39;ll see a macro setup screen. Here, you can create a flow of the actions that must be performed when this
+macro is executed. You can also name your macro for internal reference in the right sidebar.
+
+You can start by selecting an action from the dropdown. The currently available actions are shown below.
+
+Select an action and set it up accordingly. When done, continue adding more actions.
+
+An example setup of a macro
+
+Here is an example of the sequential actions performed whenever the Paper Layer team receives a query from a customer on
+the free plan.
+
+Please note that the order in which you set these actions defines the order in which they will be performed.
+
+Step 3. Set the visibility for your macro. If you are creating it for your personal use, set &quot;Private&quot;. If you want your
+team to be able to use it, set the visibility to &quot;Public.&quot;
+
+Step 4. Click the &quot;Save macro&quot; button on the bottom-right of the setup page.
+
+Your macro is now ready to use!
+
+How to execute a macro?
+
+Step 1. Locate the &quot;Macros&quot; section in the right sidebar of your chat window. Click the plus sign to expand it. This
+will show you the list of the macros created for your account – both private to you and public.
+
+Step 2. Preview the macro if you are unsure of the actions it would perform. To preview, click the &quot;i&quot; icon. It would
+pop up a preview of the actions set in the specific macro.
+
+Step 3. Execute the macro by clicking the play button. This would automatically perform all the actions in the defined
+sequence in a split second. You&#39;ll be able to see the respective success messages for different actions. Here&#39;s an
+example:
+
+How to edit or delete a macro?
+
+To edit or delete macros, open the list of macros by visiting Settings -&gt; Macros. Find the specific macro and use the
+corresponding edit or delete button, as shown in the screenshot below.
+</p>
+          </div>
+          <span class="text-sm text-slate-600 dark:text-slate-400 font-medium flex items-center">Last updated on Aug 21, 2024</span>
+        </div>
+      </a>
+    </div>
+    <div id="category-block" class="border border-solid border-slate-100 dark:border-slate-800 rounded-lg">
+      <a
+        class="p-4 text-slate-800 dark:text-slate-50 flex justify-between content-center hover:cursor-pointer"
+        href="/hc/user-guide/articles/1692251809-how-to-use-audit-logs"
+      >
+        <div class="flex flex-col gap-5">
+          <div class="flex flex-col gap-1">
+            <h3 id="category-name" class="text-lg text-slate-900 tracking-[0.28px] dark:text-slate-50 font-semibold ">How to use Audit Logs?</h3>
+            <p class="text-base font-normal text-slate-600 dark:text-slate-200 line-clamp-1 break-all">Audit Logs is an Enterprise feature. This keeps a record of the activities occurring in your account, which you can
+track to audit your account, team, or services. Essentially, audit logs answer the four W&#39;s for you:
+
+  - Who
+
+  - What
+
+  - When
+
+  - Where
+
+Or, who did what, when and from where?
+
+Where to find the Audit Logs within Chatwoot?
+
+Step 1. If the feature is available to you, you can find it by going to &#39;Settings&#39; -&gt; &#39;Audit Logs&#39;.
+
+Step 2. Browse through your logs. Scroll down to find your desired entries or use the navigation to switch pages.
+
+Pro tip: Use cmd/ctrl + F to quickly search for a desired entry.
+
+You will find the entries under three headers: Activity, Time and IP Address.
+
+Activities tracked through Audit Logs
+
+Whenever any of the following activities occurs within your account, an entry is created along with the date and
+timestamp, and the IP address. See the full list below.
+
+User activity logs
+
+  - &lt;Name | Email&gt; changed self status to online, offline, busy
+
+  - &lt;Name | Email&gt; signed in
+
+  - &lt;Name | Email&gt; signed out
+
+  - &lt;Name | Email&gt; changed the availability status of &lt;Name | Email&gt; to &lt;online | offline | busy&gt;
+
+  - &lt;Name | Email&gt; invited the user  as an &lt;agent | admin&gt;
+
+  - &lt;Name | Email&gt; changed the role of the user  to &lt;agent | admin&gt;
+
+Account activity logs
+
+  - &lt;Name | Email&gt; updated the account configuration.
+
+Automation rule logs
+
+  - &lt;Name | Email&gt; created a new automation rule (#rule-id)
+
+  - &lt;Name | Email&gt; updated an automation rule (#rule-id)
+
+  - &lt;Name | Email&gt; deleted an automation rule (#rule-id)
+
+Macro logs
+
+  - &lt;Name | Email&gt; created a new macro (#macro-id)
+
+  - &lt;Name | Email&gt; updated a macro (#macro-id)
+
+  - &lt;Name | Email&gt; deleted a macro (#macro-id)
+
+Inbox logs
+
+  - &lt;Name | Email&gt; created a new inbox (#inbox-id)
+
+  - &lt;Name | Email&gt; updated an inbox (#inbox-id)
+
+  - &lt;Name | Email&gt; deleted an inbox (#inbox-id)
+
+  - &lt;Name | Email&gt; added &lt;Name1 | Email1&gt;, &lt;Name2 | Email 2&gt; to the inbox (#inbox-id)
+
+  - &lt;Name | Email&gt; removed &lt;Name1 | Email1&gt;, &lt;Name2 | Email 2&gt; from the inbox (#inbox-id)
+
+Webhooks logs
+
+  - &lt;Name | Email&gt; created a new webhook (#webook-id)
+
+  - &lt;Name | Email&gt; updated a webhook (#webhook-id)
+
+  - &lt;Name | Email&gt; deleted a webhook (#webhook-id)
+
+Team logs
+
+  - &lt;Name | Email&gt; created a new team (#team-id)
+
+  - &lt;Name | Email&gt; updated a team (#team-id)
+
+  - &lt;Name | Email&gt; deleted a team (#team-id)
+
+  - &lt;Name | Email&gt; added &lt;Name1 | Email1&gt;, &lt;Name2 | Email 2&gt; to the team (#team-id)
+
+  - &lt;Name | Email&gt; remove &lt;Name1 | Email1&gt;, &lt;Name2 | Email 2&gt; from the team (#team-id)
+</p>
+          </div>
+          <span class="text-sm text-slate-600 dark:text-slate-400 font-medium flex items-center">Last updated on Aug 07, 2024</span>
+        </div>
+      </a>
+    </div>
+    <div id="category-block" class="border border-solid border-slate-100 dark:border-slate-800 rounded-lg">
+      <a
+        class="p-4 text-slate-800 dark:text-slate-50 flex justify-between content-center hover:cursor-pointer"
+        href="/hc/user-guide/articles/1712785075-wildcard-url-support-in-website-live_chat-campaigns"
+      >
+        <div class="flex flex-col gap-5">
+          <div class="flex flex-col gap-1">
+            <h3 id="category-name" class="text-lg text-slate-900 tracking-[0.28px] dark:text-slate-50 font-semibold ">Wildcard URL support in website live-chat campaigns</h3>
+            <p class="text-base font-normal text-slate-600 dark:text-slate-200 line-clamp-1 break-all">The website live-chat campaigns support wild card URL patterns. While building a URL pattern, consider the following
+behavior in mind.
+
+In Chatwoot, every URL pattern should start with http:// or https://.
+
+Running the campaign on the exact URL​
+
+If you add an exact URL like https://chatwoot.com/app, then the URLs with trailing slashes or the URL params or the hash
+params would not match. Some examples for exact match definitions are as follows.
+
+  - https://chatwoot.com/app would match https://chatwoot.com/app/ or ``https://chatwoot.com/app?test_param=1`
+
+  - https://chatwoot.com/app?test_param=test_value would not
+    match https://chatwoot.com/app or https://chatwoot.com/app#test_hash_param
+
+Running the campaign ignoring the URL parameters​
+
+To ignore the URL params or hash params, you can add a trailing slash in the URL. For
+eg: https://chatwoot.com/app/ would match all the following URLs.
+
+  - https://chatwoot.com/app/
+
+  - https://chatwoot.com/app
+
+  - https://chatwoot.com/app/?test=1
+
+  - https://chatwoot.com/app/#test
+
+Running the campaign in all sub-directories​
+
+You can use the * character in the URL if you want to match all the sub-directories. For
+eg: https://chatwoot.com/* would match to the following URLs
+
+  - https://chatwoot.com/
+
+  - https://chatwoot.com/app
+
+  - https://chatwoot.com/app/subdirectory
+
+Running the campaign in all subdomains​
+
+To match the current domain and subdomains, you can use the pattern {*.}? in the URL. For
+eg: https://{*.}?chatwoot.com/ would match to the following URLs
+
+  - https://chatwoot.com
+
+  - https://app.chatwoot.com
+
+  - https://www.chatwoot.com
+</p>
+          </div>
+          <span class="text-sm text-slate-600 dark:text-slate-400 font-medium flex items-center">Last updated on Apr 10, 2024</span>
+        </div>
+      </a>
+    </div>
+    <div id="category-block" class="border border-solid border-slate-100 dark:border-slate-800 rounded-lg">
+      <a
+        class="p-4 text-slate-800 dark:text-slate-50 flex justify-between content-center hover:cursor-pointer"
+        href="/hc/user-guide/articles/1713167310-service-level-agreemtns"
+      >
+        <div class="flex flex-col gap-5">
+          <div class="flex flex-col gap-1">
+            <h3 id="category-name" class="text-lg text-slate-900 tracking-[0.28px] dark:text-slate-50 font-semibold ">Service Level Agreements</h3>
+            <p class="text-base font-normal text-slate-600 dark:text-slate-200 line-clamp-1 break-all">As the service provider, your Service Level Agreements (SLAs) are contractual arrangements between you and your
+customers that define the level of service you commit to deliver. Your SLAs specify the expected performance metrics,
+such as response times, availability, and resolution times, that you have agreed to provide. These SLAs hold you, as the
+service provider, accountable for the quality of service you deliver, ensuring a consistent and reliable level of
+support for your customers.
+
+Chatwoot allows you to track the following metrics:
+
+  - FRT (First Response Time): This metric refers to the time it takes for the agent to respond to a customer&#39;s initial
+    inquiry or request. It is a critical measure of responsiveness, as customers expect prompt attention to their issues
+    or questions.
+
+  - NRT (Next Response Time): This metric focuses on the time between the customer&#39;s follow-up message and the agent&#39;s
+    subsequent response. It ensures that the provider maintains a consistent level of engagement and keeps the
+    conversation moving forward.
+
+  - RT (Resolution Time): This metric captures the total time it takes for the agent to fully resolve the customer&#39;s
+    issue or query, from the initial contact to the final resolution. It is a key indicator of the provider&#39;s efficiency
+    and effectiveness in addressing customer needs.
+
+Creating an SLA
+
+You can configure SLAs from the settings page, an admin is allowed to create and delete SLAs, please note that you
+cannot modify or change an SLA once it&#39;s created. To create an SLA, you need to add at-least one metric to be tracked.
+
+Applying an SLA
+
+You can use an automation rule to assign an SLA when a conversation event is triggered. Here&#39;s an example of assigning
+the &quot;Enterprise P0&quot; SLA when a conversation is created by a specific email address and the priority is set to Urgent.
+
+Once a conversation matches the SLA conditions and the events, the SLA policy is automatically applied. Once an SLA is
+applied, it cannot be removed from the conversation.
+
+Conversations with an active SLA, which is close to a threshold will show up in the UI as follows
+</p>
+          </div>
+          <span class="text-sm text-slate-600 dark:text-slate-400 font-medium flex items-center">Last updated on Apr 15, 2024</span>
+        </div>
+      </a>
+    </div>
+    <div id="category-block" class="border border-solid border-slate-100 dark:border-slate-800 rounded-lg">
+      <a
+        class="p-4 text-slate-800 dark:text-slate-50 flex justify-between content-center hover:cursor-pointer"
+        href="/hc/user-guide/articles/1740546374-how-does-sorting-work"
+      >
+        <div class="flex flex-col gap-5">
+          <div class="flex flex-col gap-1">
+            <h3 id="category-name" class="text-lg text-slate-900 tracking-[0.28px] dark:text-slate-50 font-semibold ">How does sorting work?</h3>
+            <p class="text-base font-normal text-slate-600 dark:text-slate-200 line-clamp-1 break-all">When managing conversations in Chatwoot, sorting helps prioritize and organize messages efficiently. There are four
+available sorting options: Latest Activity, Creation Time, Priority, and Pending Response. Each sorting method serves a
+specific purpose in streamlining communication.
+
+Sorting by Latest Activity
+
+Sorting by latest activity ensures that conversations with the most recent interactions appear at the top. This means:
+
+  - The conversation with the latest activity (such as a new message or update) will be listed first.
+
+  - Older, less active conversations will be positioned further down.
+
+  - This option is useful for staying engaged with the most recent and active discussions.
+
+Sorting by Creation Time
+
+Sorting by creation time organizes conversations based on when they were initiated. When sorted by the latest created
+attribute:
+
+  - The most recently created conversation appears at the top.
+
+  - Older conversations are pushed further down.
+
+  - This method helps prioritize older conversations that may need attention first.
+
+Sorting by Priority
+
+Sorting by priority helps focus on the most critical conversations first. However, not all conversations will have a
+priority assigned. The sorting hierarchy is as follows:
+
+1.  Urgent conversations appear at the top.
+
+2.  Followed by higher priority conversations.
+
+3.  Then, medium priority conversations.
+
+4.  Lower priority conversations are listed next.
+
+5.  Conversations without a priority assigned are placed at the end.
+
+This sorting method is ideal for ensuring that high-priority issues are addressed promptly.
+
+Sorting by Pending Response
+
+Some conversations may be waiting for a response from an agent. Sorting by pending response arranges conversations based
+on wait time:
+
+  - Conversations that have been waiting the longest will appear at the top.
+
+  - Conversations with shorter wait times follow.
+
+  - Conversations not waiting for a response are listed at the bottom.
+
+This method is beneficial for handling unattended conversations efficiently and minimizing response delays.
+</p>
+          </div>
+          <span class="text-sm text-slate-600 dark:text-slate-400 font-medium flex items-center">Last updated on Feb 26, 2025</span>
+        </div>
+      </a>
+    </div>
+    <div id="category-block" class="border border-solid border-slate-100 dark:border-slate-800 rounded-lg">
+      <a
+        class="p-4 text-slate-800 dark:text-slate-50 flex justify-between content-center hover:cursor-pointer"
+        href="/hc/user-guide/articles/1741998212-agent-capacity"
+      >
+        <div class="flex flex-col gap-5">
+          <div class="flex flex-col gap-1">
+            <h3 id="category-name" class="text-lg text-slate-900 tracking-[0.28px] dark:text-slate-50 font-semibold ">Agent Capacity</h3>
+            <p class="text-base font-normal text-slate-600 dark:text-slate-200 line-clamp-1 break-all">The Agent Capacity feature in Chatwoot is designed to improve the efficiency of customer support operations,
+particularly for larger organizations. It allows administrators to set limits on the number of conversations assigned to
+each agent, preventing overload and optimizing performance. This feature is part of the Enterprise Edition of Chatwoot
+and is an enhancement to the Auto Assignment functionality.
+
+Why Agent Capacity Management?
+
+Traditionally, Chatwoot’s Auto Assignment feature worked well for small to medium-sized organizations. However, as
+larger organizations adopted the platform, a key challenge emerged: agents were overwhelmed with an excessive number of
+assigned conversations, leading to inefficiencies and poor response quality.
+
+To address this, the Agent Capacity feature introduces configurable conversation limits per agent, ensuring that
+workloads remain manageable and customer interactions stay effective.
+
+Key Features
+
+Configurable Conversation Limits:
+
+  - Admins can define the maximum number of conversations an agent can handle at a time.
+
+  - The limits can be set at an inbox level, allowing for tailored configurations across different communication
+    channels.
+
+Channel-Specific Customization
+
+  - Different channels require different handling capacities. For example:
+    
+      - Email Conversations: An agent may handle 10–20 threads per day.
+    
+      - Live Chat: The recommended limit is 2–3 active conversations at a time.
+
+  - This flexibility allows businesses to assign workloads based on the nature of the interaction.
+
+How It Works
+
+To enable Agent Capacity, you must have the Enterprise Edition of Chatwoot. Administrators can set capacity limits per
+agent through the Inbox Settings, and set the maximum number of conversations an agent can handle. See the screenshot
+below.
+
+The round-robin system assigns conversations based on agent availability. If all agents have reached their capacity, new
+conversations are moved to the Unassigned Queue, where they remain until they are manually assigned.
+</p>
+          </div>
+          <span class="text-sm text-slate-600 dark:text-slate-400 font-medium flex items-center">Last updated on Mar 15, 2025</span>
+        </div>
+      </a>
+    </div>
+    <div id="category-block" class="border border-solid border-slate-100 dark:border-slate-800 rounded-lg">
+      <a
+        class="p-4 text-slate-800 dark:text-slate-50 flex justify-between content-center hover:cursor-pointer"
+        href="/hc/user-guide/articles/1745225158-what-is-human-agent-tag-in-instagram-messenger-channel"
+      >
+        <div class="flex flex-col gap-5">
+          <div class="flex flex-col gap-1">
+            <h3 id="category-name" class="text-lg text-slate-900 tracking-[0.28px] dark:text-slate-50 font-semibold ">What is Human Agent tag in Instagram/Messenger channel</h3>
+            <p class="text-base font-normal text-slate-600 dark:text-slate-200 line-clamp-1 break-all">The Human Agent feature enables businesses to respond to user messages outside the standard 24-hour messaging window.
+When a human agent applies the human_agent message tag, they can reply to users&#39; messages within 7 days of the last user
+message.
+
+This feature is particularly useful in scenarios where issues need more time for resolution. Common use cases include:
+
+  - When the business is closed (e.g., weekends or holidays)
+
+  - Complex customer inquiries requiring more than 24 hours to resolve
+
+While HUMAN_AGENT permission is already enabled for our cloud instance, self-hosted installations must undergo and pass
+the App Review process to access this feature.
+
+Please read more about this here.
+</p>
+          </div>
+          <span class="text-sm text-slate-600 dark:text-slate-400 font-medium flex items-center">Last updated on Apr 23, 2025</span>
+        </div>
+      </a>
+    </div>
+    <div id="category-block" class="border border-solid border-slate-100 dark:border-slate-800 rounded-lg">
+      <a
+        class="p-4 text-slate-800 dark:text-slate-50 flex justify-between content-center hover:cursor-pointer"
+        href="/hc/user-guide/articles/1754940076-whatsapp-templates"
+      >
+        <div class="flex flex-col gap-5">
+          <div class="flex flex-col gap-1">
+            <h3 id="category-name" class="text-lg text-slate-900 tracking-[0.28px] dark:text-slate-50 font-semibold ">Whatsapp templates</h3>
+            <p class="text-base font-normal text-slate-600 dark:text-slate-200 line-clamp-1 break-all">WhatsApp templates are pre-approved message formats that allow you to initiate conversations with your customers.
+They&#39;re essential for sending promotional messages, order updates, and support notifications through WhatsApp Business
+Platform.
+
+Note: WhatsApp templates are currently supported only for WhatsApp Cloud inboxes.
+
+What are WhatsApp Templates?
+
+WhatsApp templates are structured messages that must be approved by WhatsApp before you can send them to customers. They
+help ensure compliance with WhatsApp&#39;s messaging policies while enabling you to send professional, consistent
+communications.
+
+Templates can include:
+
+  - Text messages with personalized variables
+
+  - Images, videos, or documents as headers
+
+  - Action buttons for quick customer responses
+
+  - Call-to-action buttons that link to websites or phone numbers
+
+Template Categories
+
+WhatsApp organizes templates into different categories based on their purpose:
+
+  - Utility - Transactional messages like order confirmations and receipts
+
+  - Marketing - Promotional content and special offers
+
+  - Shipping Update - Delivery and package status updates
+
+  - Ticket Update - Support case notifications
+
+  - Issue Resolution - Customer service follow-ups
+
+What is not supported
+
+Authentication templates
+
+  - AUTHENTICATION templates with OTP codes and verification messages
+
+  - Auto-population of button parameters with OTP values
+
+  - OTP validation and expiry time handling
+
+Interactive components
+
+  - LIST templates with selectable options
+
+  - PRODUCT templates with catalog integration
+
+  - CATALOG templates for product browsing
+
+  - Multi-select components
+
+Call permission components
+
+  - CALL_PERMISSION_REQUEST templates requiring WhatsApp calling API enabled
+
+  - Call permission buttons and interactive call components
+
+Location components
+
+  - LOCATION headers with map coordinates
+
+  - Address parameters with latitude/longitude
+
+  - Location-based templates
+
+Advanced features
+
+  - Rich text formatting in template creation (preserved in sending)
+
+  - Carousel templates with multiple cards
+
+  - Form components for data collection
+
+  - Payment integration templates
+
+  - Flow templates with conditional logic
+
+Legacy vs Enhanced templates
+
+Chatwoot supports two template formats to ensure compatibility with all your existing templates:
+
+Legacy templates
+
+These are traditional templates that use simple text variables. They work with:
+
+  - Basic text messages
+
+  - Simple variable substitution (like inserting a customer name)
+
+  - Straightforward button interactions
+
+Legacy format example:
+
+{
+  &quot;parameters&quot;: [&quot;John Doe&quot;, &quot;12345&quot;, &quot;2025-01-15&quot;]
+}
+
+⚠️ Important: Legacy template support will be discontinued in the v4.7. We recommend migrating to enhanced templates to
+ensure continued functionality.
+
+Enhanced templates
+
+The new enhanced format provides more sophisticated features:
+
+  - Media support - Send images, videos, and documents
+
+  - Advanced variables - More flexible text personalization
+
+  - Interactive buttons - URL buttons with dynamic links, copy codes, and quick replies
+
+  - Better validation - Real-time checking of your template parameters
+
+Enhanced format example:
+
+{
+  &quot;body&quot;: {
+    &quot;1&quot;: &quot;John Doe&quot;,
+    &quot;2&quot;: &quot;12345&quot;,
+    &quot;3&quot;: &quot;2025-01-15&quot;
+  },
+  &quot;header&quot;: {
+    &quot;media_url&quot;: &quot;https://example.com/image.jpg&quot;,
+    &quot;media_type&quot;: &quot;image&quot;
+  },
+  &quot;buttons&quot;: [
+    {
+      &quot;type&quot;: &quot;url&quot;,
+      &quot;parameter&quot;: &quot;track123&quot;
+    }
+  ]
+}
+
+Note: All your existing legacy templates continue to work for now, but you should plan to transition to enhanced
+templates. Enhanced features are automatically available when you use supported template types.
+
+Please check this API to know about the request formats.
+
+How to create WhatsApp templates
+
+Currently, WhatsApp templates must be created through WhatsApp Business Manager:
+
+1.  Access WhatsApp business manager - Go to business.facebook.com
+
+2.  Navigate to templates - Find the &quot;Account tools&quot; section and select &quot;Message templates&quot;
+
+3.  Create new template - Click &quot;Create template&quot; and choose your template type
+
+4.  Design your template - Add header, body, footer, and buttons as needed
+
+5.  Submit for approval - WhatsApp will review your template (this can take up to 24 hours)
+
+6.  Sync to Chatwoot - Once approved, templates will automatically appear or you can manually sync templates via inbox
+    in Chatwoot
+
+🚀 Coming Soon: We&#39;re planning to add template creation directly within the Chatwoot interface in a future release,
+making it easier to design and manage your templates without leaving Chatwoot.
+
+How to send WhatsApp templates
+
+WhatsApp templates can be sent in two ways:
+
+  - Individual conversations - Send templates to specific customers during conversations
+
+  - Campaigns - Send templates to multiple customers at once using Chatwoot&#39;s campaign feature
+
+Sending templates in conversations
+
+Step 1: Access template options
+
+Open any conversation with a WhatsApp contact, Click on the template icon in the message composer, Select &quot;WhatsApp
+Templates&quot; from the dropdown menu
+
+Step 2: Choose your template
+
+Browse through your approved templates, Use the search bar to find specific templates quickly
+
+Step 3: Customize your message
+
+Depending on your template type, you may need to fill in:
+
+For text templates:
+
+  - Customer name, order number, or other personalized information
+
+  - Any variable fields marked with {{1}}, {{2}}, etc.
+
+For media templates:
+
+  - Image/Video URL - Provide a direct link to your media file
+
+  - Document URL - Link to PDFs, Word documents, or other files
+
+  - Media must be publicly accessible (no login required)
+
+For Button templates:
+
+  - URL parameters - Dynamic links for call-to-action buttons
+
+  - Copy codes - Discount codes or referral codes
+
+  - Phone numbers - For click-to-call buttons
+
+Step 4: Preview and send
+
+1.  Review your message in the preview panel
+
+2.  Check that all variables are filled correctly
+
+3.  Verify media URLs are working (if applicable)
+
+4.  Click &quot;Send Template&quot; to deliver your message
+
+Sending templates via Campaigns
+
+For sending templates to multiple customers at once:
+
+Go to Whatsapp Campaigns in your Chatwoot dashboard and create a new campaign and select WhatsApp as the channel
+
+Choose your WhatsApp template from the available options and configure your audience and template parameters
+
+Note: Campaign functionality allows you to reach multiple customers efficiently with the same template message.
+
+Frequently Asked Questions (FAQ)
+
+General Questions
+
+Why can&#39;t I see all my WhatsApp templates in Chatwoot?
+
+Only templates that are approved by WhatsApp and supported by Chatwoot will appear. Unsupported template types (like
+authentication templates with OTP codes) are automatically filtered out.
+
+How long does it take for new templates to appear in Chatwoot?
+
+Templates typically sync automatically after some time and also you can update it manually from inbox settings.
+
+Can I edit templates directly in Chatwoot?
+
+No, templates must be created and edited in WhatsApp Business Manager. Chatwoot is used only for sending approved
+templates.
+
+Why do I need to provide URLs for images and videos?
+
+WhatsApp requires media files to be hosted online and publicly accessible. You cannot upload files directly - you must
+provide working URLs to your media content.
+
+Can I use the same template for different customers?
+
+Yes! Templates are designed to be reused. Just fill in different customer information each time you send the template.
+
+Troubleshooting
+
+My template fails to send. What should I check?
+
+Common issues include:
+
+  - Missing variables - Ensure all required fields are filled
+
+  - Broken media URLs - Verify your image/video/document links work
+
+  - File size too large - Check that media files meet WhatsApp size limits
+
+  - Template not approved - Confirm template status in WhatsApp Business Manager
+
+Why can&#39;t customers see my images/videos?
+
+This usually means:
+
+  - The URL is not publicly accessible
+
+  - The file format is not supported
+
+  - The file is too large
+
+  - The hosting server is down or requires authentication
+
+My URL buttons don&#39;t work correctly. How do I fix this?
+
+For templates with dynamic URL buttons, there are known issues with certain template configurations. Try using static
+URLs instead of dynamic parameters for more reliable functionality.
+
+Can I send templates to customers who haven&#39;t messaged me first?
+
+Yes, but only for certain template categories:
+
+  - Utility templates can be sent anytime for transactional purposes
+
+  - Marketing templates require customer opt-in and have specific sending windows
+
+  - Always follow WhatsApp&#39;s compliance guidelines for your region
+
+Media and Files
+
+What file types can I use in templates?
+
+Supported formats include:
+
+  - Images: JPEG, PNG (under 5MB)
+
+  - Videos: MP4, 3GPP (under 16MB)
+
+  - Documents: PDF, DOC, DOCX, XLS, XLSX, PPT, PPTX, TXT (under 100MB)
+
+Compliance and limits
+
+How many templates can I send per day?
+
+This depends on your WhatsApp Business account limits and message quotas. Contact WhatsApp support for specific limits
+on your account.
+
+Are there restrictions on when I can send marketing templates?
+
+Yes, marketing templates have specific sending windows and require customer opt-in. Check WhatsApp&#39;s current policies
+for your region and business type.
+
+What happens if I send too many messages?
+
+WhatsApp monitors message quality and delivery rates. Sending too many unsuccessful or unwanted messages can impact your
+account&#39;s message limits and template approval rates.
+
+Need more help?
+
+If you&#39;re experiencing issues not covered in this guide:
+
+1.  Check template status in WhatsApp Business Manager
+
+2.  Verify media URLs are working and publicly accessible
+
+3.  Test with sample data before sending to customers
+
+4.  Contact your Chatwoot administrator for account-specific issues
+
+5.  Review WhatsApp&#39;s template policies for compliance questions
+
+Remember that WhatsApp templates are a powerful tool for customer communication when used correctly. Focus on providing
+value to your customers with relevant, timely messages that respect their preferences.PI
+</p>
+          </div>
+          <span class="text-sm text-slate-600 dark:text-slate-400 font-medium flex items-center">Last updated on Aug 12, 2025</span>
+        </div>
+      </a>
+    </div>
+    <div id="category-block" class="border border-solid border-slate-100 dark:border-slate-800 rounded-lg">
+      <a
+        class="p-4 text-slate-800 dark:text-slate-50 flex justify-between content-center hover:cursor-pointer"
+        href="/hc/user-guide/articles/1756195741-twilio-content-templates"
+      >
+        <div class="flex flex-col gap-5">
+          <div class="flex flex-col gap-1">
+            <h3 id="category-name" class="text-lg text-slate-900 tracking-[0.28px] dark:text-slate-50 font-semibold ">Twilio content templates</h3>
+            <p class="text-base font-normal text-slate-600 dark:text-slate-200 line-clamp-1 break-all">Twilio Content Templates allow you to send pre-approved WhatsApp message templates through your Twilio WhatsApp Business
+channels in Chatwoot. These templates enable you to initiate conversations and send structured messages that comply with
+WhatsApp&#39;s messaging policies.
+
+Template Types Supported
+
+Text Templates
+
+  - Simple text messages with optional variables
+
+  - Support for up to 100 variables per template using {{1}}, {{2}} format
+
+  - Multi-language support
+
+Media Templates
+
+  - Image Templates: Text with image headers (JPEG/PNG, max 5MB)
+
+  - Video Templates: Text with video headers (MP4/3GPP, max 16MB)
+
+  - Document Templates: Text with document attachments (PDF/Office formats, max 100MB)
+
+  - Support for dynamic media URLs with variables
+
+Quick Reply Templates
+
+  - Interactive button responses handled by WhatsApp
+
+  - Simple button actions for common responses
+
+  - Support for multiple language variants
+
+Call-to-Action Templates
+
+  - URL Button Templates: Send messages with clickable action buttons
+
+  - Variable Support: Both message text and button parameters can include variables
+
+  - Action Types: URL buttons for payments, bookings, websites, etc.
+
+Prerequisites
+
+Before using Twilio Content Templates:
+
+1.  Twilio Account: Active Twilio account with WhatsApp Business API access
+
+2.  Approved Templates: Templates created and approved in Twilio Console
+
+3.  Chatwoot Integration: Twilio WhatsApp channel configured in Chatwoot
+
+4.  WhatsApp Business Account: Verified WhatsApp Business profile
+
+Setting Up Templates
+
+1.  Log into your Twilio Console
+
+2.  Navigate to Messaging → Content Template Builder
+
+3.  Click Create new template
+
+4.  Choose your template type: Text: For simple text messages, Media: For images, videos, or documents, Quick Reply: For
+    interactive buttons
+
+5.  Configure the template based on the purpose.
+
+6.  Submit template for WhatsApp approval
+
+7.  Wait for approval (5 minutes to 24 hours)
+
+8.  Approved templates receive a ContentSid
+
+9.  Templates are now ready for use in Chatwoot
+
+Syncing Templates to Chatwoot
+
+Automatic Sync via API
+
+Templates are automatically synced when you:
+
+1.  Open the content templates modal in a conversation
+
+2.  Create a new conversation with a Twilio WhatsApp channel
+
+Manual Sync
+
+For inbox administrators:
+
+1.  Go to Settings → Inboxes
+
+2.  Select your Twilio WhatsApp inbox
+
+3.  Click Sync Templates button
+
+4.  Wait for sync completion notification
+
+Using Templates in Conversations
+
+Step 1: Access template options
+
+Open any conversation with a WhatsApp contact, Click on the template icon in the message composer, Select &quot;WhatsApp
+Templates&quot; from the dropdown menu
+
+Step 2: Choose your template
+
+Browse through your approved templates, Use the search bar to find specific templates quickly
+
+Step 3: Customize your message
+
+Depending on your template type, you may need to fill in:
+
+Best Practices
+
+Template Design
+
+  - Keep messages concise and clear
+
+  - Use variables for personalization
+
+  - Ensure media files are optimized and accessible
+
+  - Test templates before approval submission
+
+Variable Usage
+
+  - Use descriptive variable names in Twilio Console
+
+  - Provide clear examples for approval
+
+  - Keep variable count reasonable (under 10 for best UX)
+
+Media Guidelines
+
+  - Host media files on reliable, fast servers
+
+  - Use HTTPS URLs for all media
+
+  - Optimize file sizes for faster delivery
+
+  - Include fallback text for media templates
+
+Compliance
+
+  - Follow WhatsApp Business Policy guidelines
+
+  - Ensure templates serve legitimate business purposes
+
+  - Respect user privacy and consent
+
+  - Monitor template performance and approval status
+
+Troubleshooting
+
+Common Issues
+
+Template Not Appearing
+
+  - Cause: Template not approved by WhatsApp
+
+  - Solution: Check approval status in Twilio Console
+
+Template Sync Failed
+
+  - Cause: API connection issues or invalid credentials
+
+  - Solution: Verify Twilio credentials and retry sync
+
+Media Not Loading
+
+  - Cause: Media URL not accessible or wrong format
+
+  - Solutions: Verify URL is publicly accessible, Check file format and size limits, Ensure HTTPS protocol
+
+Variables Not Working
+
+  - Cause: Incorrect variable format or missing values
+
+  - Solutions: Use correct {{1}}, {{2}} format in Twilio, Fill all required variables in Chatwoot, Check variable count
+    matches template
+
+Error Messages
+
+&quot;Template not found&quot;
+
+  - Template not synced to Chatwoot
+
+  - Run manual sync or check template approval
+
+&quot;Media file too large&quot;
+
+  - File exceeds WhatsApp limits
+
+  - Compress file or use different format
+
+&quot;Invalid template parameters&quot;
+
+  - Missing or incorrect variable values
+
+  - Review and complete all required fields
+
+Template Examples
+
+Basic Text Template
+
+
+Name: welcome_message
+
+Content: &quot;Welcome to {{1}}! We&#39;re excited to help you with {{2}}.&quot;
+
+Variables: Company name, Service type
+
+Product Showcase (Media Template)
+
+
+Name: product_launch
+
+Media: Product image
+
+Content: &quot;🎉 New arrival! {{1}} is now available for {{2}}. Limited time offer!&quot;
+
+Variables: Product name, Price
+
+Order Confirmation (Text Template)
+
+
+Name: order_confirmed
+
+Content: &quot;Hi {{1}}! Your order {{2}} has been confirmed. Delivery expected: {{3}}.&quot;
+
+Variables: Customer name, Order ID, Delivery date
+
+Quick Reply Template
+
+
+Name: support_options
+
+Content: &quot;How can we help you today?&quot;
+
+Buttons: &quot;Technical Support&quot;, &quot;Billing&quot;, &quot;General Info&quot;
+
+Limitations
+
+Current Limitations
+
+  - Templates not supported in campaigns (coming in future updates)
+
+  - List picker templates
+
+  - Catalog templates
+
+  - Carousel templates
+
+Template Limits
+
+  - Maximum 100 variables per template
+
+  - Media files must be publicly accessible
+
+  - Templates require WhatsApp approval
+
+  - Sequential parameter numbering required
+
+Support
+
+For additional help:
+
+  - Check Twilio WhatsApp Documentation
+
+  - Review WhatsApp Business Platform Guidelines
+
+  - Contact your system administrator for technical issues
+
+  - Refer to Chatwoot documentation for general platform guidanc
+</p>
+          </div>
+          <span class="text-sm text-slate-600 dark:text-slate-400 font-medium flex items-center">Last updated on Jan 05, 2026</span>
+        </div>
+      </a>
+    </div>
+    <div id="category-block" class="border border-solid border-slate-100 dark:border-slate-800 rounded-lg">
+      <a
+        class="p-4 text-slate-800 dark:text-slate-50 flex justify-between content-center hover:cursor-pointer"
+        href="/hc/user-guide/articles/1758635327-setting-up-saml"
+      >
+        <div class="flex flex-col gap-5">
+          <div class="flex flex-col gap-1">
+            <h3 id="category-name" class="text-lg text-slate-900 tracking-[0.28px] dark:text-slate-50 font-semibold ">Setting up SAML Authentication</h3>
+            <p class="text-base font-normal text-slate-600 dark:text-slate-200 line-clamp-1 break-all">This is a guide on setting up SAML auth for your account, the guide assumes you have a work IdP in place.
+
+Before you get started, there are some points to take note of
+
+  - Once SAML is enabled, your users won&#39;t be able to access Chatwoot with their password. Disabling SAML will revert
+    this behaviour.
+
+  - If a user is part of multiple accounts, and any one account has SAML setup, they will have to login via SAML IdP
+    only. It&#39;s best to restrict users to your domain alone.
+
+Setting up SAML
+
+You can find the SAML settings under Settings &gt; Security. Here are the settings you need to be aware about.
+
+  - SSO URL: The specific HTTPS address on the Identity Provider where a SAML login begins; your app redirects users
+    here to authenticate. Think of it as the IdP’s “login endpoint” that accepts SAML AuthnRequests and starts the SSO
+    flow.
+
+  - Identity Provider Entity ID: A globally unique identifier (usually a URI-looking string) that names the Identity
+    Provider in SAML metadata. Your Service Provider uses it to pick the right IdP config and to validate that inbound
+    SAML messages really claim to be from that IdP.
+
+  - Signing Certificate: The IdP’s X.509 public certificate used to sign SAML responses/assertions. Your Service
+    Provider stores this cert and verifies signatures with it, ensuring the message wasn’t altered and truly came from
+    the IdP.
+
+Once setup, you will find the details required to register Chatwoot as a Service Provider (SP) on your SAML provider.
+Here are the details you will get
+
+  - ACS URL: The Assertion Consumer Service endpoint on the Service Provider that receives the SAML Response from the
+    IdP. After the user authenticates, the IdP posts the signed assertion to this HTTPS URL, where your app validates it
+    and creates a session.
+
+  - SP Entity ID: The unique identifier (often a URI) for the Service Provider in SAML metadata. The IdP uses this value
+    to ensure it’s issuing a response for the correct application and to select the right ACS URL and settings.
+
+In case, you need this information before-hand, here&#39;s the format for it
+
+  - ACS URL: &lt;your-chatwoot-installation&gt;/omniauth/saml/callback?account_id=&lt;your-account-id&gt;
+
+  - SP Entity ID: &lt;your-chatwoot-installation&gt;/saml/sp/&lt;your-account-id&gt;
+
+Mapping Data
+
+The following attribute mappings must be configured in your identity provider
+
+  - email
+
+  - first_name
+
+  - last_name
+
+Once the user logs in for the first time, this information is used to create a user for them. It does not update the
+information
+
+Authenticating
+
+You can navigate to this link https://app.chatwoot.com/app/login/sso to view the SAML login form. Just enter the email
+address and the app will redirect you to the configured SAML provider.
+</p>
+          </div>
+          <span class="text-sm text-slate-600 dark:text-slate-400 font-medium flex items-center">Last updated on Nov 04, 2025</span>
+        </div>
+      </a>
+    </div>
+    <div id="category-block" class="border border-solid border-slate-100 dark:border-slate-800 rounded-lg">
+      <a
+        class="p-4 text-slate-800 dark:text-slate-50 flex justify-between content-center hover:cursor-pointer"
+        href="/hc/user-guide/articles/1768986869-common-whats_app-issues-and-how-to-fix-them"
+      >
+        <div class="flex flex-col gap-5">
+          <div class="flex flex-col gap-1">
+            <h3 id="category-name" class="text-lg text-slate-900 tracking-[0.28px] dark:text-slate-50 font-semibold ">Common WhatsApp issues and how to fix them</h3>
+            <p class="text-base font-normal text-slate-600 dark:text-slate-200 line-clamp-1 break-all">WhatsApp Messages Not Received Even Though Everything Looks Connected
+
+Symptoms
+
+  - WhatsApp channel is connected successfully
+
+  - Phone number status shows Connected
+
+  - Quality rating is Green
+
+  - No errors are shown in Chatwoot
+
+  - Outgoing messages may work, but incoming messages are not received
+
+Why This Happens
+
+In some cases, Meta requires the WhatsApp phone number to be registered again, even though it still appears connected
+and healthy.
+
+This usually happens after:
+
+  - A display name change
+
+  - Business profile updates
+
+  - Certain internal Meta-side sync issues
+
+When this occurs, WhatsApp messages may silently stop being delivered without showing any visible errors. This is a
+known Meta behavior.
+
+How to Fix It
+
+Re-registering the WhatsApp phone number resolves the issue immediately (Please ask us in the support and will resolve
+it for you)
+
+  - No plan changes are required
+
+  - No webhook changes are required
+
+  - In most cases, no new verification code is needed
+
+Once the number is registered again, message delivery resumes normally.
+
+Display Name Status Issues (Pending / Rejected / Not Approved)
+
+What Is a Display Name?
+
+The display name is the business name shown to customers on WhatsApp.
+Meta reviews and approves this name before it becomes active.
+
+Common Display Name Statuses
+
+  - Approved – Everything is good, no action needed
+
+  - Pending – Meta is reviewing the name
+
+  - Rejected – The name did not meet Meta’s guidelines
+
+Why Display Name Issues Matter
+
+  - A rejected or pending display name can delay onboarding
+
+  - Changing the display name may require re-registering the phone number
+
+  - Messages may fail or stop working if registration is not completed after approval
+
+Common Reasons for Rejection
+
+  - Name does not match the business name in Meta Business Manager
+
+  - Use of generic words (e.g., “Support”, “Official”, “Service”)
+
+  - Use of emojis, symbols, or all caps
+
+  - Mismatch between brand name and website/domain
+
+Best Practices for Display Names
+
+  - Use your official business or brand name
+
+  - Match the name used in your website and Meta Business Manager
+
+  - Avoid emojis, slogans, or extra descriptors
+
+  - Keep it simple and brand-consistent
+
+Important Note
+
+After a display name is approved, Meta may still require the phone number to be registered again for the change to fully
+take effect.
+
+If WhatsApp messages stop working after a display name update, re-registering the number usually fixes the issue.
+
+WhatsApp Error 131049 – User Has Not Accepted WhatsApp Terms of Service
+
+What Is Error 131049?
+
+Error 131049 means that the recipient has not accepted WhatsApp’s latest Terms of Service.
+
+This error is returned by WhatsApp, not Chatwoot, and is specific to the customer’s phone number, not your business
+setup.
+
+When Does This Error Occur?
+
+You may see error 131049 when:
+
+  - Sending a message to a user who hasn’t opened WhatsApp recently
+
+  - WhatsApp has released updated Terms of Service
+
+  - The user hasn’t accepted the new terms in their WhatsApp app
+
+In this state, WhatsApp blocks message delivery to that user until they accept the terms.
+
+Why This Happens
+
+WhatsApp requires all users to explicitly accept updated Terms of Service before they can:
+
+  - Receive messages from businesses
+
+  - Participate in business conversations
+
+Until the user accepts the terms, WhatsApp will reject messages with error 131049.
+
+How to Fix Error 131049
+
+This issue cannot be fixed from Chatwoot or your WhatsApp Business account.
+
+The end user must:
+
+1.  Open their WhatsApp app
+
+2.  Accept the latest Terms of Service prompt
+
+Once the user accepts the terms, messages will start delivering automatically—no retry or configuration change is
+required.
+</p>
+          </div>
+          <span class="text-sm text-slate-600 dark:text-slate-400 font-medium flex items-center">Last updated on Jan 22, 2026</span>
+        </div>
+      </a>
+    </div>
+    <div id="category-block" class="border border-solid border-slate-100 dark:border-slate-800 rounded-lg">
+      <a
+        class="p-4 text-slate-800 dark:text-slate-50 flex justify-between content-center hover:cursor-pointer"
+        href="/hc/user-guide/articles/1769161760-required-conversation-attributes"
+      >
+        <div class="flex flex-col gap-5">
+          <div class="flex flex-col gap-1">
+            <h3 id="category-name" class="text-lg text-slate-900 tracking-[0.28px] dark:text-slate-50 font-semibold ">Required Conversation Attributes</h3>
+            <p class="text-base font-normal text-slate-600 dark:text-slate-200 line-clamp-1 break-all">Required Conversation Attributes lets admins enforce that agents fill in specific custom attributes before resolving a
+conversation. This ensures your team captures structured data consistently whether it&#39;s a resolution category, severity
+level, or any other field important for reporting and quality tracking.
+
+How it works
+
+When an admin configures required attributes, agents will be prompted with a modal whenever they try to resolve a
+conversation that is missing those values. The conversation cannot be resolved until all required fields are filled.
+
+If the attributes already have values (set earlier during the conversation), the resolution proceeds normally without
+any prompt.
+
+Setting up required attributes:
+
+1.  Navigate to Settings → Conversation Workflows.
+
+2.  Under Attributes required on resolution, click Add Attributes.
+
+3.  Select one or more conversation-level custom attributes from the dropdown.
+
+4.  The selected attributes are now enforced on resolution.
+
+5.  To remove an attribute from the required list, click the delete icon next to it.
+
+Agent experience
+
+When an agent clicks Resolve on a conversation that is missing required attributes:
+
+1.  A modal appears listing all the unfilled required attributes.
+
+2.  The agent fills in the values using the appropriate input for each type text, number, link, date, list, or checkbox.
+
+3.  Once all fields are completed, the agent clicks Resolve conversation to save the values and resolve in one step.
+
+If the agent is not ready to resolve, they can click Cancel to return to the conversation without making changes.
+
+Supported attribute types
+
+You can mark any conversation-level custom attribute as required. The supported types are:
+
+  - Text - Free form text input
+
+  - Number - Numeric value
+
+  - Link - URL (validated for correct format)
+
+  - Date - Date picker
+
+  - List - Dropdown selection from predefined options
+
+  - Checkbox - Yes/No selection
+
+Bulk actions
+
+When bulk-resolving conversations, the same rules apply. Conversations that are missing required attributes will be
+skipped, and a notification will inform the agent that those
+
+conversations could not be resolved. The remaining conversations that satisfy the requirements will be resolved
+normally.
+
+Things to note
+
+  - Only admins can configure which attributes are required.
+
+  - Required attributes are enforced only on manual resolution (individual or bulk). API-based resolution does not
+    enforce the attribute check.
+
+  - If a custom attribute definition is deleted, it is automatically removed from the required list.
+
+Availability
+
+Review Notes are available on:
+
+  - Cloud: Business and Enterprise plans
+
+  - Self-hosted: Available in all self-hosted paid plans
+</p>
+          </div>
+          <span class="text-sm text-slate-600 dark:text-slate-400 font-medium flex items-center">Last updated on Feb 11, 2026</span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+      </main>
+    </div>
+  <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script defer src="https://static.cloudflareinsights.com/beacon.min.js/v67327c56f0bb4ef8b305cae61679db8f1769101564043" integrity="sha512-rdcWY47ByXd76cbCFzznIcEaCN71jqkWBBqlwhF1SY7KubdLKZiEGeP7AyieKZlGP9hbY/MhGrwXzJC/HulNyg==" data-cf-beacon='{"version":"2024.11.0","token":"7fea5c869aa34b1a9387150586287aae","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+  <style>
+  html.dark {
+    --dynamic-portal-bg: color-mix(in srgb, #1462A8 20%, black);
+    --dynamic-portal-bg-gradient: linear-gradient(to bottom, transparent, #151718);
+    --dynamic-hover-bg-color: color-mix(in srgb, #1462A8 5%, #1B1B1B);
+  }
+
+  html.light {
+    --dynamic-portal-bg: color-mix(in srgb, #1462A8 20%, white);
+    --dynamic-portal-bg-gradient: linear-gradient(to bottom, transparent, white);
+    --dynamic-hover-bg-color: color-mix(in srgb, #1462A8 5%, #F9F9F9);
+  }
+
+  /* Portal background */
+  #portal-bg {
+    background: var(--dynamic-portal-bg);
+  }
+  /* Portal background gradient */
+  #portal-bg-gradient {
+    background-image: var(--dynamic-portal-bg-gradient);
+  }
+  /* Category block item hover color */
+  #category-item:hover {
+    background-color: var(--dynamic-hover-bg-color);
+  }
+
+  /* Header section */
+  #header-action-button:hover,
+  #toggle-appearance:hover,
+  #toggle-theme-button:hover {
+    color: var(--dynamic-hover-color);
+    stroke: var(--dynamic-hover-color);
+  }
+  #category-block:hover {
+    border-color: var(--dynamic-hover-color);
+  }
+  #category-block:hover #category-name  {
+    color: var(--dynamic-hover-color);
+  }
+  </style>
+
+  <script>
+    window.portalConfig = {
+      portalSlug: 'user-guide',
+      portalColor: '#1462A8',
+      theme: '',
+      customDomain: 'www.chatwoot.com',
+      hostURL: 'https://app.chatwoot.com',
+      localeCode: 'en',
+      searchTranslations: {
+        searchPlaceholder: 'Search for article by title or body...',
+        emptyPlaceholder: 'No results found.',
+        loadingPlaceholder: 'Searching...',
+        resultsTitle: 'Search results',
+      },
+      isPlainLayoutEnabled: 'false',
+      tocHeader: 'On this page'
+    };
+  </script>
+  
+    <script>
+      (function(d,t) {
+        var BASE_URL="https://app.chatwoot.com";
+        var g=d.createElement(t),s=d.getElementsByTagName(t)[0];
+        g.src=BASE_URL+"/packs/js/sdk.js";
+        g.async = true;
+        s.parentNode.insertBefore(g,s);
+        g.onload=function(){
+          window.chatwootSDK.run({
+            websiteToken: '4cWzuf9i9jxN9tbnv8K9STKU',
+            baseUrl: BASE_URL
+          })
+        }
+      })(document,"script");
+    </script>
+    
+</html>

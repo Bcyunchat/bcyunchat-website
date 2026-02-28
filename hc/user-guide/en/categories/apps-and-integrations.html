@@ -1,0 +1,1557 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+@font-face { font-family: 'Haskoy'; src: url('../../../../_nuxt/Haskoy-Regular.DOSYiNbJ.woff2') format('woff2'); font-weight: 400; }
+@font-face { font-family: 'Haskoy'; src: url('../../../../_nuxt/Haskoy-Medium.Dwq4AwOr.woff2') format('woff2'); font-weight: 500; }
+@font-face { font-family: 'Haskoy'; src: url('../../../../_nuxt/Haskoy-SemiBold.lXw-4p4_.woff2') format('woff2'); font-weight: 600; }
+@font-face { font-family: 'Haskoy'; src: url('../../../../_nuxt/Haskoy-Light.CVyuZxxZ.woff2') format('woff2'); font-weight: 300; }
+body { font-family: 'Haskoy', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
+</style>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="initial-scale=1">
+    <meta name= "turbolinks-cache-control" content= "no-cache">
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    
+    <script src="https://d3smg0hrzo6i7w.cloudfront.net/vite/assets/portal-BcTZYISb.js" crossorigin="anonymous" type="module"></script><link rel="modulepreload" href="https://d3smg0hrzo6i7w.cloudfront.net/vite/assets/_commonjsHelpers-BosuxZz1.js" as="script" crossorigin="anonymous">
+<link rel="modulepreload" href="https://d3smg0hrzo6i7w.cloudfront.net/vite/assets/_plugin-vue_export-helper-Ct0-attb.js" as="script" crossorigin="anonymous">
+<link rel="modulepreload" href="https://d3smg0hrzo6i7w.cloudfront.net/vite/assets/vue-dompurify-html-B9EYdvnm.js" as="script" crossorigin="anonymous">
+<link rel="modulepreload" href="https://d3smg0hrzo6i7w.cloudfront.net/vite/assets/module-Cu2JgH9m.js" as="script" crossorigin="anonymous">
+<link rel="modulepreload" href="https://d3smg0hrzo6i7w.cloudfront.net/vite/assets/utils.esm-CRXih5GK.js" as="script" crossorigin="anonymous">
+<link rel="modulepreload" href="https://d3smg0hrzo6i7w.cloudfront.net/vite/assets/useKeyboardNavigableList-D8YsYd7t.js" as="script" crossorigin="anonymous">
+<link rel="modulepreload" href="https://d3smg0hrzo6i7w.cloudfront.net/vite/assets/colorHelper-DkkSNPxc.js" as="script" crossorigin="anonymous">
+<link rel="modulepreload" href="https://d3smg0hrzo6i7w.cloudfront.net/vite/assets/Icon-2QukDJBp.js" as="script" crossorigin="anonymous"><link rel="stylesheet" href="https://d3smg0hrzo6i7w.cloudfront.net/vite/assets/portal-CaFWQ8AG.css" media="screen" />
+    <style>
+      .appearance-menu[data-current-theme="system"] .check-mark-icon:is(.light-theme, .dark-theme),
+      .appearance-menu[data-current-theme="dark"] .check-mark-icon:is(.light-theme, .system-theme),
+      .appearance-menu[data-current-theme="light"] .check-mark-icon:is(.dark-theme, .system-theme) {
+        display: none;
+      }
+    </style>
+    <meta name="csrf-param" content="authenticity_token" />
+<meta name="csrf-token" content="rE4Ah4r5B5S0PuSJZx7UE9ucjd43jKGNxURT3ksR0PFmRf6m2IizvxPI20dN1H9zf3vQD4lUtlonjS1Akw1_fw" />
+        <title>Apps and Integrations | User Guide | Chatwoot</title>
+  <meta name="title" content="Apps and Integrations | User Guide | Chatwoot">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="og:image" content="https://gen-img-cdn.chatwoot.com/og?clientRef=cw-content&title=Apps+and+Integrations&portalName=User+Guide+%7C+Chatwoot">
+    <meta property="og:image" content="https://gen-img-cdn.chatwoot.com/og?clientRef=cw-content&title=Apps+and+Integrations&portalName=User+Guide+%7C+Chatwoot">
+    <meta name="twitter:image" content="https://gen-img-cdn.chatwoot.com/og?clientRef=cw-content&title=Apps+and+Integrations&portalName=User+Guide+%7C+Chatwoot">
+
+    
+      <link rel="icon" href="/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBNEVwb0E9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--947d794f0cacca7844edffb4faf94798049ed9cb/square.png">
+
+
+    <script>
+      if (localStorage.theme === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+        // we can use document.body here but that would mean pushing this script inside the body
+        // since the body is not created yet. This is done to avoid FOUC, at a tiny cost of Time to Interactive
+        document.documentElement.classList.add('dark')
+      } else {
+        document.documentElement.classList.remove('dark')
+        document.documentElement.classList.add('light')
+      }
+    </script>
+  </head>
+  <body>
+    <div id="portal" class="antialiased">
+      <main class="flex flex-col min-h-screen bg-white main-content dark:bg-slate-900" role="main">
+          <header class="sticky top-0 z-50 w-full bg-white shadow-sm dark:bg-slate-900">
+  <nav class="hidden sm:flex max-w-5xl px-4 mx-auto md:px-8" aria-label="Top">
+    <div class="flex items-center w-full py-5 overflow-hidden">
+      <a href="/hc/user-guide/en" class="flex items-center min-w-0 h-10">
+          <img src="/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBNEVwb0E9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--947d794f0cacca7844edffb4faf94798049ed9cb/square.png" class="w-auto h-10 ltr:mr-2 rtl:ml-2" draggable="false" />
+        <span class="text-lg font-semibold text-slate-900 truncate dark:text-white hidden lg:block">User Guide | Chatwoot</span>
+      </a>
+    </div>
+
+    <div class="flex items-center justify-between gap-2 sm:gap-5">
+        <div class="px-1 py-2 ltr:ml-8 rtl:mr-8 cursor-pointer block">
+          <div class="flex-grow flex-shrink-0">
+            <a id="header-action-button" target="_blank" rel="noopener noreferrer nofollow" href="https://www.chatwoot.com/" class="flex flex-row items-center gap-1 text-sm font-medium whitespace-nowrap text-slate-800 dark:text-slate-100 stroke-slate-700 dark:stroke-slate-200">
+              <svg width="15" height="16" viewBox="0 0 15 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M6.5 3H3.5C2.94772 3 2.5 3.44772 2.5 4V12C2.5 12.5523 2.94772 13 3.5 13H11.5C12.0523 13 12.5 12.5523 12.5 12V9" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M9.5 3H12.3C12.4105 3 12.5 3.08954 12.5 3.2V6" stroke-linecap="round"/>
+<path d="M12 3.5L6 9.5" stroke-width="1.2" stroke-linecap="round"/>
+</svg>
+
+              Website
+            </a>
+          </div>
+        </div>
+
+      <div class="relative flex-grow flex-shrink-0 px-1 py-2 cursor-pointer">
+        <button id="toggle-appearance" class="flex justify-between min-w-[76px] flex-row items-center stroke-slate-700 dark:stroke-slate-200 text-slate-800 dark:text-slate-100 gap-1" type="button">
+          <div data-theme="system" class="flex-row items-center gap-1 theme-button hidden">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 4H4C3.44772 4 3 4.44773 3 5.00002V10.0001C3 10.5524 3.44772 11.0002 4 11.0002H12C12.5523 11.0002 13 10.5524 13 10.0001V5.00002C13 4.44773 12.5523 4 12 4Z" stroke-width="1.00001" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M6 13H10" stroke-width="1.00001" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8 11V13" stroke-width="1.00001" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+            <span class="text-sm font-medium">System</span>
+          </div>
+          <div data-theme="light" class="flex-row items-center gap-1 theme-button hidden">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M8.0001 10.3998C9.32559 10.3998 10.4001 9.32529 10.4001 7.99982C10.4001 6.67436 9.32559 5.59985 8.0001 5.59985C6.67462 5.59985 5.6001 6.67436 5.6001 7.99982C5.6001 9.32529 6.67462 10.3998 8.0001 10.3998Z" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8 2V3.19998" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8 12.8V14" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M3.75806 3.75781L4.60406 4.6038" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M11.396 11.3958L12.242 12.2417" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M2 7.99976H3.2" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M12.8 7.99976H14.0001" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4.60406 11.3958L3.75806 12.2417" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M12.242 3.75781L11.396 4.6038" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+            <span class="text-sm font-medium">Light</span>
+          </div>
+          <div data-theme="dark" class="flex-row items-center gap-1 theme-button hidden">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M8 3C7.33696 3.66304 6.96447 4.56232 6.96447 5.5C6.96447 6.43768 7.33696 7.33696 8 8C8.66304 8.66304 9.56232 9.03553 10.5 9.03553C11.4377 9.03553 12.337 8.66304 13 8C13 8.9889 12.7068 9.9556 12.1573 10.7778C11.6079 11.6001 10.827 12.241 9.91342 12.6194C8.99979 12.9978 7.99446 13.0969 7.02455 12.9039C6.05465 12.711 5.16373 12.2348 4.46447 11.5355C3.76521 10.8363 3.289 9.94535 3.09608 8.97545C2.90315 8.00555 3.00217 7.00021 3.3806 6.08658C3.75904 5.17295 4.39991 4.39206 5.22215 3.84265C6.0444 3.29324 7.01109 3 8 3Z" stroke-width="1.11111" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+            <span class="text-sm font-medium">Dark</span>
+          </div>
+          <div class="flex items-center px-1 pointer-events-none">
+            <svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M3 4.5L6 7.5L9 4.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+          </div>
+        </button>
+        <div id="appearance-dropdown" 
+             data-current-theme="" 
+             class="appearance-menu absolute hidden flex-col w-32 h-auto bg-white border border-solid rounded dark:bg-slate-900 top-9 ltr:right-1 rtl:left-1 border-slate-100 dark:border-slate-800 shadow-lg transition-all duration-200 ease-out opacity-0 scale-95 data-[dropdown-open=true]:opacity-100 data-[dropdown-open=true]:scale-100 data-[dropdown-open=true]:flex" 
+             aria-hidden="true" 
+             data-dropdown="appearance-dropdown">
+          <button class="desktop-theme-button flex flex-row items-center justify-between gap-1 px-2 py-2 border-b border-solid border-slate-100 dark:border-slate-800 stroke-slate-700 dark:stroke-slate-200 text-slate-800 dark:text-slate-100 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors" data-theme="system">
+            <div class="flex flex-row items-center gap-1">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 4H4C3.44772 4 3 4.44773 3 5.00002V10.0001C3 10.5524 3.44772 11.0002 4 11.0002H12C12.5523 11.0002 13 10.5524 13 10.0001V5.00002C13 4.44773 12.5523 4 12 4Z" stroke-width="1.00001" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M6 13H10" stroke-width="1.00001" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8 11V13" stroke-width="1.00001" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+              <span class="text-xs font-medium">System</span>
+            </div>
+            <span class="check-mark-icon system-theme">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M12.2121 5L5.87879 11.3333L3 8.45455" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+            </span>
+          </button>
+          <button class="desktop-theme-button flex flex-row items-center justify-between gap-1 px-2 py-2 border-b border-solid border-slate-100 dark:border-slate-800 stroke-slate-700 dark:stroke-slate-200 text-slate-800 dark:text-slate-100 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors" data-theme="light">
+            <div class="flex flex-row items-center gap-1">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M8.0001 10.3998C9.32559 10.3998 10.4001 9.32529 10.4001 7.99982C10.4001 6.67436 9.32559 5.59985 8.0001 5.59985C6.67462 5.59985 5.6001 6.67436 5.6001 7.99982C5.6001 9.32529 6.67462 10.3998 8.0001 10.3998Z" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8 2V3.19998" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8 12.8V14" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M3.75806 3.75781L4.60406 4.6038" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M11.396 11.3958L12.242 12.2417" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M2 7.99976H3.2" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M12.8 7.99976H14.0001" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4.60406 11.3958L3.75806 12.2417" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M12.242 3.75781L11.396 4.6038" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+              <span class="text-xs font-medium">Light</span>
+            </div>
+            <span class="check-mark-icon light-theme">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M12.2121 5L5.87879 11.3333L3 8.45455" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+            </span>
+          </button>
+          <button class="desktop-theme-button flex flex-row items-center justify-between gap-1 px-2 py-2 stroke-slate-700 dark:stroke-slate-200 text-slate-800 dark:text-slate-100 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors rounded-b" data-theme="dark">
+            <div class="flex flex-row items-center gap-1">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M8 3C7.33696 3.66304 6.96447 4.56232 6.96447 5.5C6.96447 6.43768 7.33696 7.33696 8 8C8.66304 8.66304 9.56232 9.03553 10.5 9.03553C11.4377 9.03553 12.337 8.66304 13 8C13 8.9889 12.7068 9.9556 12.1573 10.7778C11.6079 11.6001 10.827 12.241 9.91342 12.6194C8.99979 12.9978 7.99446 13.0969 7.02455 12.9039C6.05465 12.711 5.16373 12.2348 4.46447 11.5355C3.76521 10.8363 3.289 9.94535 3.09608 8.97545C2.90315 8.00555 3.00217 7.00021 3.3806 6.08658C3.75904 5.17295 4.39991 4.39206 5.22215 3.84265C6.0444 3.29324 7.01109 3 8 3Z" stroke-width="1.11111" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+              <span class="text-xs font-medium">Dark</span>
+            </div>
+            <span class="check-mark-icon dark-theme">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M12.2121 5L5.87879 11.3333L3 8.45455" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+            </span>
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </nav>
+
+  <nav class="flex sm:hidden max-w-5xl px-4 mx-auto" aria-label="Mobile Top">
+    <div class="flex items-center justify-between w-full py-5">
+      <a href="/hc/user-guide/en" class="flex items-center min-w-0 h-10 text-lg font-semibold text-slate-900 dark:text-white">
+          <img src="/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBNEVwb0E9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--947d794f0cacca7844edffb4faf94798049ed9cb/square.png" class="w-auto h-10 ltr:mr-2 rtl:ml-2" draggable="false" />
+         <span class="text-lg font-semibold text-slate-900 truncate dark:text-white hidden">User Guide | Chatwoot</span>
+      </a>
+
+      <!-- Mobile Menu Component -->
+      
+<input type="checkbox" id="mobile-menu-toggle" class="peer/menu hidden" />
+
+<label for="mobile-menu-toggle" class="relative p-2 text-slate-700 dark:text-slate-200 cursor-pointer z-[60] hover:bg-slate-100 dark:hover:bg-slate-800 rounded-lg transition-colors" aria-label="Toggle menu">
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+    <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 12h16M4 6h16M4 18h16"/>
+</svg>
+
+</label>
+
+<div class="fixed inset-0 z-[1000] invisible select-none opacity-0 peer-checked/menu:visible peer-checked/menu:opacity-100 transition-all duration-300 sm:hidden">
+  <div class="w-full h-full bg-white dark:bg-slate-900 shadow-xl transition-transform duration-300 ease-out">
+    <div class="flex flex-col h-full">
+      <div class="flex items-center justify-end py-5 px-4 border-b border-slate-100 dark:border-slate-800">
+        <label for="mobile-menu-toggle" class="p-2 text-slate-700 dark:text-slate-200 cursor-pointer hover:bg-slate-100 dark:hover:bg-slate-800 rounded-lg transition-colors" aria-label="Close menu">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+    <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18 6L6 18M6 6l12 12"/>
+</svg>
+
+        </label>
+      </div>
+
+      <div class="flex-1 overflow-y-auto px-5 pb-5 pt-2 flex flex-col gap-4">
+
+        <!-- Theme Switcher Section -->
+        <div class="flex flex-col gap-2">
+          <h3 class="text-base font-medium text-slate-700 dark:text-slate-300 my-2">
+            Appearance
+          </h3>
+          <div id="mobile-appearance-dropdown" data-current-theme="" class="appearance-menu space-y-1">
+            <button class="mobile-theme-button group flex items-center gap-3 justify-start w-full py-2 hover:text-slate-700 dark:hover:text-slate-200 text-slate-800 dark:text-slate-100 transition-colors stroke-slate-800 dark:stroke-slate-100" data-theme="system">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 4H4C3.44772 4 3 4.44773 3 5.00002V10.0001C3 10.5524 3.44772 11.0002 4 11.0002H12C12.5523 11.0002 13 10.5524 13 10.0001V5.00002C13 4.44773 12.5523 4 12 4Z" stroke-width="1.00001" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M6 13H10" stroke-width="1.00001" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8 11V13" stroke-width="1.00001" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+              <span class="text-lg font-medium">System</span>
+              <span class="check-mark-icon system-theme">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M12.2121 5L5.87879 11.3333L3 8.45455" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+              </span>
+            </button>
+            <button class="mobile-theme-button group flex items-center gap-3 justify-start w-full py-2 hover:text-slate-700 dark:hover:text-slate-200 text-slate-800 dark:text-slate-100 transition-colors stroke-slate-800 dark:stroke-slate-100" data-theme="light">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M8.0001 10.3998C9.32559 10.3998 10.4001 9.32529 10.4001 7.99982C10.4001 6.67436 9.32559 5.59985 8.0001 5.59985C6.67462 5.59985 5.6001 6.67436 5.6001 7.99982C5.6001 9.32529 6.67462 10.3998 8.0001 10.3998Z" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8 2V3.19998" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8 12.8V14" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M3.75806 3.75781L4.60406 4.6038" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M11.396 11.3958L12.242 12.2417" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M2 7.99976H3.2" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M12.8 7.99976H14.0001" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4.60406 11.3958L3.75806 12.2417" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M12.242 3.75781L11.396 4.6038" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+              <span class="text-lg font-medium">Light</span>
+              <span class="check-mark-icon light-theme">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M12.2121 5L5.87879 11.3333L3 8.45455" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+              </span>
+            </button>
+            <button class="mobile-theme-button group flex items-center gap-3 justify-start py-2 hover:text-slate-700 dark:hover:text-slate-200 text-slate-800 dark:text-slate-100 transition-colors stroke-slate-800 dark:stroke-slate-100" data-theme="dark">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M8 3C7.33696 3.66304 6.96447 4.56232 6.96447 5.5C6.96447 6.43768 7.33696 7.33696 8 8C8.66304 8.66304 9.56232 9.03553 10.5 9.03553C11.4377 9.03553 12.337 8.66304 13 8C13 8.9889 12.7068 9.9556 12.1573 10.7778C11.6079 11.6001 10.827 12.241 9.91342 12.6194C8.99979 12.9978 7.99446 13.0969 7.02455 12.9039C6.05465 12.711 5.16373 12.2348 4.46447 11.5355C3.76521 10.8363 3.289 9.94535 3.09608 8.97545C2.90315 8.00555 3.00217 7.00021 3.3806 6.08658C3.75904 5.17295 4.39991 4.39206 5.22215 3.84265C6.0444 3.29324 7.01109 3 8 3Z" stroke-width="1.11111" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+              <span class="text-lg font-medium">Dark</span>
+              <span class="check-mark-icon dark-theme">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M12.2121 5L5.87879 11.3333L3 8.45455" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+              </span>
+            </button>
+          </div>
+        </div>
+
+
+        <!-- Locale Switcher -->
+
+        <span class="h-px bg-slate-100/70 dark:bg-slate-800/70 w-full"></span>
+
+        <!-- Homepage Link -->
+          <a href="https://www.chatwoot.com/" target="_blank" rel="noopener noreferrer nofollow" class="flex items-center gap-3 py-2 cursor-pointer stroke-slate-800 dark:stroke-slate-100 text-slate-800 dark:text-slate-100 hover:text-slate-700 dark:hover:text-slate-200 transition-colors">
+            <svg width="15" height="16" viewBox="0 0 15 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M6.5 3H3.5C2.94772 3 2.5 3.44772 2.5 4V12C2.5 12.5523 2.94772 13 3.5 13H11.5C12.0523 13 12.5 12.5523 12.5 12V9" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M9.5 3H12.3C12.4105 3 12.5 3.08954 12.5 3.2V6" stroke-linecap="round"/>
+<path d="M12 3.5L6 9.5" stroke-width="1.2" stroke-linecap="round"/>
+</svg>
+
+            <span class="text-lg font-medium">Visit website</span>
+          </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+    </div>
+  </nav>
+</header>
+
+        
+<div id="portal-bg" class="bg-white dark:bg-slate-900">
+  <div id="portal-bg-gradient" class="pt-8 pb-8 md:pt-14 md:pb-6">
+    <div class="flex flex-col px-4 md:px-8 max-w-5xl w-full mx-auto gap-6 false">
+  <div class="flex items-center flex-row">
+    <a
+      class="text-slate-500 dark:text-slate-200 text-sm gap-1 false hover:cursor-pointer leading-8 font-semibold"
+      href="/hc/user-guide/en"
+    >
+      Home
+    </a>
+    <span class="w-4 h-4 [&>svg]:w-3 [&>svg]:h-3 flex items-center justify-center text-xs text-slate-500 dark:text-slate-300"><svg
+  class="w-4 h-4 fill-current text-slate-500 dark:text-slate-400"
+  width="24"
+  height="24"
+  fill="none"
+  viewBox="0 0 24 24"
+  xmlns="http://www.w3.org/2000/svg">
+    <path
+      d="M8.47 4.22a.75.75 0 0 0 0 1.06L15.19 12l-6.72 6.72a.75.75 0 1 0 1.06 1.06l7.25-7.25a.75.75 0 0 0 0-1.06L9.53 4.22a.75.75 0 0 0-1.06 0Z"
+    />
+</svg>
+</span>
+    <span class="text-sm text-slate-800 dark:text-slate-100 font-semibold">Apps and Integrations</span>
+  </div>
+  <div class="flex justify-start flex-col items-start w-full gap-2">
+    <div class="flex flex-col gap-2">
+      <span class="text-4xl">⚡</span>
+      <h1 class="text-3xl font-bold tracking-wide leading-[52.5px] text-slate-900 dark:text-white">
+        Apps and Integrations
+      </h1>
+    </div>
+    <div class="flex flex-row items-center gap-1">
+        <div class="flex flex-row items-center gap-1">
+    <div class="flex items-center ltr:flex-row rtl:flex-row-reverse -space-x-2">
+          <img src="https://app.chatwoot.com/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBDZz09IiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--4a2c0c8e787a381c0a809905e7cb172d5a40f589/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdCem9MWm05eWJXRjBTU0lKYW5CbFp3WTZCa1ZVT2hOeVpYTnBlbVZmZEc5ZlptbHNiRnNIYVFINk1BPT0iLCJleHAiOm51bGwsInB1ciI6InZhcmlhdGlvbiJ9fQ==--533c3ad7218e24c4b0e8f8959dc1953ce1d279b9/73185.jpeg" alt="Sojan" class="w-5 h-5 rounded-full border border-solid border-white dark:border-slate-900">
+
+          <img src="https://app.chatwoot.com/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBd3FodGc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--d218a325af0ef45061eefd352f8efb9ac84275e8/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdCem9MWm05eWJXRjBTU0lKYW5CbFp3WTZCa1ZVT2hOeVpYTnBlbVZmZEc5ZlptbHNiRnNIYVFINk1BPT0iLCJleHAiOm51bGwsInB1ciI6InZhcmlhdGlvbiJ9fQ==--533c3ad7218e24c4b0e8f8959dc1953ce1d279b9/1707423736896.jpeg" alt="Pranav Raj" class="w-5 h-5 rounded-full border border-solid border-white dark:border-slate-900">
+
+          <img src="https://app.chatwoot.com/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBNEVHQ1E9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--356c8f20d17980487a5d2bd36b978f2c743f027a/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdCem9MWm05eWJXRjBTU0lJYW5CbkJqb0dSVlE2RTNKbGMybDZaVjkwYjE5bWFXeHNXd2RwQWZvdyIsImV4cCI6bnVsbCwicHVyIjoidmFyaWF0aW9uIn19--fabd060060e055c9dd6a8996dc0b9ef8a3776cf5/Muhsin_Photo.jpg" alt="Muhsin" class="w-5 h-5 rounded-full border border-solid border-white dark:border-slate-900">
+
+    </div>
+
+
+    <span class="text-base font-medium text-slate-600 dark:text-slate-400">
+        By Sojan
+         and 2 others
+    </span>
+  </div>
+
+      <span class="text-slate-600 dark:text-slate-400">•</span>
+      <span class="flex items-center text-base text-slate-600 dark:text-slate-400 font-medium">  8 articles
+</span>
+    </div>
+  </div>
+</div>
+
+  </div>
+</div>
+<section class="max-w-5xl w-full mx-auto px-4 md:px-8 py-6 flex flex-col items-center justify-center flex-grow">
+  <div class="w-full flex flex-col gap-6 flex-grow">
+    <div id="category-block" class="border border-solid border-slate-100 dark:border-slate-800 rounded-lg">
+      <a
+        class="p-4 text-slate-800 dark:text-slate-50 flex justify-between content-center hover:cursor-pointer"
+        href="/hc/user-guide/articles/1677743452-how-to-integrate-your-dialogflow-chatbot-with-chatwoot"
+      >
+        <div class="flex flex-col gap-5">
+          <div class="flex flex-col gap-1">
+            <h3 id="category-name" class="text-lg text-slate-900 tracking-[0.28px] dark:text-slate-50 font-semibold ">How to bring your Dialogflow chatbot to Chatwoot?</h3>
+            <p class="text-base font-normal text-slate-600 dark:text-slate-200 line-clamp-1 break-all">Chatbots are valuable for many customer engagement teams. They efficiently handle trivial questions and free human
+agents to focus on more pressing issues.
+
+Dialogflow and Rasa.ai are leading NLP (Natural Language Processing) platforms for building customized chatbots. In this
+guide, we explain how you can create a bot in Dialogflow and easily integrate it with Chatwoot in seconds.
+
+How to create a Dialogflow bot?
+
+Step 1. Go to your Dialogflow Console. We will be using Dialogflow Essentials for this article. Click on &quot;Create Agent&quot;.
+You will see options like these:
+
+Step 2. You will need to create intents based on how you want your bot to respond. There will be 2 default intents in
+the project called &quot;Default Fallback Intent&quot; and &quot;Default Welcome Intent&quot;, as shown below.
+
+This completes the basic bot configuration. Let us create a service account and connect it with Chatwoot.
+
+You can also create additional intents for your specific use cases.
+Chatwoot also supports advanced intents that enables agent handoff, interactive messages, etc.
+refer: Scroll down to &quot;Advanced Intents&quot;.
+
+Step 3. Create a service account​. To connect this bot with Chatwoot, you need to create a service account on your
+Google Cloud console. Navigate to the project console in Google cloud by clicking on the Project ID in the project
+settings.
+
+Navigate to IAM &amp; Admin -&gt; Service Accounts. You will see a view like the one shown below. Click on &quot;Create Service
+Account&quot;.
+
+Provide a Service Account name and description as shown below.
+
+To provide access, select Dialogflow API Client from the dropdown.
+
+Continue and click on &quot;Done&quot;. Now, you would be able to see the service listed in the dashboard. The next step is to
+create a key so that it can be shared with Chatwoot. Click on the service account and click on the &quot;Keys&quot; tab. Then,
+click on &quot;Add Key&quot;. You will be able to see a screen like the one below.
+
+Click on &quot;JSON&quot; and click on &quot;Create&quot;. It will generate a key for your service account. Download the key and save it for
+use later.
+
+Setting up Dialogflow Integration in Chatwoot​
+
+Chatwoot has a native Dialogflow integration. You can connect your bot with Chatwoot in two quick steps.
+
+Step 1. Go to &quot;Settings -&gt; Applications -&gt; Dialogflow&quot;. Click on &quot;Configure&quot;.
+
+Step 2. Click the &quot;Add a new hook&quot; button. it will open up a setup modal. You need to add &quot;Project ID,&quot; &quot;Project Key
+file,&quot; and an inbox to create a hook. Copy the contents of the key file downloaded earlier and paste it into the text
+area.
+
+That&#39;s it! The integration is complete. Test out the website inbox to see if the bot handles the initial query.
+
+Advanced Intents​
+
+Creating a handoff intent​
+
+Once the user requests to talk to the agent, Dialogflow must inform Chatwoot that an agent can take over the
+conversation.
+
+Create an intent named &quot;Handoff Intent&quot; with training phrases like &quot;Talk to an agent&quot; or &quot;Speak with an agent,&quot; etc. To
+handle the handoff intent, we will create a &quot;Custom Payload&quot; response, as shown below.
+
+{
+  &quot;action&quot;: &quot;handoff&quot;
+}
+
+Upon triggering an intent with the above payload, Chatwoot will toggle the status of the conversation to open and hand
+it off to an agent.
+
+Interactive Messages​
+
+Note: Interactive messages are supported only in the website inbox currently.
+
+Chatwoot-Dialogflow integration also supports interactive messages. The following types of interactive messages are
+supported.
+
+1.  Options (follow-up supported)
+
+2.  Cards
+
+3.  Articles
+
+Creating an interactive message Intent​
+
+You can create other interactive messages by changing the payload as mentioned in the interactive messages guide.
+
+Create an intent with required training phrases and a &quot;Custom Payload&quot; response, as shown below for an options message.
+
+## example for an options interactive message
+{
+  &quot;content_type&quot;: &quot;input_select&quot;,
+  &quot;content&quot;: &quot;Select your favorite food from below&quot;,
+  &quot;content_attributes&quot;: {
+    &quot;items&quot;: [
+      {
+        &quot;value&quot;: &quot;I like sushi&quot;,
+        &quot;title&quot;: &quot;Sushi&quot;
+      },
+      {
+        &quot;title&quot;: &quot;Biryani&quot;,
+        &quot;value&quot;: &quot;I like biryani&quot;
+      },
+      {
+        &quot;title&quot;: &quot;Pizza&quot;,
+        &quot;value&quot;: &quot;I like pizza&quot;
+      }
+    ]
+  },
+  &quot;private&quot;: false
+}
+
+When a user interacts with input messages and selects a value, it returns to Dialogflow. This allows for configuring
+follow-up intents, such as creating an intent with the training phrase &quot;I like biryani&quot; for cases where the contact
+selects the &quot;biryani&quot; option.
+
+How can an agent transfer the conversation back to Dialogflow bot?​
+
+When the Dialogflow bot is connected to an inbox, conversations are created with pending status instead of open. This
+lets the initial triaging happen via the bot before the conversation is passed on to an agent. When handoff happens, the
+conversation status is changed to open and the bot stops responding to it.
+
+Sometimes the agents would want to push back a conversation that was handed off, back again into the bot queue. They can
+do this by changing the conversation status back to pending. This will make the bot start responding to that
+conversation again.
+</p>
+          </div>
+          <span class="text-sm text-slate-600 dark:text-slate-400 font-medium flex items-center">Last updated on May 15, 2023</span>
+        </div>
+      </a>
+    </div>
+    <div id="category-block" class="border border-solid border-slate-100 dark:border-slate-800 rounded-lg">
+      <a
+        class="p-4 text-slate-800 dark:text-slate-50 flex justify-between content-center hover:cursor-pointer"
+        href="/hc/user-guide/articles/1677693021-how-to-use-webhooks"
+      >
+        <div class="flex flex-col gap-5">
+          <div class="flex flex-col gap-1">
+            <h3 id="category-name" class="text-lg text-slate-900 tracking-[0.28px] dark:text-slate-50 font-semibold ">How to use webhooks?</h3>
+            <p class="text-base font-normal text-slate-600 dark:text-slate-200 line-clamp-1 break-all">Webhooks are HTTP callbacks that are set up for each account. These are triggered when actions such as creating a
+message occur in Chatwoot. Multiple webhooks can be created for a single account.
+
+How to add a webhook?
+
+Step 1. Go to Settings → Integrations → Webhooks. Click on the &quot;Configure&quot; button.
+
+Step 2. Click on the &quot;Add new webhook&quot; button. A modal will open up. Here, input the URL to which the POST request
+should be sent. Next, you need to select the events you want to subscribe. This option would allow you to only listen to
+the relevant events in Chatwoot.
+
+Chatwoot will send a POST request with the following payload to the configured URLs for various updates in your account.
+
+A sample webhook payload
+
+{
+
+  &quot;event&quot;: &quot;message_created&quot;, // The name of the event
+  &quot;id&quot;: &quot;1&quot;, // Message ID
+  &quot;content&quot;: &quot;Hi&quot;, // Content of the message
+  &quot;created_at&quot;: &quot;2020-03-03 13:05:57 UTC&quot;, // Time at which the message was sent
+  &quot;message_type&quot;: &quot;incoming&quot;, // This will have a type incoming, outgoing or template. The user from the widget sends incoming messages, and the agent sends outgoing messages to the user.
+  &quot;content_type&quot;: &quot;enum&quot;, // This is an enum, it can be input_select, cards, form or text. The message_type will be template if content_type is one og these. Default value is text
+  &quot;content_attributes&quot;: {} // This will an object, different values are defined below
+  &quot;source_id&quot;: &quot;&quot;, // This would the external id if the inbox is a Twitter or Facebook integration.
+  &quot;sender&quot;: { // This would provide the details of the agent who sent this message
+    &quot;id&quot;: &quot;1&quot;,
+    &quot;name&quot;: &quot;Agent&quot;,
+    &quot;email&quot;: &quot;<span class="__cf_email__" data-cfemail="1e7f797b706a5e7b667f736e727b307d7173">[email&#160;protected]</span>&quot;
+  },
+  &quot;contact&quot;: { // This would provide the details of the user who sent this message
+    &quot;id&quot;: &quot;1&quot;,
+    &quot;name&quot;: &quot;contact-name&quot;
+  },
+  &quot;conversation&quot;: { // This would provide the details of the conversation
+    &quot;display_id&quot;: &quot;1&quot;, // This is the ID of the conversation which you can see in the dashboard.
+    &quot;additional_attributes&quot;: {
+      &quot;browser&quot;: {
+        &quot;device_name&quot;: &quot;Macbook&quot;,
+        &quot;browser_name&quot;: &quot;Chrome&quot;,
+        &quot;platform_name&quot;: &quot;Macintosh&quot;,
+        &quot;browser_version&quot;: &quot;80.0.3987.122&quot;,
+        &quot;platform_version&quot;: &quot;10.15.2&quot;
+      },
+      &quot;referer&quot;: &quot;&lt;http://www.chatwoot.com&gt;&quot;,
+      &quot;initiated_at&quot;: &quot;Tue Mar 03 2020 18:37:38 GMT-0700 (Mountain Standard Time)&quot;
+    }
+  },
+  &quot;account&quot;: { // This would provide the details of the account
+    &quot;id&quot;: &quot;1&quot;,
+    &quot;name&quot;: &quot;Chatwoot&quot;,
+  }
+}
+
+Supported webhook events in Chatwoot
+
+Chatwoot publishes various events to the configured webhook endpoints. If you want to configure a webhook, refer to the
+guide here.
+
+Each event has its payload structure based on the type of model they are acting on. The following section describes the
+main objects we use in Chatwoot and their attributes.
+
+Objects
+
+An event payload may include any of the following objects. The various types of objects supported by Chatwoot are listed
+below.
+
+Account
+
+{
+  &quot;id&quot;: &quot;integer&quot;,
+  &quot;name&quot;: &quot;string&quot;
+}
+
+Inbox
+
+{
+&quot;id&quot;: &quot;integer&quot;,
+&quot;name&quot;: &quot;string&quot;
+}
+
+Contact
+
+{
+  &quot;id&quot;: &quot;integer&quot;,
+  &quot;name&quot;: &quot;string&quot;,
+  &quot;avatar&quot;: &quot;string&quot;,
+  &quot;type&quot;: &quot;contact&quot;,
+  &quot;account&quot;: {
+    // &lt;...Account Object&gt;
+  }
+}
+
+User
+
+{
+  &quot;id&quot;: &quot;integer&quot;,
+  &quot;name&quot;: &quot;string&quot;,
+  &quot;email&quot;: &quot;string&quot;,
+  &quot;type&quot;: &quot;user&quot;
+}
+
+Conversation
+
+{
+  &quot;additional_attributes&quot;: {
+    &quot;browser&quot;: {
+      &quot;device_name&quot;: &quot;string&quot;,
+      &quot;browser_name&quot;: &quot;string&quot;,
+      &quot;platform_name&quot;: &quot;string&quot;,
+      &quot;browser_version&quot;: &quot;string&quot;,
+      &quot;platform_version&quot;: &quot;string&quot;
+    },
+    &quot;referer&quot;: &quot;string&quot;,
+    &quot;initiated_at&quot;: {
+      &quot;timestamp&quot;: &quot;iso-datetime&quot;
+    }
+  },
+  &quot;can_reply&quot;: &quot;boolean&quot;,
+  &quot;channel&quot;: &quot;string&quot;,
+  &quot;id&quot;: &quot;integer&quot;,
+  &quot;inbox_id&quot;: &quot;integer&quot;,
+  &quot;contact_inbox&quot;: {
+    &quot;id&quot;: &quot;integer&quot;,
+    &quot;contact_id&quot;: &quot;integer&quot;,
+    &quot;inbox_id&quot;: &quot;integer&quot;,
+    &quot;source_id&quot;: &quot;string&quot;,
+    &quot;created_at&quot;: &quot;datetime&quot;,
+    &quot;updated_at&quot;: &quot;datetime&quot;,
+    &quot;hmac_verified&quot;: &quot;boolean&quot;
+  },
+  &quot;messages&quot;: [&quot;Array of message objects&quot;],
+  &quot;meta&quot;: {
+    &quot;sender&quot;: {
+      // Contact Object
+    },
+    &quot;assignee&quot;: {
+      // User Object
+    }
+  },
+  &quot;status&quot;: &quot;string&quot;,
+  &quot;unread_count&quot;: &quot;integer&quot;,
+  &quot;agent_last_seen_at&quot;: &quot;unix-timestamp&quot;,
+  &quot;contact_last_seen_at&quot;: &quot;unix-timestamp&quot;,
+  &quot;timestamp&quot;: &quot;unix-timestamp&quot;,
+  &quot;account_id&quot;: &quot;integer&quot;
+}
+
+Message
+
+{
+  &quot;id&quot;: &quot;integer&quot;,
+  &quot;content&quot;: &quot;string&quot;,
+  &quot;message_type&quot;: &quot;integer&quot;,
+  &quot;created_at&quot;: &quot;unix-timestamp&quot;,
+  &quot;private&quot;: &quot;boolean&quot;,
+  &quot;source_id&quot;: &quot;string / null&quot;,
+  &quot;content_type&quot;: &quot;string&quot;,
+  &quot;content_attributes&quot;: &quot;object&quot;,
+  &quot;sender&quot;: {
+    &quot;type&quot;: &quot;string - contact/user&quot;
+    // User or Contact Object
+  },
+  &quot;account&quot;: {
+    // Account Object
+  },
+  &quot;conversation&quot;: {
+    // Conversation Object
+  },
+  &quot;inbox&quot;: {
+    // Inbox Object
+  }
+}
+
+A sample webhook payload
+
+{
+  &quot;event&quot;: &quot;event_name&quot;
+  // Attributes related to the event
+}
+
+Webhook Events
+
+Chatwoot supports the following webhook events. You can subscribe to them while configuring a webhook in the dashboard
+or using the API.
+
+conversation_created
+
+This event will be triggered when a new conversation is created in the account. The payload for the event is as follows.
+
+{
+  &quot;event&quot;: &quot;conversation_created&quot;
+  // &lt;...Conversation Attributes&gt;
+}
+
+conversation_updated
+
+This event will be triggered when there is a change in any of the attributes in the conversation.
+
+{
+  &quot;event&quot;: &quot;conversation_updated&quot;,
+  &quot;changed_attributes&quot;: [
+    {
+      &quot;&lt;attribute_name&gt;&quot;: {
+        &quot;current_value&quot;: &quot;&quot;,
+        &quot;previous_value&quot;: &quot;&quot;
+      }
+    }
+  ]
+  // &lt;...Conversation Attributes&gt;
+}
+
+conversation_status_changed
+
+This event will be triggered when the status of the conversation is changed.
+
+Note: If you are using agent bot APIs instead of webhooks, this event is not supported yet.
+
+{
+  &quot;event&quot;: &quot;conversation_status_changed&quot;
+  // &lt;...Conversation Attributes&gt;
+}
+
+message_created
+
+This event will be triggered when a message is created in a conversation. The payload for the event is as follows.
+
+{
+  &quot;event&quot;: &quot;message_created&quot;
+  // &lt;...Message Attributes&gt;
+}
+
+message_updated
+
+This event will be triggered when a message is updated in a conversation. The payload for the event is as follows.
+
+{
+  &quot;event&quot;: &quot;message_updated&quot;
+  // &lt;...Message Attributes&gt;
+}
+
+webwidget_triggered
+
+This event will be triggered when the end user opens the live-chat widget.
+
+{
+  &quot;event&quot;: &quot;webwidget_triggered&quot;,
+  &quot;id&quot;: &quot;&quot;,
+  &quot;contact&quot;: {
+    // &lt;...Contact Object&gt;
+  },
+  &quot;inbox&quot;: {
+    // &lt;...Inbox Object&gt;
+  },
+  &quot;account&quot;: {
+    // &lt;...Account Object&gt;
+  },
+  &quot;current_conversation&quot;: {
+    // &lt;...Conversation Object&gt;
+  },
+  &quot;source_id&quot;: &quot;string&quot;,
+  &quot;event_info&quot;: {
+    &quot;initiated_at&quot;: {
+      &quot;timestamp&quot;: &quot;date-string&quot;
+    },
+    &quot;referer&quot;: &quot;string&quot;,
+    &quot;widget_language&quot;: &quot;string&quot;,
+    &quot;browser_language&quot;: &quot;string&quot;,
+    &quot;browser&quot;: {
+      &quot;browser_name&quot;: &quot;string&quot;,
+      &quot;browser_version&quot;: &quot;string&quot;,
+      &quot;device_name&quot;: &quot;string&quot;,
+      &quot;platform_name&quot;: &quot;string&quot;,
+      &quot;platform_version&quot;: &quot;string&quot;
+    }
+  }
+}
+
+conversation_typing_on
+
+This event is triggered when an agent starts typing in a conversation. It could be either a private note or a message to
+the customer. You can use the is_private flag to distinguish between the two.
+
+{
+  &quot;event&quot;: &quot;conversation_typing_on&quot;,
+  &quot;conversation&quot;: { ...&lt;Conversation Object&gt; },
+  &quot;user&quot;: { ... &lt;User / AgentBot / Captain Object&gt; },
+  &quot;is_private&quot;: true
+}
+
+conversation_typing_off
+
+This event is triggered when an agent stops typing or when they leave the conversation window.
+
+{
+  &quot;event&quot;: &quot;conversation_typing_off&quot;,
+  &quot;conversation&quot;: { ...&lt;Conversation Object&gt; },
+  &quot;user&quot;: { ... &lt;User / AgentBot / Captain Object&gt; },
+  &quot;is_private&quot;: true
+}
+
+Verifying webhooks
+
+Chatwoot signs every outgoing webhook request so your server can verify that the payload was sent by Chatwoot and has
+not been tampered with. The secret is shown to you once the webhook is created, and you can view it again on the webhook
+edit form.
+
+Every webhook request sends the following headers, which can be used to compute the HMAC signature of the payload
+
+  - X-Chatwoot-Signature: HMAC-SHA256 signature prefixed with sha256=
+
+  - X-Chatwoot-Timestamp: Unix timestamp (seconds) when the request was signed
+
+  - X-Chatwoot-Delivery: Unique delivery ID for the webhook event (when available)
+
+The signature is computed as:
+
+sha256=HMAC-SHA256(webhook_secret, &quot;{timestamp}.{raw_body}&quot;)
+
+Where:
+
+  - webhook_secret is the secret associated with the webhook
+
+  - timestamp is the value of the X-Chatwoot-Timestamp header
+
+  - raw_body is the raw JSON request body (not parsed/re-serialized)
+
+Verification Steps
+
+1.  Extract X-Chatwoot-Signature and X-Chatwoot-Timestamp from the request headers
+
+2.  Read the raw request body as bytes (do not parse and re-serialize)
+
+3.  Compute the expected signature: sha256=HMAC-SHA256(secret, &quot;{timestamp}.{raw_body}&quot;)
+
+4.  Compare the computed signature with the received signature using a constant-time comparison
+
+5.  Optionally, reject requests where the timestamp is too old to prevent replay attacks
+
+Examples
+
+Ruby
+
+def verify_signature(raw_body, timestamp, received_signature, secret)
+  expected = &quot;sha256=#{OpenSSL::HMAC.hexdigest(&#39;SHA256&#39;, secret, &quot;#{timestamp}.#{raw_body}&quot;)}&quot;
+  ActiveSupport::SecurityUtils.secure_compare(expected, received_signature)
+end
+
+Python
+
+import hmac
+import hashlib
+
+def verify_signature(raw_body: bytes, timestamp: str, received_signature: str, secret: str) -&gt; bool:
+    message = f&quot;{timestamp}.&quot;.encode() + raw_body
+    expected = &quot;sha256=&quot; + hmac.new(secret.encode(), message, hashlib.sha256).hexdigest()
+    return hmac.compare_digest(expected, received_signature)
+
+Node.js
+
+
+const crypto = require(&quot;crypto&quot;);
+
+function verifySignature(rawBody, timestamp, receivedSignature, secret) {
+  const message = `${timestamp}.${rawBody}`;
+  const expected =
+    &quot;sha256=&quot; + crypto.createHmac(&quot;sha256&quot;, secret).update(message).digest(&quot;hex&quot;);
+  return crypto.timingSafeEqual(
+    Buffer.from(expected),
+    Buffer.from(receivedSignature)
+  );
+}
+
+Go
+
+import (
+	&quot;crypto/hmac&quot;
+	&quot;crypto/sha256&quot;
+	&quot;encoding/hex&quot;
+	&quot;fmt&quot;
+)
+
+func verifySignature(rawBody []byte, timestamp, receivedSignature, secret string) bool {
+	mac := hmac.New(sha256.New, []byte(secret))
+	mac.Write([]byte(fmt.Sprintf(&quot;%s.%s&quot;, timestamp, rawBody)))
+	expected := &quot;sha256=&quot; + hex.EncodeToString(mac.Sum(nil))
+	return hmac.Equal([]byte(expected), []byte(receivedSignature))
+}
+
+Important Notes
+
+  - Always use the raw request body for verification. Parsing the JSON and re-serializing it may change key ordering,
+    whitespace, or unicode escaping, which will produce a different signature.
+
+  - Always use constant-time comparison (e.g., hmac.compare_digest, crypto.timingSafeEqual,
+    ActiveSupport::SecurityUtils.secure_compare) to prevent timing attacks.
+
+  - Consider rejecting requests with timestamps older than 5 minutes to mitigate replay attacks.
+</p>
+          </div>
+          <span class="text-sm text-slate-600 dark:text-slate-400 font-medium flex items-center">Last updated on Feb 26, 2026</span>
+        </div>
+      </a>
+    </div>
+    <div id="category-block" class="border border-solid border-slate-100 dark:border-slate-800 rounded-lg">
+      <a
+        class="p-4 text-slate-800 dark:text-slate-50 flex justify-between content-center hover:cursor-pointer"
+        href="/hc/user-guide/articles/1677774874-how-to-answer-conversations-from-slack"
+      >
+        <div class="flex flex-col gap-5">
+          <div class="flex flex-col gap-1">
+            <h3 id="category-name" class="text-lg text-slate-900 tracking-[0.28px] dark:text-slate-50 font-semibold ">How to answer conversations from Slack?</h3>
+            <p class="text-base font-normal text-slate-600 dark:text-slate-200 line-clamp-1 break-all">If your company/account/project uses Slack as a communication medium, you can integrate Slack with Chatwoot to manage
+all the inbox conversations in your slack workspace.
+
+To start the quick setup, follow the steps explained below. If you are using a self-hosted Chatwoot instance, please
+follow this guide.
+
+How to integrate Slack with Chatwoot?
+
+Step 1. Go to Settings -&gt; Integrations -&gt; Slack -&gt; Connect.
+
+Step 2. Enter your Slack workspace URL as prompted.
+
+Step 3. Review the permissions and allow the Chatwoot app to access your Slack workspace.
+
+Step 4. You will be redirected to the setup screen, where you will be able to see a list of your Slack channels (public
+and private). (For private channels, see the section below) You need to select a channel of your choice from the
+dropdown menu where you want to receive your Chatwoot conversations.
+
+Click the Update button. Now, the integration is complete.
+
+Important note
+
+If you have connected Slack before September 2023, you would not have had the option of selecting a specific Slack
+channel to manage your conversations from. If you would like to change that and select a specific channel of your
+choice, you will need to delete your existing Slack integration from the Chatwoot app and connect it again.
+
+FAQ
+
+Q. I am replying to a message, but it&#39;s not showing up in the Chatwoot inbox.
+
+A: When you reply to the message, reply under the same thread. Each thread represents a separate conversation, so to
+show your reply to the same message, you should reply under the thread. We use thread ID to verify the separate
+conversation.
+
+Supported features
+
+Answer from your agent profile
+
+When you reply to a conversation from Slack, the customer receives the reply from your Agent profile in Chatwoot.
+
+Create private notes from Slack
+
+You can create a private note in Chatwoot from Slack. If you prefix a message with &quot;note:&quot;, it converts into a private
+note and notifies any tagged agents. Here is an example:
+
+How to add Chatwoot to private channels?
+
+Chatwoot won’t be added to your private Slack channels by default. You’ll need to add it manually. Here’s how to do it:
+
+Step 1:
+
+After you authenticate with Slack, you’ll be redirected to a page in Chatwoot where you can select the required channel.
+
+Step 2: Go to Slack and open the private channel you want to connect. Click on the user icons at the top of the channel.
+Go to Integrations → Add apps.
+
+Step 3: Search for Chatwoot. You’ll see the Chatwoot app in the list.
+
+Step 4: Click on Chatwoot to add it to the private channel. You’ll see a confirmation message saying that Chatwoot has
+been added.
+
+Step 5: Go back to the Chatwoot app and refresh the page. The channel should now appear in the list. Select the channel
+and complete the integration.
+
+Note: If it still doesn&#39;t work, connect the Slack integration with a public channel, then remove the integration from
+the Chatwoot side and reconnect it again.
+</p>
+          </div>
+          <span class="text-sm text-slate-600 dark:text-slate-400 font-medium flex items-center">Last updated on Jun 18, 2025</span>
+        </div>
+      </a>
+    </div>
+    <div id="category-block" class="border border-solid border-slate-100 dark:border-slate-800 rounded-lg">
+      <a
+        class="p-4 text-slate-800 dark:text-slate-50 flex justify-between content-center hover:cursor-pointer"
+        href="/hc/user-guide/articles/1677691702-how-to-use-dashboard-apps"
+      >
+        <div class="flex flex-col gap-5">
+          <div class="flex flex-col gap-1">
+            <h3 id="category-name" class="text-lg text-slate-900 tracking-[0.28px] dark:text-slate-50 font-semibold ">How to use Dashboard Apps?</h3>
+            <p class="text-base font-normal text-slate-600 dark:text-slate-200 line-clamp-1 break-all">With Dashboard apps, you can integrate an app within the Chatwoot dashboard for agents&#39; use. This feature enables you to
+create an application independently, which can then be embedded to provide customers&#39; information, orders, past payment
+history, etc.
+
+When embedded in Chatwoot&#39;s dashboard, your application will get the context of the conversation and contact as a window
+event. Implement a listener for the message event on your page to receive the context.
+
+P.S. Check out our YouTube live on building a Dashboard App.
+
+How to create a dashboard app?
+
+Step 1. Go to Settings → Integrations → Dashboard apps. Click on the “Configure” button corresponding to the Dashboard
+Apps.
+
+Step 2. Add your app name and the URL on which your app is hosted.
+
+Once you are done, a new tab with the name you gave to the app will appear in the conversation window. In this case, it
+is “Customer Orders”.
+
+When you click on the new tab, you will be able to see your application fetching data on the Chatwoot dashboard.
+
+Receiving data from Chatwoot into your app
+
+Chatwoot will deliver the conversation and contact context as a window event. This can be accessed within your app by
+implementing a listener for the event, as shown here:
+
+window.addEventListener(&quot;message&quot;, function (event) {
+  if (!isJSONValid(event.data)) {
+    return;
+  }
+
+  const eventData = JSON.parse(event.data);
+});
+
+On-demand request for data from Chatwoot
+
+If you need to request the conversation data on demand from Chatwoot, you can send a message to the parent window using
+the javascript postMessage API.
+
+Chatwoot will be listening to this key: chatwoot-dashboard-app:fetch-info.
+
+Example
+
+The following code can be used to query the dashboard app. Chatwoot will respond to this request by providing the
+updated conversation payload promptly.
+
+window.parent.postMessage(&#39;chatwoot-dashboard-app:fetch-info&#39;, &#39;*&#39;)
+
+// You would get a message in the on message listener with the appContext payload.
+
+Event Payload
+
+conversation object​
+
+{
+  &quot;meta&quot;: {
+    &quot;sender&quot;: {
+      &quot;additional_attributes&quot;: {
+        &quot;description&quot;: &quot;string&quot;,
+        &quot;company_name&quot;: &quot;string&quot;,
+        &quot;social_profiles&quot;: {
+          &quot;github&quot;: &quot;string&quot;,
+          &quot;twitter&quot;: &quot;string&quot;,
+          &quot;facebook&quot;: &quot;string&quot;,
+          &quot;linkedin&quot;: &quot;string&quot;
+        }
+      },
+      &quot;availability_status&quot;: &quot;string&quot;,
+      &quot;email&quot;: &quot;string&quot;,
+      &quot;id&quot;: &quot;integer&quot;,
+      &quot;name&quot;: &quot;string&quot;,
+      &quot;phone_number&quot;: &quot;string&quot;,
+      &quot;identifier&quot;: &quot;string&quot;,
+      &quot;thumbnail&quot;: &quot;string&quot;,
+      &quot;custom_attributes&quot;: &quot;object&quot;,
+      &quot;last_activity_at&quot;: &quot;integer&quot;
+    },
+    &quot;channel&quot;: &quot;string&quot;,
+    &quot;assignee&quot;: {
+      &quot;id&quot;: &quot;integer&quot;,
+      &quot;account_id&quot;: &quot;integer&quot;,
+      &quot;availability_status&quot;: &quot;string&quot;,
+      &quot;auto_offline&quot;: &quot;boolean&quot;,
+      &quot;confirmed&quot;: &quot;boolean&quot;,
+      &quot;email&quot;: &quot;string&quot;,
+      &quot;available_name&quot;: &quot;string&quot;,
+      &quot;name&quot;: &quot;string&quot;,
+      &quot;role&quot;: &quot;string&quot;,
+      &quot;thumbnail&quot;: &quot;string&quot;
+    },
+    &quot;hmac_verified&quot;: &quot;boolean&quot;
+  },
+  &quot;id&quot;: &quot;integer&quot;,
+  &quot;messages&quot;: [
+    {
+      &quot;id&quot;: &quot;integer&quot;,
+      &quot;content&quot;: &quot;Hello&quot;,
+      &quot;inbox_id&quot;: &quot;integer&quot;,
+      &quot;conversation_id&quot;: &quot;integer&quot;,
+      &quot;message_type&quot;: &quot;integer&quot;,
+      &quot;content_type&quot;: &quot;string&quot;,
+      &quot;content_attributes&quot;: {},
+      &quot;created_at&quot;: &quot;integer&quot;,
+      &quot;private&quot;: &quot;boolean&quot;,
+      &quot;source_id&quot;: &quot;string&quot;,
+      &quot;sender&quot;: {
+        &quot;additional_attributes&quot;: {
+          &quot;description&quot;: &quot;string&quot;,
+          &quot;company_name&quot;: &quot;string&quot;,
+          &quot;social_profiles&quot;: {
+            &quot;github&quot;: &quot;string&quot;,
+            &quot;twitter&quot;: &quot;string&quot;,
+            &quot;facebook&quot;: &quot;string&quot;,
+            &quot;linkedin&quot;: &quot;string&quot;
+          }
+        },
+        &quot;custom_attributes&quot;: &quot;object&quot;,
+        &quot;email&quot;: &quot;string&quot;,
+        &quot;id&quot;: &quot;integer&quot;,
+        &quot;identifier&quot;: &quot;string&quot;,
+        &quot;name&quot;: &quot;string&quot;,
+        &quot;phone_number&quot;: &quot;string&quot;,
+        &quot;thumbnail&quot;: &quot;string&quot;,
+        &quot;type&quot;: &quot;string&quot;
+      }
+    }
+  ],
+  &quot;account_id&quot;: &quot;integer&quot;,
+  &quot;additional_attributes&quot;: {
+    &quot;browser&quot;: {
+      &quot;device_name&quot;: &quot;string&quot;,
+      &quot;browser_name&quot;: &quot;string&quot;,
+      &quot;platform_name&quot;: &quot;string&quot;,
+      &quot;browser_version&quot;: &quot;string&quot;,
+      &quot;platform_version&quot;: &quot;string&quot;
+    },
+    &quot;referer&quot;: &quot;string&quot;,
+    &quot;initiated_at&quot;: {
+      &quot;timestamp&quot;: &quot;string&quot;
+    }
+  },
+  &quot;agent_last_seen_at&quot;: &quot;integer&quot;,
+  &quot;assignee_last_seen_at&quot;: &quot;integer&quot;,
+  &quot;can_reply&quot;: &quot;boolean&quot;,
+  &quot;contact_last_seen_at&quot;: &quot;integer&quot;,
+  &quot;custom_attributes&quot;: &quot;object&quot;,
+  &quot;inbox_id&quot;: &quot;integer&quot;,
+  &quot;labels&quot;: &quot;array&quot;,
+  &quot;muted&quot;: &quot;boolean&quot;,
+  &quot;snoozed_until&quot;: null,
+  &quot;status&quot;: &quot;string&quot;,
+  &quot;timestamp&quot;: &quot;integer&quot;,
+  &quot;unread_count&quot;: &quot;integer&quot;,
+  &quot;allMessagesLoaded&quot;: &quot;boolean&quot;,
+  &quot;dataFetched&quot;: &quot;boolean&quot;
+}
+
+contact object​
+
+{
+  &quot;additional_attributes&quot;: {
+    &quot;description&quot;: &quot;string&quot;,
+    &quot;company_name&quot;: &quot;string&quot;,
+    &quot;social_profiles&quot;: {
+      &quot;github&quot;: &quot;string&quot;,
+      &quot;twitter&quot;: &quot;string&quot;,
+      &quot;facebook&quot;: &quot;string&quot;,
+      &quot;linkedin&quot;: &quot;string&quot;
+    }
+  },
+  &quot;availability_status&quot;: &quot;string&quot;,
+  &quot;email&quot;: &quot;string&quot;,
+  &quot;id&quot;: &quot;integer&quot;,
+  &quot;name&quot;: &quot;string&quot;,
+  &quot;phone_number&quot;: &quot;+91 9000000001&quot;,
+  &quot;identifier&quot;: &quot;string || null&quot;,
+  &quot;thumbnail&quot;: &quot;+91 9000000001&quot;,
+  &quot;custom_attributes&quot;: {},
+  &quot;last_activity_at&quot;: &quot;integer&quot;
+}
+
+currentAgent object​
+
+{
+  &quot;email&quot;: &quot;string&quot;,
+  &quot;id&quot;: &quot;integer&quot;,
+  &quot;name&quot;: &quot;string&quot;
+}
+
+Final Payload​
+
+{
+  &quot;event&quot;: &quot;appContext&quot;,
+  &quot;data&quot;: {
+    &quot;conversation&quot;: {
+      // &lt;...Conversation Attributes&gt;
+    },
+    &quot;contact&quot;: {
+      // &lt;...Contact Attributes&gt;
+    },
+    &quot;currentAgent&quot;: {
+      // &lt;...Current agent Attributes&gt;
+    }
+  }
+}
+</p>
+          </div>
+          <span class="text-sm text-slate-600 dark:text-slate-400 font-medium flex items-center">Last updated on Apr 10, 2024</span>
+        </div>
+      </a>
+    </div>
+    <div id="category-block" class="border border-solid border-slate-100 dark:border-slate-800 rounded-lg">
+      <a
+        class="p-4 text-slate-800 dark:text-slate-50 flex justify-between content-center hover:cursor-pointer"
+        href="/hc/user-guide/articles/1679928145-how-to-enable-video-calls-with-dyte-integration"
+      >
+        <div class="flex flex-col gap-5">
+          <div class="flex flex-col gap-1">
+            <h3 id="category-name" class="text-lg text-slate-900 tracking-[0.28px] dark:text-slate-50 font-semibold ">How to enable video calls with Dyte integration?</h3>
+            <p class="text-base font-normal text-slate-600 dark:text-slate-200 line-clamp-1 break-all">Video calling your customers is a great way to connect with them quickly, understand their problems effectively, provide
+faster resolutions, and gain valuable business insights. You can video call your customers through website live chat in
+Chatwoot. To utilize this feature, you will need to enable the Dyte integration. This guide explains how.
+
+P.S. If you don&#39;t have a Dyte account, you&#39;ll need to create one first.
+
+How to set up the Dyte integration in Chatwoot?
+
+Step 1. Go to Settings -&gt; Applications -&gt; Dyte. Click the corresponding &quot;Configure&quot; button.
+
+Step 2. You&#39;ll see the Dyte app page. Click the &quot;Connect&quot; button.
+
+Step 3. Enter your Organization ID and API Key from Dyte.
+
+How to find your Dyte configuration values?
+
+To find these values, visit the &quot;API Keys&quot; section on your Dyte developer portal.
+
+In Chatwoot, once you have entered the values, click the &quot;Create&quot; button.
+
+Now, your Dyte integration is complete.
+
+How to video call your customers in Chatwoot?
+
+Once the Dyte integration is enabled, you&#39;ll be able to see the video calling option on the website inbox chat window.
+To invite your customer for a video call, follow the steps described below.
+
+Step 1. Click the video camera icon beneath the text editor.
+
+Step 2. Chatwoot will send a message with an invitation to your customer to join the video call. Click the button &quot;Click
+here to join&quot; to join the room.
+
+Step 3. Now you will be connected to your customer.
+
+The video calling interface gives plenty of options to make your and the customer&#39;s experience more enriching. Some of
+these options are shown in the screenshot below:
+</p>
+          </div>
+          <span class="text-sm text-slate-600 dark:text-slate-400 font-medium flex items-center">Last updated on Apr 10, 2024</span>
+        </div>
+      </a>
+    </div>
+    <div id="category-block" class="border border-solid border-slate-100 dark:border-slate-800 rounded-lg">
+      <a
+        class="p-4 text-slate-800 dark:text-slate-50 flex justify-between content-center hover:cursor-pointer"
+        href="/hc/user-guide/articles/1679916448-how-to-translate-your-messages-with-google-translate"
+      >
+        <div class="flex flex-col gap-5">
+          <div class="flex flex-col gap-1">
+            <h3 id="category-name" class="text-lg text-slate-900 tracking-[0.28px] dark:text-slate-50 font-semibold ">How to translate messages with Google Translate?</h3>
+            <p class="text-base font-normal text-slate-600 dark:text-slate-200 line-clamp-1 break-all">If you frequently receive queries in languages you/your team members don&#39;t understand, you can utilize the Google
+Translate integration in Chatwoot. When enabled, you can instantly translate incoming messages using the right-click
+menu. This way, you can easily communicate with customers in their native language, even if you don&#39;t speak it yourself.
+
+How to enable Google Translate in Chatwoot?
+
+Step 1. Go to Settings -&gt; Applications -&gt; Google Translate. Click the corresponding &quot;Configure&quot; button.
+
+Step 2. You&#39;ll see the Google Translate app page. Click the &quot;Connect&quot; button.
+
+Step 3. Enter your Google Cloud Project ID and Project Key File. If you need help obtaining these values, refer to this
+doc from Google.
+
+Once you have entered the values, click the &quot;Create&quot; button.
+
+Now, your Google Translate integration is complete.
+
+How to change the translation language?
+
+Your messages get translated into your site language. To select your site language, visit the &quot;Account Settings&quot; page.
+
+Step 1. Go to Settings -&gt; Account Settings -&gt; Site Language. Open the dropdown and select your preferred language.
+
+Step 2. Click the &quot;Update Settings&quot; button on the top-right corner of the page. This will translate your entire
+dashboard to the selected language.
+
+Note: Agents can select their individual preferred languages too.
+
+How to translate incoming messages?
+
+Whenever you receive a message in a language you need help with, click the 3 dots beside the message to open the menu
+and select &quot;Translate&quot;.
+
+Find the translated content inline.
+
+How to create a service account in Google Cloud Console?
+
+To create a service account for the Google Translate API, start by signing in to the Google Cloud Console and selecting
+or creating a new project. Once your project is ready, enable the Cloud Translation API by navigating to “APIs &amp;
+Services” &gt; “Library” and searching for “Cloud Translation API.” Click “Enable” to activate it for your project.
+Enabling billing is also necessary if you haven’t done so already.
+
+Next, go to “IAM &amp; Admin” &gt; “Service Accounts” and click “Create Service Account.” Provide a name (e.g.,
+translate-api-user) and continue to assign the “Cloud Translation API User” role.
+
+After creating the service account, navigate to the “Keys” section, click “Add Key,” and select “Create New Key” in JSON
+format. Download and securely store this JSON file.
+
+Use the contents of the file you received above in the Google Cloud Project Key file input field in Chatwoot.
+</p>
+          </div>
+          <span class="text-sm text-slate-600 dark:text-slate-400 font-medium flex items-center">Last updated on Mar 18, 2025</span>
+        </div>
+      </a>
+    </div>
+    <div id="category-block" class="border border-solid border-slate-100 dark:border-slate-800 rounded-lg">
+      <a
+        class="p-4 text-slate-800 dark:text-slate-50 flex justify-between content-center hover:cursor-pointer"
+        href="/hc/user-guide/articles/1683707349-openai"
+      >
+        <div class="flex flex-col gap-5">
+          <div class="flex flex-col gap-1">
+            <h3 id="category-name" class="text-lg text-slate-900 tracking-[0.28px] dark:text-slate-50 font-semibold ">How to enhance conversations with OpenAI integration?</h3>
+            <p class="text-base font-normal text-slate-600 dark:text-slate-200 line-clamp-1 break-all">Engaging with customers demands tireless professionalism. How well you communicate with your customers is usually a huge
+contributing factor to sales as well as customer retention. Not to mention the effects on brand identity. But, in order
+to always sound perfect––you&#39;ve got to be a robot. So we brought AI to your dashboard instead. With our OpenAI
+integration, you can improve your customer conversations as they happen.
+
+By integrating AI into your Chatwoot dashboard, you can improve your customer conversations in real-time without
+sacrificing your unique voice or brand identity. You&#39;ll receive AI-powered suggestions that help you refine your
+messages and communicate more effectively with your customers.
+
+Setting up the integration takes less than a minute, and the benefits are immediate. To get started, follow the steps
+below.
+
+How to integrate OpenAI with Chatwoot?
+
+Step 1. Go to Settings → Applications → OpenAI. Click the corresponding “Configure” button.
+
+Step 2. Click the &quot;Connect&quot; button. A modal will pop up, asking for your OpenAI API key.
+
+To get your OpenAI API key, log in to your OpenAI account and visit this link.
+
+Once you enter your secret API key, you&#39;ll see a success message on the screen.
+
+How to use the AI features in Chatwoot?
+
+There are three AI-powered features in Chatwoot. The sections below explain how to use them.
+
+Reply suggestion with AI
+
+The “Reply suggestion with AI” feature suggests a possible reply to a message from a customer, helping with fast
+responses. Follow the steps below to use this feature.
+
+Step 1. Go to your Conversations tab from the sidebar and open a conversation that needs a reply. You should be able to
+see a new option called &quot;Reply suggestion with AI.&quot; Here&#39;s an example:
+
+Step 2. Click the button to see the suggestion. The reply box will be populated with the suggested response.
+
+Step 3. Edit your message as you please, and hit the Send button!
+
+Improve with AI
+
+The “Improve with AI” feature suggests improvements to your message drafts as you compose them. Follow the steps below
+to use this feature.
+
+Step 1. Go to your Conversations tab from the sidebar and open a conversation. Start typing a message in the text box.
+As you write it, you should be able to see a new option pop up called &quot;Improve with AI.&quot; Here&#39;s an example:
+
+Step 2. Click the &quot;Improve with AI&quot; button to see your options.
+
+Select a tone for your message – professional or friendly. Click the &quot;Generate&quot; button.
+
+Based on your tone selection, the AI will rewrite your message and instantly populate the text box with the new message.
+Continuing the example, this is what it would look like:
+
+Step 3. Edit your message as you please, and hit the Send button!
+
+Summary with AI
+
+The “Summary with AI” feature summarizes conversations in Private Notes within seconds. Follow the steps below to use
+this feature.
+
+Step 1. Go to your Conversations tab from the sidebar and open a conversation. Switch to the “Private Note” tab. You
+should be able to see a new option called &quot;Summary with AI.&quot; Here&#39;s an example:
+
+Step 2. Click the button. The text editor will be populated with a summary of the conversation.
+
+Step 3. Edit your note as you please, and hit the ‘Add Note’ button!
+
+How to use AI Assist?
+
+You can toggle the AI assist by either selecting it from the command bar or clicking the AI Assist button inside the
+editor.
+
+To select a desired feature, simply click on it.
+
+Once you have clicked on an option, the Reply Suggestion with AI modal will open, displaying AI-generated content. To
+insert the content into the editor, click on the Use this suggestion button.
+
+FAQs​
+
+Are AI Assist results always accurate?​
+
+The results may not always be accurate. While the AI Assist is designed to provide accurate suggestions, it is important
+for agents to review and verify the suggestions before sending them to customers. Additionally, we are continuously
+working on improving our AI Assist.
+
+Do you support any AI providers other than OpenAI​
+
+At the moment, we support only OpenAI. But we are planning to add more providers soon.
+</p>
+          </div>
+          <span class="text-sm text-slate-600 dark:text-slate-400 font-medium flex items-center">Last updated on Apr 10, 2024</span>
+        </div>
+      </a>
+    </div>
+    <div id="category-block" class="border border-solid border-slate-100 dark:border-slate-800 rounded-lg">
+      <a
+        class="p-4 text-slate-800 dark:text-slate-50 flex justify-between content-center hover:cursor-pointer"
+        href="/hc/user-guide/articles/1739949089-how-to-track-issues-and-features-with-linear-integration"
+      >
+        <div class="flex flex-col gap-5">
+          <div class="flex flex-col gap-1">
+            <h3 id="category-name" class="text-lg text-slate-900 tracking-[0.28px] dark:text-slate-50 font-semibold ">How to track Issues and Features with Linear Integration?</h3>
+            <p class="text-base font-normal text-slate-600 dark:text-slate-200 line-clamp-1 break-all">If your company, account, or project uses Linear as a project tool, you can integrate it with Chatwoot to manage all
+conversations in your Linear workspace.
+
+You can create new Linear issues directly from your conversation window or link to existing ones for streamlined
+tracking. To begin setup, follow the steps below. If you&#39;re using a self-hosted Chatwoot instance, please follow this
+guide.
+
+How to Connect Linear Integration?
+
+Step 1. Go to Settings → Integrations → Linear. Click on the &quot;Configure&quot; button
+
+Step 2. Click the Connect button. When the consent prompt appears, click Authorize to grant permissions.
+
+Once complete, you&#39;ll be redirected to the Chatwoot app. Voilà! You can now use Linear in your Chatwoot account.
+
+Supported Features
+
+Create issues from the conversation
+
+To create a new issue, open any conversation and click the Linear button in the conversation header. Then fill in the
+issue details, including title, description, and team.
+
+After filling in the details, click the Create button to add the issue to your Linear workspace with the linked
+conversation.
+
+The issue will be created in your Linear workspace with the linked conversation.
+
+Link existing issues.
+
+To link a conversation with an existing ticket, click the link issue tab, search for the ticket, and click &quot;Link&quot; to
+connect it with the Linear ticket.
+</p>
+          </div>
+          <span class="text-sm text-slate-600 dark:text-slate-400 font-medium flex items-center">Last updated on Mar 12, 2025</span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+      </main>
+    </div>
+  <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script defer src="https://static.cloudflareinsights.com/beacon.min.js/v67327c56f0bb4ef8b305cae61679db8f1769101564043" integrity="sha512-rdcWY47ByXd76cbCFzznIcEaCN71jqkWBBqlwhF1SY7KubdLKZiEGeP7AyieKZlGP9hbY/MhGrwXzJC/HulNyg==" data-cf-beacon='{"version":"2024.11.0","token":"7fea5c869aa34b1a9387150586287aae","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+  <style>
+  html.dark {
+    --dynamic-portal-bg: color-mix(in srgb, #1462A8 20%, black);
+    --dynamic-portal-bg-gradient: linear-gradient(to bottom, transparent, #151718);
+    --dynamic-hover-bg-color: color-mix(in srgb, #1462A8 5%, #1B1B1B);
+  }
+
+  html.light {
+    --dynamic-portal-bg: color-mix(in srgb, #1462A8 20%, white);
+    --dynamic-portal-bg-gradient: linear-gradient(to bottom, transparent, white);
+    --dynamic-hover-bg-color: color-mix(in srgb, #1462A8 5%, #F9F9F9);
+  }
+
+  /* Portal background */
+  #portal-bg {
+    background: var(--dynamic-portal-bg);
+  }
+  /* Portal background gradient */
+  #portal-bg-gradient {
+    background-image: var(--dynamic-portal-bg-gradient);
+  }
+  /* Category block item hover color */
+  #category-item:hover {
+    background-color: var(--dynamic-hover-bg-color);
+  }
+
+  /* Header section */
+  #header-action-button:hover,
+  #toggle-appearance:hover,
+  #toggle-theme-button:hover {
+    color: var(--dynamic-hover-color);
+    stroke: var(--dynamic-hover-color);
+  }
+  #category-block:hover {
+    border-color: var(--dynamic-hover-color);
+  }
+  #category-block:hover #category-name  {
+    color: var(--dynamic-hover-color);
+  }
+  </style>
+
+  <script>
+    window.portalConfig = {
+      portalSlug: 'user-guide',
+      portalColor: '#1462A8',
+      theme: '',
+      customDomain: 'www.chatwoot.com',
+      hostURL: 'https://app.chatwoot.com',
+      localeCode: 'en',
+      searchTranslations: {
+        searchPlaceholder: 'Search for article by title or body...',
+        emptyPlaceholder: 'No results found.',
+        loadingPlaceholder: 'Searching...',
+        resultsTitle: 'Search results',
+      },
+      isPlainLayoutEnabled: 'false',
+      tocHeader: 'On this page'
+    };
+  </script>
+  
+    <script>
+      (function(d,t) {
+        var BASE_URL="https://app.chatwoot.com";
+        var g=d.createElement(t),s=d.getElementsByTagName(t)[0];
+        g.src=BASE_URL+"/packs/js/sdk.js";
+        g.async = true;
+        s.parentNode.insertBefore(g,s);
+        g.onload=function(){
+          window.chatwootSDK.run({
+            websiteToken: '4cWzuf9i9jxN9tbnv8K9STKU',
+            baseUrl: BASE_URL
+          })
+        }
+      })(document,"script");
+    </script>
+    
+</html>

@@ -1,0 +1,1506 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+@font-face { font-family: 'Haskoy'; src: url('../../../../_nuxt/Haskoy-Regular.DOSYiNbJ.woff2') format('woff2'); font-weight: 400; }
+@font-face { font-family: 'Haskoy'; src: url('../../../../_nuxt/Haskoy-Medium.Dwq4AwOr.woff2') format('woff2'); font-weight: 500; }
+@font-face { font-family: 'Haskoy'; src: url('../../../../_nuxt/Haskoy-SemiBold.lXw-4p4_.woff2') format('woff2'); font-weight: 600; }
+@font-face { font-family: 'Haskoy'; src: url('../../../../_nuxt/Haskoy-Light.CVyuZxxZ.woff2') format('woff2'); font-weight: 300; }
+body { font-family: 'Haskoy', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
+</style>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="initial-scale=1">
+    <meta name= "turbolinks-cache-control" content= "no-cache">
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    
+    <script src="https://d3smg0hrzo6i7w.cloudfront.net/vite/assets/portal-BcTZYISb.js" crossorigin="anonymous" type="module"></script><link rel="modulepreload" href="https://d3smg0hrzo6i7w.cloudfront.net/vite/assets/_commonjsHelpers-BosuxZz1.js" as="script" crossorigin="anonymous">
+<link rel="modulepreload" href="https://d3smg0hrzo6i7w.cloudfront.net/vite/assets/_plugin-vue_export-helper-Ct0-attb.js" as="script" crossorigin="anonymous">
+<link rel="modulepreload" href="https://d3smg0hrzo6i7w.cloudfront.net/vite/assets/vue-dompurify-html-B9EYdvnm.js" as="script" crossorigin="anonymous">
+<link rel="modulepreload" href="https://d3smg0hrzo6i7w.cloudfront.net/vite/assets/module-Cu2JgH9m.js" as="script" crossorigin="anonymous">
+<link rel="modulepreload" href="https://d3smg0hrzo6i7w.cloudfront.net/vite/assets/utils.esm-CRXih5GK.js" as="script" crossorigin="anonymous">
+<link rel="modulepreload" href="https://d3smg0hrzo6i7w.cloudfront.net/vite/assets/useKeyboardNavigableList-D8YsYd7t.js" as="script" crossorigin="anonymous">
+<link rel="modulepreload" href="https://d3smg0hrzo6i7w.cloudfront.net/vite/assets/colorHelper-DkkSNPxc.js" as="script" crossorigin="anonymous">
+<link rel="modulepreload" href="https://d3smg0hrzo6i7w.cloudfront.net/vite/assets/Icon-2QukDJBp.js" as="script" crossorigin="anonymous"><link rel="stylesheet" href="https://d3smg0hrzo6i7w.cloudfront.net/vite/assets/portal-CaFWQ8AG.css" media="screen" />
+    <style>
+      .appearance-menu[data-current-theme="system"] .check-mark-icon:is(.light-theme, .dark-theme),
+      .appearance-menu[data-current-theme="dark"] .check-mark-icon:is(.light-theme, .system-theme),
+      .appearance-menu[data-current-theme="light"] .check-mark-icon:is(.dark-theme, .system-theme) {
+        display: none;
+      }
+    </style>
+    <meta name="csrf-param" content="authenticity_token" />
+<meta name="csrf-token" content="fMwjSQoRjbQDxVGTC4bF5PTVdVE5inuMsgZOxiAlLKuAbI_kRFfX582H8J9ZG_appwaIuGlHir9JqGpnC7w6Iw" />
+        <title>Engineering | Handbook</title>
+  <meta name="title" content="Engineering | Handbook">
+    <meta name="description" content="Articles on engineering practices at Chatwoot.">
+    <meta property="og:description" content="Articles on engineering practices at Chatwoot.">
+    <meta name="twitter:description" content="Articles on engineering practices at Chatwoot.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="og:image" content="https://gen-img-cdn.chatwoot.com/og?clientRef=cw-content&title=Engineering&portalName=Handbook">
+    <meta property="og:image" content="https://gen-img-cdn.chatwoot.com/og?clientRef=cw-content&title=Engineering&portalName=Handbook">
+    <meta name="twitter:image" content="https://gen-img-cdn.chatwoot.com/og?clientRef=cw-content&title=Engineering&portalName=Handbook">
+
+    
+      <link rel="icon" href="/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBCRDRYUkFFPSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--94c57f272d7732bfdc5d8254d1b0abca36c3cf4d/square.png">
+
+
+    <script>
+      if (localStorage.theme === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+        // we can use document.body here but that would mean pushing this script inside the body
+        // since the body is not created yet. This is done to avoid FOUC, at a tiny cost of Time to Interactive
+        document.documentElement.classList.add('dark')
+      } else {
+        document.documentElement.classList.remove('dark')
+        document.documentElement.classList.add('light')
+      }
+    </script>
+  </head>
+  <body>
+    <div id="portal" class="antialiased">
+      <main class="flex flex-col min-h-screen bg-white main-content dark:bg-slate-900" role="main">
+          <header class="sticky top-0 z-50 w-full bg-white shadow-sm dark:bg-slate-900">
+  <nav class="hidden sm:flex max-w-5xl px-4 mx-auto md:px-8" aria-label="Top">
+    <div class="flex items-center w-full py-5 overflow-hidden">
+      <a href="/hc/handbook/en" class="flex items-center min-w-0 h-10">
+          <img src="/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBCRDRYUkFFPSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--94c57f272d7732bfdc5d8254d1b0abca36c3cf4d/square.png" class="w-auto h-10 ltr:mr-2 rtl:ml-2" draggable="false" />
+        <span class="text-lg font-semibold text-slate-900 truncate dark:text-white hidden lg:block">Handbook</span>
+      </a>
+    </div>
+
+    <div class="flex items-center justify-between gap-2 sm:gap-5">
+        <div class="px-1 py-2 ltr:ml-8 rtl:mr-8 cursor-pointer block">
+          <div class="flex-grow flex-shrink-0">
+            <a id="header-action-button" target="_blank" rel="noopener noreferrer nofollow" href="https://www.chatwoot.com" class="flex flex-row items-center gap-1 text-sm font-medium whitespace-nowrap text-slate-800 dark:text-slate-100 stroke-slate-700 dark:stroke-slate-200">
+              <svg width="15" height="16" viewBox="0 0 15 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M6.5 3H3.5C2.94772 3 2.5 3.44772 2.5 4V12C2.5 12.5523 2.94772 13 3.5 13H11.5C12.0523 13 12.5 12.5523 12.5 12V9" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M9.5 3H12.3C12.4105 3 12.5 3.08954 12.5 3.2V6" stroke-linecap="round"/>
+<path d="M12 3.5L6 9.5" stroke-width="1.2" stroke-linecap="round"/>
+</svg>
+
+              Website
+            </a>
+          </div>
+        </div>
+
+      <div class="relative flex-grow flex-shrink-0 px-1 py-2 cursor-pointer">
+        <button id="toggle-appearance" class="flex justify-between min-w-[76px] flex-row items-center stroke-slate-700 dark:stroke-slate-200 text-slate-800 dark:text-slate-100 gap-1" type="button">
+          <div data-theme="system" class="flex-row items-center gap-1 theme-button hidden">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 4H4C3.44772 4 3 4.44773 3 5.00002V10.0001C3 10.5524 3.44772 11.0002 4 11.0002H12C12.5523 11.0002 13 10.5524 13 10.0001V5.00002C13 4.44773 12.5523 4 12 4Z" stroke-width="1.00001" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M6 13H10" stroke-width="1.00001" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8 11V13" stroke-width="1.00001" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+            <span class="text-sm font-medium">System</span>
+          </div>
+          <div data-theme="light" class="flex-row items-center gap-1 theme-button hidden">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M8.0001 10.3998C9.32559 10.3998 10.4001 9.32529 10.4001 7.99982C10.4001 6.67436 9.32559 5.59985 8.0001 5.59985C6.67462 5.59985 5.6001 6.67436 5.6001 7.99982C5.6001 9.32529 6.67462 10.3998 8.0001 10.3998Z" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8 2V3.19998" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8 12.8V14" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M3.75806 3.75781L4.60406 4.6038" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M11.396 11.3958L12.242 12.2417" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M2 7.99976H3.2" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M12.8 7.99976H14.0001" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4.60406 11.3958L3.75806 12.2417" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M12.242 3.75781L11.396 4.6038" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+            <span class="text-sm font-medium">Light</span>
+          </div>
+          <div data-theme="dark" class="flex-row items-center gap-1 theme-button hidden">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M8 3C7.33696 3.66304 6.96447 4.56232 6.96447 5.5C6.96447 6.43768 7.33696 7.33696 8 8C8.66304 8.66304 9.56232 9.03553 10.5 9.03553C11.4377 9.03553 12.337 8.66304 13 8C13 8.9889 12.7068 9.9556 12.1573 10.7778C11.6079 11.6001 10.827 12.241 9.91342 12.6194C8.99979 12.9978 7.99446 13.0969 7.02455 12.9039C6.05465 12.711 5.16373 12.2348 4.46447 11.5355C3.76521 10.8363 3.289 9.94535 3.09608 8.97545C2.90315 8.00555 3.00217 7.00021 3.3806 6.08658C3.75904 5.17295 4.39991 4.39206 5.22215 3.84265C6.0444 3.29324 7.01109 3 8 3Z" stroke-width="1.11111" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+            <span class="text-sm font-medium">Dark</span>
+          </div>
+          <div class="flex items-center px-1 pointer-events-none">
+            <svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M3 4.5L6 7.5L9 4.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+          </div>
+        </button>
+        <div id="appearance-dropdown" 
+             data-current-theme="" 
+             class="appearance-menu absolute hidden flex-col w-32 h-auto bg-white border border-solid rounded dark:bg-slate-900 top-9 ltr:right-1 rtl:left-1 border-slate-100 dark:border-slate-800 shadow-lg transition-all duration-200 ease-out opacity-0 scale-95 data-[dropdown-open=true]:opacity-100 data-[dropdown-open=true]:scale-100 data-[dropdown-open=true]:flex" 
+             aria-hidden="true" 
+             data-dropdown="appearance-dropdown">
+          <button class="desktop-theme-button flex flex-row items-center justify-between gap-1 px-2 py-2 border-b border-solid border-slate-100 dark:border-slate-800 stroke-slate-700 dark:stroke-slate-200 text-slate-800 dark:text-slate-100 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors" data-theme="system">
+            <div class="flex flex-row items-center gap-1">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 4H4C3.44772 4 3 4.44773 3 5.00002V10.0001C3 10.5524 3.44772 11.0002 4 11.0002H12C12.5523 11.0002 13 10.5524 13 10.0001V5.00002C13 4.44773 12.5523 4 12 4Z" stroke-width="1.00001" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M6 13H10" stroke-width="1.00001" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8 11V13" stroke-width="1.00001" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+              <span class="text-xs font-medium">System</span>
+            </div>
+            <span class="check-mark-icon system-theme">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M12.2121 5L5.87879 11.3333L3 8.45455" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+            </span>
+          </button>
+          <button class="desktop-theme-button flex flex-row items-center justify-between gap-1 px-2 py-2 border-b border-solid border-slate-100 dark:border-slate-800 stroke-slate-700 dark:stroke-slate-200 text-slate-800 dark:text-slate-100 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors" data-theme="light">
+            <div class="flex flex-row items-center gap-1">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M8.0001 10.3998C9.32559 10.3998 10.4001 9.32529 10.4001 7.99982C10.4001 6.67436 9.32559 5.59985 8.0001 5.59985C6.67462 5.59985 5.6001 6.67436 5.6001 7.99982C5.6001 9.32529 6.67462 10.3998 8.0001 10.3998Z" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8 2V3.19998" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8 12.8V14" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M3.75806 3.75781L4.60406 4.6038" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M11.396 11.3958L12.242 12.2417" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M2 7.99976H3.2" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M12.8 7.99976H14.0001" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4.60406 11.3958L3.75806 12.2417" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M12.242 3.75781L11.396 4.6038" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+              <span class="text-xs font-medium">Light</span>
+            </div>
+            <span class="check-mark-icon light-theme">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M12.2121 5L5.87879 11.3333L3 8.45455" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+            </span>
+          </button>
+          <button class="desktop-theme-button flex flex-row items-center justify-between gap-1 px-2 py-2 stroke-slate-700 dark:stroke-slate-200 text-slate-800 dark:text-slate-100 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors rounded-b" data-theme="dark">
+            <div class="flex flex-row items-center gap-1">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M8 3C7.33696 3.66304 6.96447 4.56232 6.96447 5.5C6.96447 6.43768 7.33696 7.33696 8 8C8.66304 8.66304 9.56232 9.03553 10.5 9.03553C11.4377 9.03553 12.337 8.66304 13 8C13 8.9889 12.7068 9.9556 12.1573 10.7778C11.6079 11.6001 10.827 12.241 9.91342 12.6194C8.99979 12.9978 7.99446 13.0969 7.02455 12.9039C6.05465 12.711 5.16373 12.2348 4.46447 11.5355C3.76521 10.8363 3.289 9.94535 3.09608 8.97545C2.90315 8.00555 3.00217 7.00021 3.3806 6.08658C3.75904 5.17295 4.39991 4.39206 5.22215 3.84265C6.0444 3.29324 7.01109 3 8 3Z" stroke-width="1.11111" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+              <span class="text-xs font-medium">Dark</span>
+            </div>
+            <span class="check-mark-icon dark-theme">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M12.2121 5L5.87879 11.3333L3 8.45455" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+            </span>
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </nav>
+
+  <nav class="flex sm:hidden max-w-5xl px-4 mx-auto" aria-label="Mobile Top">
+    <div class="flex items-center justify-between w-full py-5">
+      <a href="/hc/handbook/en" class="flex items-center min-w-0 h-10 text-lg font-semibold text-slate-900 dark:text-white">
+          <img src="/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBCRDRYUkFFPSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--94c57f272d7732bfdc5d8254d1b0abca36c3cf4d/square.png" class="w-auto h-10 ltr:mr-2 rtl:ml-2" draggable="false" />
+         <span class="text-lg font-semibold text-slate-900 truncate dark:text-white hidden">Handbook</span>
+      </a>
+
+      <!-- Mobile Menu Component -->
+      
+<input type="checkbox" id="mobile-menu-toggle" class="peer/menu hidden" />
+
+<label for="mobile-menu-toggle" class="relative p-2 text-slate-700 dark:text-slate-200 cursor-pointer z-[60] hover:bg-slate-100 dark:hover:bg-slate-800 rounded-lg transition-colors" aria-label="Toggle menu">
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+    <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 12h16M4 6h16M4 18h16"/>
+</svg>
+
+</label>
+
+<div class="fixed inset-0 z-[1000] invisible select-none opacity-0 peer-checked/menu:visible peer-checked/menu:opacity-100 transition-all duration-300 sm:hidden">
+  <div class="w-full h-full bg-white dark:bg-slate-900 shadow-xl transition-transform duration-300 ease-out">
+    <div class="flex flex-col h-full">
+      <div class="flex items-center justify-end py-5 px-4 border-b border-slate-100 dark:border-slate-800">
+        <label for="mobile-menu-toggle" class="p-2 text-slate-700 dark:text-slate-200 cursor-pointer hover:bg-slate-100 dark:hover:bg-slate-800 rounded-lg transition-colors" aria-label="Close menu">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+    <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18 6L6 18M6 6l12 12"/>
+</svg>
+
+        </label>
+      </div>
+
+      <div class="flex-1 overflow-y-auto px-5 pb-5 pt-2 flex flex-col gap-4">
+
+        <!-- Theme Switcher Section -->
+        <div class="flex flex-col gap-2">
+          <h3 class="text-base font-medium text-slate-700 dark:text-slate-300 my-2">
+            Appearance
+          </h3>
+          <div id="mobile-appearance-dropdown" data-current-theme="" class="appearance-menu space-y-1">
+            <button class="mobile-theme-button group flex items-center gap-3 justify-start w-full py-2 hover:text-slate-700 dark:hover:text-slate-200 text-slate-800 dark:text-slate-100 transition-colors stroke-slate-800 dark:stroke-slate-100" data-theme="system">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 4H4C3.44772 4 3 4.44773 3 5.00002V10.0001C3 10.5524 3.44772 11.0002 4 11.0002H12C12.5523 11.0002 13 10.5524 13 10.0001V5.00002C13 4.44773 12.5523 4 12 4Z" stroke-width="1.00001" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M6 13H10" stroke-width="1.00001" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8 11V13" stroke-width="1.00001" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+              <span class="text-lg font-medium">System</span>
+              <span class="check-mark-icon system-theme">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M12.2121 5L5.87879 11.3333L3 8.45455" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+              </span>
+            </button>
+            <button class="mobile-theme-button group flex items-center gap-3 justify-start w-full py-2 hover:text-slate-700 dark:hover:text-slate-200 text-slate-800 dark:text-slate-100 transition-colors stroke-slate-800 dark:stroke-slate-100" data-theme="light">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M8.0001 10.3998C9.32559 10.3998 10.4001 9.32529 10.4001 7.99982C10.4001 6.67436 9.32559 5.59985 8.0001 5.59985C6.67462 5.59985 5.6001 6.67436 5.6001 7.99982C5.6001 9.32529 6.67462 10.3998 8.0001 10.3998Z" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8 2V3.19998" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8 12.8V14" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M3.75806 3.75781L4.60406 4.6038" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M11.396 11.3958L12.242 12.2417" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M2 7.99976H3.2" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M12.8 7.99976H14.0001" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4.60406 11.3958L3.75806 12.2417" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M12.242 3.75781L11.396 4.6038" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+              <span class="text-lg font-medium">Light</span>
+              <span class="check-mark-icon light-theme">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M12.2121 5L5.87879 11.3333L3 8.45455" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+              </span>
+            </button>
+            <button class="mobile-theme-button group flex items-center gap-3 justify-start py-2 hover:text-slate-700 dark:hover:text-slate-200 text-slate-800 dark:text-slate-100 transition-colors stroke-slate-800 dark:stroke-slate-100" data-theme="dark">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M8 3C7.33696 3.66304 6.96447 4.56232 6.96447 5.5C6.96447 6.43768 7.33696 7.33696 8 8C8.66304 8.66304 9.56232 9.03553 10.5 9.03553C11.4377 9.03553 12.337 8.66304 13 8C13 8.9889 12.7068 9.9556 12.1573 10.7778C11.6079 11.6001 10.827 12.241 9.91342 12.6194C8.99979 12.9978 7.99446 13.0969 7.02455 12.9039C6.05465 12.711 5.16373 12.2348 4.46447 11.5355C3.76521 10.8363 3.289 9.94535 3.09608 8.97545C2.90315 8.00555 3.00217 7.00021 3.3806 6.08658C3.75904 5.17295 4.39991 4.39206 5.22215 3.84265C6.0444 3.29324 7.01109 3 8 3Z" stroke-width="1.11111" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+              <span class="text-lg font-medium">Dark</span>
+              <span class="check-mark-icon dark-theme">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M12.2121 5L5.87879 11.3333L3 8.45455" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+              </span>
+            </button>
+          </div>
+        </div>
+
+
+        <!-- Locale Switcher -->
+
+        <span class="h-px bg-slate-100/70 dark:bg-slate-800/70 w-full"></span>
+
+        <!-- Homepage Link -->
+          <a href="https://www.chatwoot.com" target="_blank" rel="noopener noreferrer nofollow" class="flex items-center gap-3 py-2 cursor-pointer stroke-slate-800 dark:stroke-slate-100 text-slate-800 dark:text-slate-100 hover:text-slate-700 dark:hover:text-slate-200 transition-colors">
+            <svg width="15" height="16" viewBox="0 0 15 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M6.5 3H3.5C2.94772 3 2.5 3.44772 2.5 4V12C2.5 12.5523 2.94772 13 3.5 13H11.5C12.0523 13 12.5 12.5523 12.5 12V9" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M9.5 3H12.3C12.4105 3 12.5 3.08954 12.5 3.2V6" stroke-linecap="round"/>
+<path d="M12 3.5L6 9.5" stroke-width="1.2" stroke-linecap="round"/>
+</svg>
+
+            <span class="text-lg font-medium">Visit website</span>
+          </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+    </div>
+  </nav>
+</header>
+
+        
+<div id="portal-bg" class="bg-white dark:bg-slate-900">
+  <div id="portal-bg-gradient" class="pt-8 pb-8 md:pt-14 md:pb-6">
+    <div class="flex flex-col px-4 md:px-8 max-w-5xl w-full mx-auto gap-6 false">
+  <div class="flex items-center flex-row">
+    <a
+      class="text-slate-500 dark:text-slate-200 text-sm gap-1 false hover:cursor-pointer leading-8 font-semibold"
+      href="/hc/handbook/en"
+    >
+      Home
+    </a>
+    <span class="w-4 h-4 [&>svg]:w-3 [&>svg]:h-3 flex items-center justify-center text-xs text-slate-500 dark:text-slate-300"><svg
+  class="w-4 h-4 fill-current text-slate-500 dark:text-slate-400"
+  width="24"
+  height="24"
+  fill="none"
+  viewBox="0 0 24 24"
+  xmlns="http://www.w3.org/2000/svg">
+    <path
+      d="M8.47 4.22a.75.75 0 0 0 0 1.06L15.19 12l-6.72 6.72a.75.75 0 1 0 1.06 1.06l7.25-7.25a.75.75 0 0 0 0-1.06L9.53 4.22a.75.75 0 0 0-1.06 0Z"
+    />
+</svg>
+</span>
+    <span class="text-sm text-slate-800 dark:text-slate-100 font-semibold">Engineering</span>
+  </div>
+  <div class="flex justify-start flex-col items-start w-full gap-2">
+    <div class="flex flex-col gap-2">
+      <span class="text-4xl">👩‍💻</span>
+      <h1 class="text-3xl font-bold tracking-wide leading-[52.5px] text-slate-900 dark:text-white">
+        Engineering
+      </h1>
+      <span class="font-medium text-slate-700 dark:text-slate-200 text-base leading-5">Articles on engineering practices at Chatwoot.</span>
+    </div>
+    <div class="flex flex-row items-center gap-1">
+        <div class="flex flex-row items-center gap-1">
+    <div class="flex items-center ltr:flex-row rtl:flex-row-reverse -space-x-2">
+          <img src="https://app.chatwoot.com/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBd3FodGc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--d218a325af0ef45061eefd352f8efb9ac84275e8/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdCem9MWm05eWJXRjBTU0lKYW5CbFp3WTZCa1ZVT2hOeVpYTnBlbVZmZEc5ZlptbHNiRnNIYVFINk1BPT0iLCJleHAiOm51bGwsInB1ciI6InZhcmlhdGlvbiJ9fQ==--533c3ad7218e24c4b0e8f8959dc1953ce1d279b9/1707423736896.jpeg" alt="Pranav Raj" class="w-5 h-5 rounded-full border border-solid border-white dark:border-slate-900">
+
+          <img src="https://app.chatwoot.com/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBMVJ0R3c9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--435137adc1ba152f70ced3937fcff2186103f8a1/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdCem9MWm05eWJXRjBTU0lJY0c1bkJqb0dSVlE2RTNKbGMybDZaVjkwYjE5bWFXeHNXd2RwQWZvdyIsImV4cCI6bnVsbCwicHVyIjoidmFyaWF0aW9uIn19--624b3ceb3fdf42c4b07c7818563fe60603b6095b/87734580b02f2def07ea9e48cc089466.png" alt="Vishnu" class="w-5 h-5 rounded-full border border-solid border-white dark:border-slate-900">
+
+          <img src="https://app.chatwoot.com/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBDZz09IiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--4a2c0c8e787a381c0a809905e7cb172d5a40f589/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdCem9MWm05eWJXRjBTU0lKYW5CbFp3WTZCa1ZVT2hOeVpYTnBlbVZmZEc5ZlptbHNiRnNIYVFINk1BPT0iLCJleHAiOm51bGwsInB1ciI6InZhcmlhdGlvbiJ9fQ==--533c3ad7218e24c4b0e8f8959dc1953ce1d279b9/73185.jpeg" alt="Sojan" class="w-5 h-5 rounded-full border border-solid border-white dark:border-slate-900">
+
+    </div>
+
+
+    <span class="text-base font-medium text-slate-600 dark:text-slate-400">
+        By Pranav Raj
+         and 3 others
+    </span>
+  </div>
+
+      <span class="text-slate-600 dark:text-slate-400">•</span>
+      <span class="flex items-center text-base text-slate-600 dark:text-slate-400 font-medium">  13 articles
+</span>
+    </div>
+  </div>
+</div>
+
+  </div>
+</div>
+<section class="max-w-5xl w-full mx-auto px-4 md:px-8 py-6 flex flex-col items-center justify-center flex-grow">
+  <div class="w-full flex flex-col gap-6 flex-grow">
+    <div id="category-block" class="border border-solid border-slate-100 dark:border-slate-800 rounded-lg">
+      <a
+        class="p-4 text-slate-800 dark:text-slate-50 flex justify-between content-center hover:cursor-pointer"
+        href="/hc/handbook/articles/frontend-guidelines-30"
+      >
+        <div class="flex flex-col gap-5">
+          <div class="flex flex-col gap-1">
+            <h3 id="category-name" class="text-lg text-slate-900 tracking-[0.28px] dark:text-slate-50 font-semibold ">Frontend Guidelines</h3>
+            <p class="text-base font-normal text-slate-600 dark:text-slate-200 line-clamp-1 break-all">This guide explains the best practices, patterns used in frontend development.
+
+Events vs. props for methods in Vue Components
+
+Prefer events instead of passing a function down to the component. This helps you to write @methods on the component.
+Read the official doc on listening to child components here.
+
+// Bad
+&lt;template&gt;
+  &lt;child-component :on-close=&quot;handleClose&quot; /&gt;
+&lt;/template&gt;
+
+// Good
+&lt;template&gt;
+  &lt;child-component @close=&quot;handleClose&quot; /&gt;
+&lt;/template&gt;
+
+Usage of computed properties
+
+While having logic or conditions inside the Vue template, prefer writing a computed property than a complex logic.
+
+// Bad
+&lt;template&gt;
+  &lt;child-component :is-available=&quot;a &gt; b &amp;&amp; c - d === 2&quot; /&gt;
+&lt;/template&gt;
+
+// Good
+&lt;template&gt;
+  &lt;child-component @close=&quot;handleClose&quot; /&gt;
+&lt;/template&gt;
+&lt;script&gt;
+export default {
+  computed() {
+    isAvailable() {
+      return this.a &gt; this.b &amp;&amp; (this.c - this.d) === 2
+    }
+  }
+}
+&lt;/script&gt;
+
+Use CSS Variables instead of SCSS variables
+
+We have CSS variables defined for spacing, font size, colors, etc., instead of importing SCSS variables in the
+dashboard. We are promoting the Usage of CSS variables as it helps us to customize the dashboard during runtime.
+
+Follow semantics while writing HTML
+
+Avoid using block dom nodes like div, section, etc to wrap text inside HTML. Read more about HTML semantics here
+
+Note on accessibility
+
+  - Use alt tags for all images you have added to the code.
+
+  - Use an anchor tag to place links to other pages, do not use it to create a link button.
+
+Read about accessibility here
+
+CSS naming convention.
+
+Follow BEM guidelines for CSS naming. While planning DOM structuring to adapt the style needed for CSS, keep it simple
+and readable. If possible, use pseudo selectors as an alternative to dummy dom nodes just for use in CSS styling. More
+on this here
+
+Note: We have used OOCSS at places that need to be rewritten.
+
+The naming convention for vuex actions
+
+All the CRUD API actions should follow the same name as Rails APIs. See the following example.
+
+fetchAllHelpCenters =&gt; index
+fetchOneHelpCenter =&gt; show
+createHelpCenter =&gt; create
+updateHelpCenter =&gt; update
+deleteHelpCenter =&gt; delete
+
+This makes it easier to read and understand the methods. For e.g.: Instead of portals/fetchAllHelpCenters, this becomes
+portals/index.
+
+Avoid manipulating DOM directly
+
+In most cases, there is no need to manipulate the DOM directly. Use Vue methods and state to change the DOM elements.
+Vue is data-driven, and thus, its features are built around this concept and do not encourage manipulating the DOM “the
+jQuery way.” If you want to access DOM directly, use this.$refs.
+</p>
+          </div>
+          <span class="text-sm text-slate-600 dark:text-slate-400 font-medium flex items-center">Last updated on Apr 17, 2023</span>
+        </div>
+      </a>
+    </div>
+    <div id="category-block" class="border border-solid border-slate-100 dark:border-slate-800 rounded-lg">
+      <a
+        class="p-4 text-slate-800 dark:text-slate-50 flex justify-between content-center hover:cursor-pointer"
+        href="/hc/handbook/articles/swagger-documentation-31"
+      >
+        <div class="flex flex-col gap-5">
+          <div class="flex flex-col gap-1">
+            <h3 id="category-name" class="text-lg text-slate-900 tracking-[0.28px] dark:text-slate-50 font-semibold ">Swagger Documentation</h3>
+            <p class="text-base font-normal text-slate-600 dark:text-slate-200 line-clamp-1 break-all">Chatwoot maintains its API documentation using swagger. Therefore, whenever you commit an API change to Chatwoot, The
+associated swagger Documentation needs to be updated.
+
+This guide will walk you through adding documentation for a new endpoint in Chatwoot&#39;s swagger.json. The guide uses
+Canned Responses as the example object for documentation.
+
+Prerequisities
+
+You can access swagger documentation for the Chatwoot app in your local installation over: http://localhost:3000/swagger
+The commands to update your swagger.json is as follows.
+
+rake swagger:build
+
+If you are familiar with the process, need a sample reference, head over to the example Pull Request
+
+Steps to add a new endpoint
+
+1. Define Tag in swagger index
+
+Define the Tag for the object to be added in swagger/index.yml. Since we want this endpoint under Application APIs, it
+is added under the name Application.
+
+see the changes in reference commit
+
+2. Add the resource definition
+
+Add the resource definition and its attributes to a definition file. You should place the resource definition file in
+the root or a sub folder of swagger/definitions/resource.
+
+Don&#39;t forget to add the resource definition path to index in swagger/definitions/index.yml In our case for the Canned
+Response, we are placing it in swagger/definitions/resource/canned_response.yml
+
+see the changes in reference commit
+
+3. Define request payloads
+
+The next step is to define the request payloads. You can split methods like create, update etc. into single or multiple
+files based on your requirement. Also, make sure to add the paths to the index.
+
+Ensure to add the response payload definition path to index in swagger/definitions/index.yml
+
+In our case of Canned Response, since the payload is the same for both create and update, we are adding it in
+swagger/definitions/request/canned_response/create_update_payload.yml
+
+see the changes in reference commit
+
+4. Define request paths
+
+Define the required paths for the endpoint to swagger/paths/index.yml. Create appropriate files for each route. In the
+path definitions, you can reference the request objects defined in step 2 and params from step 3.
+
+For Canned Response, we are defining the following path files.
+
+swagger/paths/application/canned_responses/create.yml
+swagger/paths/application/canned_responses/delete.yml
+swagger/paths/application/canned_responses/index.yml
+swagger/paths/application/canned_responses/update.yml
+
+see the changes in reference commit
+
+5. Build and verify
+
+Run rake swagger:build and verify the updated documentation at http://localhost:3000/swagger. If there are build errors,
+you will see them while loading the documentation in the browser. Fix the issues and re-run build until the
+documentation is ready. Then, raise a PR with the changes.
+
+Ensure to commit the newly generated /swagger/swagger.json.
+
+see the changes in reference commit
+
+Updating Chatwoot API docs page
+
+If you are a community contributor, The PR reviewer will take care of this step.
+
+Updating the swagger documentation on https://www.chatwoot.com/developers/api/ requires a commit on the chatwoot-website
+repo.
+
+You should copy the contents of newly generated swagger.json and update the following files in the chatwoot-website repo
+
+src/data/swagger/swagger-develop.json
+src/data/swagger/swagger.json
+
+see the changes in reference pull request
+</p>
+          </div>
+          <span class="text-sm text-slate-600 dark:text-slate-400 font-medium flex items-center">Last updated on Apr 17, 2023</span>
+        </div>
+      </a>
+    </div>
+    <div id="category-block" class="border border-solid border-slate-100 dark:border-slate-800 rounded-lg">
+      <a
+        class="p-4 text-slate-800 dark:text-slate-50 flex justify-between content-center hover:cursor-pointer"
+        href="/hc/handbook/articles/pull-request-guidelines-32"
+      >
+        <div class="flex flex-col gap-5">
+          <div class="flex flex-col gap-1">
+            <h3 id="category-name" class="text-lg text-slate-900 tracking-[0.28px] dark:text-slate-50 font-semibold ">Pull Request Guidelines</h3>
+            <p class="text-base font-normal text-slate-600 dark:text-slate-200 line-clamp-1 break-all">Avoid Cosmetic Changes
+
+Chatwoot generally doesn&#39;t accept cosmetic changes and does not add anything substantial to the stability, performance,
+functionality, or testability.
+
+Examples:
+
+  - Cosmetic copy changes or trivial mistakes
+
+  - Trivial code changes like variable renaming or cosmetic fixes
+
+  - Copy/Help text changes
+
+  - Changes suggested by code linters or automated tools
+
+The reasoning behind this decision is due to hidden costs like the following.
+
+  - Copy/Help text changes cause significant effort for the community translators as they will have to retranslate the
+    string across all the languages. Learn more about the translation process here
+
+  - It takes away time and energy the team could spend on critical features and bug fixes.
+
+  - It pollutes the git history as git blame hits the refactor commits and makes it harder to understand the original
+    decision-making.
+
+To Avoid confusion, please discuss the changes over a GitHub issue before starting the work. The thought process here is
+inspired by Ruby on Rails Contribution guide.
+
+Raising a pull request
+
+Points to note when you are raising a PR.
+
+  - Try to make the review cycle short.
+
+  - Make sure code follows the style guidelines of this project
+
+  - Perform a self-review of your code.
+
+  - Commented on the code, particularly in hard-to-understand areas.
+
+  - Make necessary changes in the documentation.
+
+  - Verify that the PR does not generate new warnings. Check rails console as well as browser console.
+
+  - Add tests to prove that the fix is effective or that the feature works.
+
+  - New and existing unit tests pass with the changes.
+
+  - Any dependent changes have been merged and published in downstream modules.
+
+Ownership
+
+For all external and internal contributions to Chatwoot repositories, the team will triage the pull request and assign a
+PR owner.
+
+At any point in time, the assignee field in Github shows the PR owner responsible for taking some action. The PR owner
+will work with the PR author to provide review comments, assist in testing or re-assigning the pull request to another
+owner when required.
+
+PR raised by a team member
+
+The ownership of the PR is on the person who creates the PR. The PT author&#39;s responsibility is to get it reviewed,
+QA&#39;ed, and merge it to production. When a PR is ready for review, the PR author can assign the PR to people from whom
+they would like to get a review. Once the review is done, the reviewer can un-assign themselves from the ticket. The
+last reviewer would un-assign themselves and assign it back to the author.
+
+PR raised by a community member
+
+The on-call person would triage the PR and add an assignee to the PR. Ownership is on reviewers to get it merged.
+
+Commit message
+
+Please ensure that the commit message is a proper sentence before merging a pull request and has full context about the
+PR in the description. Here is a guide on writing good commit messages. (https://chris.beams.io/posts/git-commit/)
+
+  - A properly formed git commit subject line should always be able to complete the following sentence
+
+If applied, this commit will your subject line here
+
+  - Capitalize the subject line
+
+Commit Message Structure
+
+A commit message should be structured as follows.
+
+&lt;type&gt;[optional scope]: &lt;description&gt;
+
+[optional body]
+
+[optional footer(s)]
+
+Type should follow Conventional Commit Specification. You can read more about the type and conventional commit
+specification here. https://www.conventionalcommits.org/en/v1.0.0-beta.2/#summary
+
+Update product documentation
+
+Please make sure that product docs are updated before merging the PR. In addition, the PR owner should check the
+requirement of any documentation changes related to the raised PR.
+
+  - Add the docs-needed label to the PR.
+
+  - Add the content to the docs,
+
+  - Add docs-done label to the PR after completing the documentation.
+
+Add co-authors if applicable
+
+It is essential to add attribution to people who have contributed to the pull request. Please use Co-authored-by: at the
+end of the description.
+
+Commits in branches
+
+We use commit squashing to merge a PR to develop or release branches.
+
+Avoid force-push to remote branches / Pull Requests
+
+Avoid force-pushing your changes when working on a public branch and you face a merge conflict. Rewriting history
+through force-push can have the following side effects.
+
+  - Changes made by others could be lost
+
+  - It could mess up previous review comments on Github
+
+  - Other contributors of the branch will have to delete and re-fetch the branch
+
+Hence one should pull the upstream changes, resolve the merge conflict via a merge commit and then push the changes.
+
+Use rebase to avoid merge commits in local
+
+note: The golden rule of git rebase is to never use it on public branches. ref
+
+A merge commit is created if the local and remote branches have different commits when you pull without the --rebase
+flag. Therefore, it is good to rebase your local commits.
+
+To avoid typing --rebase every time you can configure git to use it as default:
+
+git config --global pull.rebase true
+</p>
+          </div>
+          <span class="text-sm text-slate-600 dark:text-slate-400 font-medium flex items-center">Last updated on Apr 17, 2023</span>
+        </div>
+      </a>
+    </div>
+    <div id="category-block" class="border border-solid border-slate-100 dark:border-slate-800 rounded-lg">
+      <a
+        class="p-4 text-slate-800 dark:text-slate-50 flex justify-between content-center hover:cursor-pointer"
+        href="/hc/handbook/articles/scheduled-maintenance-41"
+      >
+        <div class="flex flex-col gap-5">
+          <div class="flex flex-col gap-1">
+            <h3 id="category-name" class="text-lg text-slate-900 tracking-[0.28px] dark:text-slate-50 font-semibold ">Scheduled maintenance</h3>
+            <p class="text-base font-normal text-slate-600 dark:text-slate-200 line-clamp-1 break-all">Follow the below steps while preparing for a planned downtime/scheduled maintenance event.
+
+Communicate. Communicate. Communicate.
+
+Internal Communication
+
+Ensure all the internal teams are aware of the downtime and possible disruption to their workflow. Once you have
+confirmation from the internal stakeholders, inform the customers and the community.
+
+External Communication
+
+Chatwoot Cloud
+
+Send an email to inform all the Chatwoot cloud customers about the upcoming downtime and ask them to prepare for any
+impact. Ideally, this email should be sent with at least a week&#39;s notice.
+
+Chatwoot Community
+
+Create an issue in the status repo and tag it with the maintenance label. The issue description should follow the format
+below.
+
+We will have planned maintenance on Sunday, 20th Feb 2022 IST from 1900-2130 Hours. 
+
+&lt;!--
+start: 2022-02-20T13:30:00.220Z
+end: 2022-02-20T16:00:00.220Z
+expectedDown: chatwoot
+--&gt;
+
+This snippet will create an incident on the Chatwoot status page. Next, share the incident URL on Chatwoot discord and
+Social media handles.
+
+An example of a scheduled maintenance event can be seen here.
+
+During the maintenance event, communicate the progress using the GitHub issue created.
+</p>
+          </div>
+          <span class="text-sm text-slate-600 dark:text-slate-400 font-medium flex items-center">Last updated on Apr 17, 2023</span>
+        </div>
+      </a>
+    </div>
+    <div id="category-block" class="border border-solid border-slate-100 dark:border-slate-800 rounded-lg">
+      <a
+        class="p-4 text-slate-800 dark:text-slate-50 flex justify-between content-center hover:cursor-pointer"
+        href="/hc/handbook/articles/engineering-faq-1"
+      >
+        <div class="flex flex-col gap-5">
+          <div class="flex flex-col gap-1">
+            <h3 id="category-name" class="text-lg text-slate-900 tracking-[0.28px] dark:text-slate-50 font-semibold ">Engineering FAQ</h3>
+            <p class="text-base font-normal text-slate-600 dark:text-slate-200 line-clamp-1 break-all">This document is a place to search for frequently asked questions about the engineering culture and internal process. We
+can create separate pages when required.
+
+How to deploy a branch to staging?
+
+Make sure you have access to the staging infrastructure. If not, reach out to Sojan to provide you access. We use Heroku
+for our staging infra now. To deploy your branch to staging, follow the steps below.
+
+1.  Log in to your Heroku account, select the team from the dropdown.select-team
+
+2.  You will be able to see the list of apps you have access to. Select staging-chatwoot from there. select-app
+
+3.  Select the Deploy tab. Ensure that the deployment method Github is in the connected state. If not, click on it and
+    authorize your Github account. select-deploy-tab
+
+4.  Scroll down to Manual deploy section. Select the branch you want to deploy and click on Deploy Branch button.
+    manual-deploy
+
+This process would take 10-15 minutes to complete. Once it is complete, open the Staging URL to verify your changes.
+</p>
+          </div>
+          <span class="text-sm text-slate-600 dark:text-slate-400 font-medium flex items-center">Last updated on Apr 17, 2023</span>
+        </div>
+      </a>
+    </div>
+    <div id="category-block" class="border border-solid border-slate-100 dark:border-slate-800 rounded-lg">
+      <a
+        class="p-4 text-slate-800 dark:text-slate-50 flex justify-between content-center hover:cursor-pointer"
+        href="/hc/handbook/articles/release-process-33"
+      >
+        <div class="flex flex-col gap-5">
+          <div class="flex flex-col gap-1">
+            <h3 id="category-name" class="text-lg text-slate-900 tracking-[0.28px] dark:text-slate-50 font-semibold ">Release Process</h3>
+            <p class="text-base font-normal text-slate-600 dark:text-slate-200 line-clamp-1 break-all">At Chatwoot, we follow a monthly release schedule. On the 15th of every month, we will release a new software version.
+To release the version of the software, use the following guide.
+
+Github release process
+
+We use git-flow as our branching strategy.
+
+1. Pull the latest changes
+
+Pull latest develop branch and master branch in your local machine.
+
+git checkout master
+git pull
+git checkout develop
+git pull
+git fetch --tags
+
+2. Prepare release
+
+# find the appropriate version by looking into `config/app.yml`
+git flow release start &#39;1.12.0&#39; # replace your version number
+
+3. Bump the version number now
+
+  - Bump up the version numbers in the following files.
+    
+      - config/app.yml
+    
+      - package.json
+
+  - Commit the changes to develop branch with a title Bump version to #{version_number} See this commit for example:
+    Bump version to 1.11.1 · chatwoot/chatwoot@a214372
+
+4. Start committing last-minute fixes in preparing your release
+
+5. Finish release
+
+git flow release finish &#39;1.12.0&#39; # replace your version number
+
+# Leave default merge messages as it is
+# prepare the tag message as &#39;v1.12.0&#39; # replace your version number
+
+6. Push changes to remote
+
+Branch protection might be enabled for the master branch. In that case head over to github settings and have it disabled
+for admins before pushing the changes. You should renable it after finishing the process
+
+Push master branch, develop branch and the tags.
+
+# Push develop
+git checkout develop
+git push --no-verify
+
+# Push master
+git checkout master
+git push --no-verify
+
+# Push tags
+git checkout develop
+git push --tags --no-verify
+
+8. Prepare release notes
+
+  - Compare the current version to the previous version using the tag compare feature in Github.
+    https://github.com/chatwoot/chatwoot/compare/v1.11.1...v1.12.0
+
+  - Create a new release on Github from existing tags and update release notes.
+
+  - Ensure that the milestones exist for the subsequent 2 versions.
+
+  - Close the current milestone and move issues to the next milestone.
+
+Release note format:
+
+- Describe the changes in the current release
+- List the new languages that are added in the new release
+- Gratitudes towards who have contributed to the project.
+
+Release note example:
+
+## Changelog
+
+- Ability to detect contact location
+- Ability to download Agent reports
+- Search contacts using the phone number
+- Set up dev environments with GitHub codespaces
+- Ability to set Installation wide default language
+- Improved alerts on agent/user typing
+- Limit file types that can be attached
+- Ability for external systems to authenticate users into Chatwoot using tokens
+- Numerous bug fixes and enhancements
+
+- New Languages
+  - Danish
+  - Korean
+  - Czech
+  - Turkish
+  - Finnish
+  - Indonesian
+
+###
+Thanks to @azyzio, @hiaselhans, @vishal-pandey, @troscoe, @timcowlishaw, @mike9011 for the contributions
+
+Todos after Github release
+
+  - Create release notes in Changelog (https://chatwoot.com/changelog). If you don&#39;t have access to the blog, please
+    contact Pranav / Sojan.
+
+  - Update the latest version in Chatwoot Hub. This is used to show a notification to users using self-hosted
+    installation.
+
+  - Create tasks in Product board to deploy the changes to our paid clients.
+
+Hotfix Releases
+
+Follow the same release process except for the git flow release commands. Replace the commands with git flow hotfix
+instead.
+
+# example
+git flow hotfix start &#39;2.8.1&#39;
+git flow hotfix finish &#39;2.8.1&#39;
+
+Note: Make sure that the hotfix release branches are branched off from master instead of develop.
+</p>
+          </div>
+          <span class="text-sm text-slate-600 dark:text-slate-400 font-medium flex items-center">Last updated on Apr 17, 2023</span>
+        </div>
+      </a>
+    </div>
+    <div id="category-block" class="border border-solid border-slate-100 dark:border-slate-800 rounded-lg">
+      <a
+        class="p-4 text-slate-800 dark:text-slate-50 flex justify-between content-center hover:cursor-pointer"
+        href="/hc/handbook/articles/1676631499-best-practises"
+      >
+        <div class="flex flex-col gap-5">
+          <div class="flex flex-col gap-1">
+            <h3 id="category-name" class="text-lg text-slate-900 tracking-[0.28px] dark:text-slate-50 font-semibold ">Best Practices</h3>
+            <p class="text-base font-normal text-slate-600 dark:text-slate-200 line-clamp-1 break-all">Logging
+
+Logging is a critical part of application development which help us to understand application behaviour and aid in
+debugging when things go wrong.
+
+Please make sure to specify the appropriate log level based on importance. This will help us reduce log volumes and
+improve the visualizations.
+
+From https://ruby-doc.org/stdlib-2.7.0/libdoc/logger/rdoc/Logger.html
+
+| Level | Description |
+
+| --------- | -------------------------------------------------------- |
+
+| DEBUG | Low-level information for developers. |
+
+| INFO | Generic (useful) information about system operation. |
+
+| WARN | A warning. |
+
+| ERROR | A handleable error condition. |
+
+| FATAL | An unhandleable error that results in a program crash. |
+
+| UNKNOWN | An unknown message that should always be logged. |
+
+Note Avoid logging everything as INFO.
+</p>
+          </div>
+          <span class="text-sm text-slate-600 dark:text-slate-400 font-medium flex items-center">Last updated on Dec 01, 2023</span>
+        </div>
+      </a>
+    </div>
+    <div id="category-block" class="border border-solid border-slate-100 dark:border-slate-800 rounded-lg">
+      <a
+        class="p-4 text-slate-800 dark:text-slate-50 flex justify-between content-center hover:cursor-pointer"
+        href="/hc/handbook/articles/1680775423-features-faq"
+      >
+        <div class="flex flex-col gap-5">
+          <div class="flex flex-col gap-1">
+            <h3 id="category-name" class="text-lg text-slate-900 tracking-[0.28px] dark:text-slate-50 font-semibold ">Features FAQ</h3>
+            <p class="text-base font-normal text-slate-600 dark:text-slate-200 line-clamp-1 break-all">Understanding online status in Chatwoot
+
+availability : the attribute stored in the database determining the availability preference of a user [ online ,
+offline, busy ]
+
+auto_offline : the attribute stored in the database determining whether to mark the user offline when they are not
+actively connected to Chatwoot. By default, this value is true. When it&#39;s marked as false, the availability is returned
+without checking whether the user is actively connected.
+
+Whether the user is connected to Chatwoot is determined by the persence_update events sent from the client to the
+backend via WebSockets.
+
+availability_status : virtual attribute, which returns the availability based on a combination of availability and
+auto_offline. We use this on our front end to indicate the online status of a user.
+</p>
+          </div>
+          <span class="text-sm text-slate-600 dark:text-slate-400 font-medium flex items-center">Last updated on Jun 28, 2023</span>
+        </div>
+      </a>
+    </div>
+    <div id="category-block" class="border border-solid border-slate-100 dark:border-slate-800 rounded-lg">
+      <a
+        class="p-4 text-slate-800 dark:text-slate-50 flex justify-between content-center hover:cursor-pointer"
+        href="/hc/handbook/articles/1687935909-push-notification"
+      >
+        <div class="flex flex-col gap-5">
+          <div class="flex flex-col gap-1">
+            <h3 id="category-name" class="text-lg text-slate-900 tracking-[0.28px] dark:text-slate-50 font-semibold ">How do push notifications work in Chatwoot?</h3>
+            <p class="text-base font-normal text-slate-600 dark:text-slate-200 line-clamp-1 break-all">Chatwoot offers two services for sending push notifications:
+
+1.  The first service sends push notifications through a relay server.
+
+2.  The second service sends push notifications directly through the Chatwoot server.
+
+The flow of push notifications is determined by the environment variable and installation configuration details.
+
+ENABLE_PUSH_RELAY_SERVER
+
+Navigate to &lt;installation_url&gt;/super_admin/app_config. Check if you have added the Firebase Project ID and Firebase
+Credentials.
+
+  - If both Firebase Project ID and Firebase Credentials have been added, push notifications will be sent to your
+    custom-built mobile apps.
+
+  - If neither Firebase Project ID nor Firebase Credentials have been added, and ENABLE_PUSH_RELAY_SERVER is true, push
+    notifications will be sent to official mobile apps.
+
+  - If neither Firebase Project ID nor Firebase Credentials have been added, and ENABLE_PUSH_RELAY_SERVER is false, push
+    notifications will not be sent to any device.
+
+To enable push notifications on a custom branded app, you must configure Firebase. Detailed instructions can be found
+here.
+
+In summary, you need to either use custom builds for both Android and iOS apps or use the official apps for both
+platforms.
+</p>
+          </div>
+          <span class="text-sm text-slate-600 dark:text-slate-400 font-medium flex items-center">Last updated on Jun 26, 2024</span>
+        </div>
+      </a>
+    </div>
+    <div id="category-block" class="border border-solid border-slate-100 dark:border-slate-800 rounded-lg">
+      <a
+        class="p-4 text-slate-800 dark:text-slate-50 flex justify-between content-center hover:cursor-pointer"
+        href="/hc/handbook/articles/1689329439-local-development"
+      >
+        <div class="flex flex-col gap-5">
+          <div class="flex flex-col gap-1">
+            <h3 id="category-name" class="text-lg text-slate-900 tracking-[0.28px] dark:text-slate-50 font-semibold ">Speed up your local development workflow with Make</h3>
+            <p class="text-base font-normal text-slate-600 dark:text-slate-200 line-clamp-1 break-all">Speed up your local development workflow with make commands.
+
+Clone the repo and cd to the Chatwoot directory
+
+Clone the repository and navigate to the Chatwoot directory:
+
+git clone https://github.com/chatwoot/chatwoot.git
+cd chatwoot
+
+Install Ruby &amp; JavaScript dependencies
+
+Install Ruby and JavaScript dependencies using the following command. This command runs Bundler and Yarn:
+
+make burn
+
+Run database migrations
+
+Apply necessary database schema changes to your development environment by running the following command:
+
+make db
+
+Run dev server using Overmind
+
+Start the development server using Overmind, a process manager that can run multiple processes concurrently:
+
+make run
+
+Force run if ./.overmind.sock file exists
+
+If the make run command fails due to the existence of a ./.overmind.sock file, you can try using the following command:
+
+make force_run
+
+Debug - Attach to backend via Overmind tmux session
+
+For debugging purposes, you can attach to the backend via the Overmind tmux session using the following command:
+
+make debug
+
+Debug worker
+
+To debug the worker, use the following command:
+
+make debug_worker
+
+Get Rails console
+
+Access the Rails console, which provides an interactive environment for interacting with the Chatwoot application:
+
+make console
+
+Build Docker image
+
+Build the Docker image for the Chatwoot project:
+
+make docker
+
+Workflow after pulling in the latest changes from develop
+
+To update your development environment after pulling the latest changes from the develop branch, follow these steps:
+
+make burn     # Install dependencies
+
+make db       # Run migrations
+
+make run      # Start the server
+</p>
+          </div>
+          <span class="text-sm text-slate-600 dark:text-slate-400 font-medium flex items-center">Last updated on Nov 01, 2023</span>
+        </div>
+      </a>
+    </div>
+    <div id="category-block" class="border border-solid border-slate-100 dark:border-slate-800 rounded-lg">
+      <a
+        class="p-4 text-slate-800 dark:text-slate-50 flex justify-between content-center hover:cursor-pointer"
+        href="/hc/handbook/articles/1708343201-runbooks"
+      >
+        <div class="flex flex-col gap-5">
+          <div class="flex flex-col gap-1">
+            <h3 id="category-name" class="text-lg text-slate-900 tracking-[0.28px] dark:text-slate-50 font-semibold ">Runbooks</h3>
+            <p class="text-base font-normal text-slate-600 dark:text-slate-200 line-clamp-1 break-all">How to respond to low-logs alert? (p0)
+
+This might be due to the Nimbus log forwarding system.
+
+To bypass Nimbus and forward logs directly, remove the Nimbus log drain from the Heroku app. (This is to avoid logs
+duplication when/if Nimbus is back online )
+
+Set NEWRELIC_LOGS_FORWARDING_ENABLED environment variable to true for Chatwoot Heroku app.
+</p>
+          </div>
+          <span class="text-sm text-slate-600 dark:text-slate-400 font-medium flex items-center">Last updated on Mar 05, 2024</span>
+        </div>
+      </a>
+    </div>
+    <div id="category-block" class="border border-solid border-slate-100 dark:border-slate-800 rounded-lg">
+      <a
+        class="p-4 text-slate-800 dark:text-slate-50 flex justify-between content-center hover:cursor-pointer"
+        href="/hc/handbook/articles/1710791123-translation-guidelines"
+      >
+        <div class="flex flex-col gap-5">
+          <div class="flex flex-col gap-1">
+            <h3 id="category-name" class="text-lg text-slate-900 tracking-[0.28px] dark:text-slate-50 font-semibold ">Translation Guidelines</h3>
+            <p class="text-base font-normal text-slate-600 dark:text-slate-200 line-clamp-1 break-all">Never split sentences and join them using string concat operation
+
+https://www.loom.com/share/79867e90be754f97a28f6c39aa5b4239
+
+Translations usually aren&#39;t performed word-for-word due to varying language structures, idioms, and cultural nuances. A
+literal translation, which is a word-for-word rendition, often struggles to effectively communicate the original meaning
+and can lead to awkward or nonsensical text.
+
+We will illustrate this through an example. Consider the following sentences:
+
+1.  We will be back online in some time.
+
+2.  We will be back online at 9 AM.
+
+3.  We will be back online on Monday.
+
+4.  We will be back online in 10 minutes.
+
+To support internationalization (i18n), you could either draft it as four distinct sentences or a single primary
+sentence combined with different time phrases.
+
+The primary sentence would be We will back online, and the four different time phrases can be:
+
+  - &quot;in some time&quot;
+
+  - &quot;at 9 AM&quot;
+
+  - &quot;on Monday&quot;
+
+  - &quot;in 10 minutes&quot;
+
+By doing so, you can combine the primary sentence with any of the time phrases to create accurate translations. As a
+developer this might seem like a good idea, but it is not.
+
+Let&#39;s take the example of &quot;We will be back in some time&quot;.
+
+We will be back translates to ഞങ്ങൾ തിരിച്ചു വരും in Malayalam and हम वापस आ जाएंगे in Hindi.
+
+In some time translates to കുറച്ച് സമയത്തിനുള്ളിൽ in Malayalam and कुछ समय में in Hindi.
+
+The combined sentences are as follows:
+
+In Malayalam: ഞങ്ങൾ തിരിച്ചു വരും കുറച്ച് സമയത്തിനുള്ളിൽ. In Hindi: हम वापस आ जाएंगे कुछ समय में.
+
+As you can observe, the natural flow of the sentence is broken. This leads to awkward sentences in complex cases as the
+translator doesn’t know the full context of the sentence.
+</p>
+          </div>
+          <span class="text-sm text-slate-600 dark:text-slate-400 font-medium flex items-center">Last updated on Apr 26, 2024</span>
+        </div>
+      </a>
+    </div>
+    <div id="category-block" class="border border-solid border-slate-100 dark:border-slate-800 rounded-lg">
+      <a
+        class="p-4 text-slate-800 dark:text-slate-50 flex justify-between content-center hover:cursor-pointer"
+        href="/hc/handbook/articles/1743728412-backend-guidelines"
+      >
+        <div class="flex flex-col gap-5">
+          <div class="flex flex-col gap-1">
+            <h3 id="category-name" class="text-lg text-slate-900 tracking-[0.28px] dark:text-slate-50 font-semibold ">Backend Guidelines</h3>
+            <p class="text-base font-normal text-slate-600 dark:text-slate-200 line-clamp-1 break-all">This document outlines the backend development guidelines specific to Chatwoot. All contributors are expected to follow
+these guidelines to ensure consistency, readability, and maintainability of the codebase.
+
+Note: We follow the general Ruby on Rails development guidelines as mentioned in the official guide: Ruby on Rails
+Contributing Guide.
+
+Project Structure
+
+  - Follow Rails&#39; default conventions and directory structure.
+
+  - Organize code using service objects, concerns, and modules to keep controllers and models lean.
+
+Design Principles
+
+1. Single Responsibility Principle (SRP)
+
+Each class or module should focus on a single responsibility.
+
+✅ Good:
+
+class AccountBuilder
+  def initialize(user); @user = user; end
+
+  def perform
+    create_account
+    setup_inbox
+  end
+
+  private
+
+  def create_account
+    # account creation logic
+  end
+
+  def setup_inbox
+    # inbox setup logic
+  end
+end
+
+❌ Bad:
+
+class SetupEverything
+  def execute
+    create_account
+    setup_inbox
+    create_contact
+    seed_conversations
+  end
+end
+
+2. Minimal Namespace Pollution
+
+Group helper classes and utilities under a shared namespace to avoid cluttering top-level modules.
+
+✅ Good:
+
+module TestData
+  class AccountCreator
+    def self.create; end
+  end
+end
+
+❌ Bad:
+
+class AccountCreator
+  def self.create; end
+end
+
+3. Extract Long Methods
+
+Split large methods into smaller private methods to improve readability and testability.
+
+✅ Good:
+
+def process_account_data
+  validate_data
+  transform_data
+  persist_data
+end
+
+❌ Bad:
+
+def process_account_data
+  # 100+ lines of logic in one place
+end
+
+4. Avoid Side Effects in lib/tasks
+
+Rake tasks should only serve as an orchestrator. Move core logic to services or jobs.
+
+✅ Good:
+
+# lib/tasks/seed.rake
+namespace :db do
+  task seed: :environment do
+    Seed::AccountSeeder.new.run
+  end
+end
+
+❌ Bad:
+
+# lib/tasks/seed.rake
+namespace :db do
+  task seed: :environment do
+    Account.create!(...) # all logic directly in rake task
+  end
+end
+
+5. Clear Naming
+
+Name variables and methods in a way that clearly communicates their purpose.
+
+✅ Good:
+
+def generate_contact_for_account(account_id); end
+
+❌ Bad:
+
+def gen_contact(id); end
+
+Code Style
+
+  - Use 2 spaces for indentation.
+
+  - Use snake_case for methods and variables.
+
+  - Use CamelCase for class and module names.
+
+  - Avoid trailing whitespace.
+
+  - Run rubocop before committing changes.
+
+Pull Request Guidelines
+
+Refer to our Pull Request Guidelines for best practices on how to structure, describe, and submit your changes.
+
+API Design
+
+  - Follow RESTful conventions.
+
+  - Use JSON:API specification for consistency.
+
+  - Version APIs (e.g., /api/v1/...).
+
+  - Use proper status codes and include error messages in a standard format.
+
+  - Document all new endpoints by following the Swagger Documentation Guide.
+
+Background Jobs
+
+  - Use Sidekiq for background processing.
+
+  - Name jobs with the Job suffix (e.g., ContactMergeJob).
+
+  - Keep jobs idempotent and retry-safe.
+
+Database
+
+  - Use migrations for schema changes.
+
+  - Avoid writing raw SQL unless necessary.
+
+  - Use PostgreSQL features (e.g., JSONB, GIN indexes) when beneficial.
+
+  - Index foreign keys and columns used in queries.
+
+Testing
+
+  - Use RSpec for all tests.
+
+  - Write unit, request, and system tests.
+
+  - Aim for high test coverage, especially on critical paths.
+
+  - Use FactoryBot for setting up test data.
+
+Security
+
+  - Never trust user input; sanitize and validate.
+
+  - Use strong_parameters in controllers.
+
+  - Avoid dynamic eval, send, or string interpolation in SQL.
+
+Performance
+
+  - Profile slow endpoints using tools like rack-mini-profiler or Skylight.
+
+  - Use N+1 detection tools (e.g., Bullet) during development.
+
+  - Cache where appropriate, but invalidate caches correctly.
+
+Documentation
+
+  - Document all new endpoints in the API reference.
+
+  - Add inline comments for complex logic.
+
+  - Update the handbook or README if behavior changes.
+
+By adhering to these practices, we ensure that Chatwoot remains a scalable, maintainable, and developer-friendly
+codebase.
+</p>
+          </div>
+          <span class="text-sm text-slate-600 dark:text-slate-400 font-medium flex items-center">Last updated on Apr 04, 2025</span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+      </main>
+    </div>
+  <script defer src="https://static.cloudflareinsights.com/beacon.min.js/v67327c56f0bb4ef8b305cae61679db8f1769101564043" integrity="sha512-rdcWY47ByXd76cbCFzznIcEaCN71jqkWBBqlwhF1SY7KubdLKZiEGeP7AyieKZlGP9hbY/MhGrwXzJC/HulNyg==" data-cf-beacon='{"version":"2024.11.0","token":"7fea5c869aa34b1a9387150586287aae","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+  <style>
+  html.dark {
+    --dynamic-portal-bg: color-mix(in srgb, #1F93FF 20%, black);
+    --dynamic-portal-bg-gradient: linear-gradient(to bottom, transparent, #151718);
+    --dynamic-hover-bg-color: color-mix(in srgb, #1F93FF 5%, #1B1B1B);
+  }
+
+  html.light {
+    --dynamic-portal-bg: color-mix(in srgb, #1F93FF 20%, white);
+    --dynamic-portal-bg-gradient: linear-gradient(to bottom, transparent, white);
+    --dynamic-hover-bg-color: color-mix(in srgb, #1F93FF 5%, #F9F9F9);
+  }
+
+  /* Portal background */
+  #portal-bg {
+    background: var(--dynamic-portal-bg);
+  }
+  /* Portal background gradient */
+  #portal-bg-gradient {
+    background-image: var(--dynamic-portal-bg-gradient);
+  }
+  /* Category block item hover color */
+  #category-item:hover {
+    background-color: var(--dynamic-hover-bg-color);
+  }
+
+  /* Header section */
+  #header-action-button:hover,
+  #toggle-appearance:hover,
+  #toggle-theme-button:hover {
+    color: var(--dynamic-hover-color);
+    stroke: var(--dynamic-hover-color);
+  }
+  #category-block:hover {
+    border-color: var(--dynamic-hover-color);
+  }
+  #category-block:hover #category-name  {
+    color: var(--dynamic-hover-color);
+  }
+  </style>
+
+  <script>
+    window.portalConfig = {
+      portalSlug: 'handbook',
+      portalColor: '#1F93FF',
+      theme: '',
+      customDomain: 'chatwoot.help',
+      hostURL: 'https://app.chatwoot.com',
+      localeCode: 'en',
+      searchTranslations: {
+        searchPlaceholder: 'Search for article by title or body...',
+        emptyPlaceholder: 'No results found.',
+        loadingPlaceholder: 'Searching...',
+        resultsTitle: 'Search results',
+      },
+      isPlainLayoutEnabled: 'false',
+      tocHeader: 'On this page'
+    };
+  </script>
+  
+    <script>
+      (function(d,t) {
+        var BASE_URL="https://app.chatwoot.com";
+        var g=d.createElement(t),s=d.getElementsByTagName(t)[0];
+        g.src=BASE_URL+"/packs/js/sdk.js";
+        g.async = true;
+        s.parentNode.insertBefore(g,s);
+        g.onload=function(){
+          window.chatwootSDK.run({
+            websiteToken: '4cWzuf9i9jxN9tbnv8K9STKU',
+            baseUrl: BASE_URL
+          })
+        }
+      })(document,"script");
+    </script>
+    
+</html>

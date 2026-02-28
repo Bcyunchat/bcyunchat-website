@@ -1,0 +1,611 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+@font-face { font-family: 'Haskoy'; src: url('../../../../_nuxt/Haskoy-Regular.DOSYiNbJ.woff2') format('woff2'); font-weight: 400; }
+@font-face { font-family: 'Haskoy'; src: url('../../../../_nuxt/Haskoy-Medium.Dwq4AwOr.woff2') format('woff2'); font-weight: 500; }
+@font-face { font-family: 'Haskoy'; src: url('../../../../_nuxt/Haskoy-SemiBold.lXw-4p4_.woff2') format('woff2'); font-weight: 600; }
+@font-face { font-family: 'Haskoy'; src: url('../../../../_nuxt/Haskoy-Light.CVyuZxxZ.woff2') format('woff2'); font-weight: 300; }
+body { font-family: 'Haskoy', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
+</style>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="initial-scale=1">
+    <meta name= "turbolinks-cache-control" content= "no-cache">
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    
+    <script src="https://d3smg0hrzo6i7w.cloudfront.net/vite/assets/portal-BcTZYISb.js" crossorigin="anonymous" type="module"></script><link rel="modulepreload" href="https://d3smg0hrzo6i7w.cloudfront.net/vite/assets/_commonjsHelpers-BosuxZz1.js" as="script" crossorigin="anonymous">
+<link rel="modulepreload" href="https://d3smg0hrzo6i7w.cloudfront.net/vite/assets/_plugin-vue_export-helper-Ct0-attb.js" as="script" crossorigin="anonymous">
+<link rel="modulepreload" href="https://d3smg0hrzo6i7w.cloudfront.net/vite/assets/vue-dompurify-html-B9EYdvnm.js" as="script" crossorigin="anonymous">
+<link rel="modulepreload" href="https://d3smg0hrzo6i7w.cloudfront.net/vite/assets/module-Cu2JgH9m.js" as="script" crossorigin="anonymous">
+<link rel="modulepreload" href="https://d3smg0hrzo6i7w.cloudfront.net/vite/assets/utils.esm-CRXih5GK.js" as="script" crossorigin="anonymous">
+<link rel="modulepreload" href="https://d3smg0hrzo6i7w.cloudfront.net/vite/assets/useKeyboardNavigableList-D8YsYd7t.js" as="script" crossorigin="anonymous">
+<link rel="modulepreload" href="https://d3smg0hrzo6i7w.cloudfront.net/vite/assets/colorHelper-DkkSNPxc.js" as="script" crossorigin="anonymous">
+<link rel="modulepreload" href="https://d3smg0hrzo6i7w.cloudfront.net/vite/assets/Icon-2QukDJBp.js" as="script" crossorigin="anonymous"><link rel="stylesheet" href="https://d3smg0hrzo6i7w.cloudfront.net/vite/assets/portal-CaFWQ8AG.css" media="screen" />
+    <style>
+      .appearance-menu[data-current-theme="system"] .check-mark-icon:is(.light-theme, .dark-theme),
+      .appearance-menu[data-current-theme="dark"] .check-mark-icon:is(.light-theme, .system-theme),
+      .appearance-menu[data-current-theme="light"] .check-mark-icon:is(.dark-theme, .system-theme) {
+        display: none;
+      }
+    </style>
+    <meta name="csrf-param" content="authenticity_token" />
+<meta name="csrf-token" content="Wdaekj4VS-KiJXA6D7X8P2sSnN5qptqgjjp-Yh3Mv9BwYoujCB4S5xmDeCgsTfY2ZYPdgOGpVQmICSjg3ECesA" />
+        <title>Website live chat settings explained | User Guide | Chatwoot</title>
+    <meta name="title" content="Website live chat settings explained – Chatwoot">
+    <meta property="og:title" content="Website live chat settings explained – Chatwoot">
+    <meta name="twitter:title" content="Website live chat settings explained – Chatwoot">
+    <meta name="description" content="A step-by-step guide to help you get your website live chat widget up and running using Chatwoot.">
+    <meta property="og:description" content="A step-by-step guide to help you get your website live chat widget up and running using Chatwoot.">
+    <meta name="twitter:description" content="A step-by-step guide to help you get your website live chat widget up and running using Chatwoot.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="og:image" content="https://gen-img-cdn.chatwoot.com/og?clientRef=cw-content&title=Website+live+chat+settings+explained&portalName=User+Guide+%7C+Chatwoot">
+    <meta property="og:image" content="https://gen-img-cdn.chatwoot.com/og?clientRef=cw-content&title=Website+live+chat+settings+explained&portalName=User+Guide+%7C+Chatwoot">
+    <meta name="twitter:image" content="https://gen-img-cdn.chatwoot.com/og?clientRef=cw-content&title=Website+live+chat+settings+explained&portalName=User+Guide+%7C+Chatwoot">
+
+    
+      <link rel="icon" href="/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBNEVwb0E9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--947d794f0cacca7844edffb4faf94798049ed9cb/square.png">
+
+
+    <script>
+      if (localStorage.theme === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+        // we can use document.body here but that would mean pushing this script inside the body
+        // since the body is not created yet. This is done to avoid FOUC, at a tiny cost of Time to Interactive
+        document.documentElement.classList.add('dark')
+      } else {
+        document.documentElement.classList.remove('dark')
+        document.documentElement.classList.add('light')
+      }
+    </script>
+  </head>
+  <body>
+    <div id="portal" class="antialiased">
+      <main class="flex flex-col min-h-screen bg-white main-content dark:bg-slate-900" role="main">
+          <header class="sticky top-0 z-50 w-full bg-white shadow-sm dark:bg-slate-900">
+  <nav class="hidden sm:flex max-w-5xl px-4 mx-auto md:px-8" aria-label="Top">
+    <div class="flex items-center w-full py-5 overflow-hidden">
+      <a href="/hc/user-guide/en" class="flex items-center min-w-0 h-10">
+          <img src="/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBNEVwb0E9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--947d794f0cacca7844edffb4faf94798049ed9cb/square.png" class="w-auto h-10 ltr:mr-2 rtl:ml-2" draggable="false" />
+        <span class="text-lg font-semibold text-slate-900 truncate dark:text-white hidden lg:block">User Guide | Chatwoot</span>
+      </a>
+    </div>
+
+    <div class="flex items-center justify-between gap-2 sm:gap-5">
+        <div class="px-1 py-2 ltr:ml-8 rtl:mr-8 cursor-pointer block">
+          <div class="flex-grow flex-shrink-0">
+            <a id="header-action-button" target="_blank" rel="noopener noreferrer nofollow" href="https://www.chatwoot.com/" class="flex flex-row items-center gap-1 text-sm font-medium whitespace-nowrap text-slate-800 dark:text-slate-100 stroke-slate-700 dark:stroke-slate-200">
+              <svg width="15" height="16" viewBox="0 0 15 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M6.5 3H3.5C2.94772 3 2.5 3.44772 2.5 4V12C2.5 12.5523 2.94772 13 3.5 13H11.5C12.0523 13 12.5 12.5523 12.5 12V9" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M9.5 3H12.3C12.4105 3 12.5 3.08954 12.5 3.2V6" stroke-linecap="round"/>
+<path d="M12 3.5L6 9.5" stroke-width="1.2" stroke-linecap="round"/>
+</svg>
+
+              Website
+            </a>
+          </div>
+        </div>
+
+      <div class="relative flex-grow flex-shrink-0 px-1 py-2 cursor-pointer">
+        <button id="toggle-appearance" class="flex justify-between min-w-[76px] flex-row items-center stroke-slate-700 dark:stroke-slate-200 text-slate-800 dark:text-slate-100 gap-1" type="button">
+          <div data-theme="system" class="flex-row items-center gap-1 theme-button hidden">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 4H4C3.44772 4 3 4.44773 3 5.00002V10.0001C3 10.5524 3.44772 11.0002 4 11.0002H12C12.5523 11.0002 13 10.5524 13 10.0001V5.00002C13 4.44773 12.5523 4 12 4Z" stroke-width="1.00001" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M6 13H10" stroke-width="1.00001" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8 11V13" stroke-width="1.00001" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+            <span class="text-sm font-medium">System</span>
+          </div>
+          <div data-theme="light" class="flex-row items-center gap-1 theme-button hidden">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M8.0001 10.3998C9.32559 10.3998 10.4001 9.32529 10.4001 7.99982C10.4001 6.67436 9.32559 5.59985 8.0001 5.59985C6.67462 5.59985 5.6001 6.67436 5.6001 7.99982C5.6001 9.32529 6.67462 10.3998 8.0001 10.3998Z" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8 2V3.19998" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8 12.8V14" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M3.75806 3.75781L4.60406 4.6038" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M11.396 11.3958L12.242 12.2417" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M2 7.99976H3.2" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M12.8 7.99976H14.0001" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4.60406 11.3958L3.75806 12.2417" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M12.242 3.75781L11.396 4.6038" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+            <span class="text-sm font-medium">Light</span>
+          </div>
+          <div data-theme="dark" class="flex-row items-center gap-1 theme-button hidden">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M8 3C7.33696 3.66304 6.96447 4.56232 6.96447 5.5C6.96447 6.43768 7.33696 7.33696 8 8C8.66304 8.66304 9.56232 9.03553 10.5 9.03553C11.4377 9.03553 12.337 8.66304 13 8C13 8.9889 12.7068 9.9556 12.1573 10.7778C11.6079 11.6001 10.827 12.241 9.91342 12.6194C8.99979 12.9978 7.99446 13.0969 7.02455 12.9039C6.05465 12.711 5.16373 12.2348 4.46447 11.5355C3.76521 10.8363 3.289 9.94535 3.09608 8.97545C2.90315 8.00555 3.00217 7.00021 3.3806 6.08658C3.75904 5.17295 4.39991 4.39206 5.22215 3.84265C6.0444 3.29324 7.01109 3 8 3Z" stroke-width="1.11111" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+            <span class="text-sm font-medium">Dark</span>
+          </div>
+          <div class="flex items-center px-1 pointer-events-none">
+            <svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M3 4.5L6 7.5L9 4.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+          </div>
+        </button>
+        <div id="appearance-dropdown" 
+             data-current-theme="" 
+             class="appearance-menu absolute hidden flex-col w-32 h-auto bg-white border border-solid rounded dark:bg-slate-900 top-9 ltr:right-1 rtl:left-1 border-slate-100 dark:border-slate-800 shadow-lg transition-all duration-200 ease-out opacity-0 scale-95 data-[dropdown-open=true]:opacity-100 data-[dropdown-open=true]:scale-100 data-[dropdown-open=true]:flex" 
+             aria-hidden="true" 
+             data-dropdown="appearance-dropdown">
+          <button class="desktop-theme-button flex flex-row items-center justify-between gap-1 px-2 py-2 border-b border-solid border-slate-100 dark:border-slate-800 stroke-slate-700 dark:stroke-slate-200 text-slate-800 dark:text-slate-100 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors" data-theme="system">
+            <div class="flex flex-row items-center gap-1">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 4H4C3.44772 4 3 4.44773 3 5.00002V10.0001C3 10.5524 3.44772 11.0002 4 11.0002H12C12.5523 11.0002 13 10.5524 13 10.0001V5.00002C13 4.44773 12.5523 4 12 4Z" stroke-width="1.00001" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M6 13H10" stroke-width="1.00001" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8 11V13" stroke-width="1.00001" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+              <span class="text-xs font-medium">System</span>
+            </div>
+            <span class="check-mark-icon system-theme">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M12.2121 5L5.87879 11.3333L3 8.45455" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+            </span>
+          </button>
+          <button class="desktop-theme-button flex flex-row items-center justify-between gap-1 px-2 py-2 border-b border-solid border-slate-100 dark:border-slate-800 stroke-slate-700 dark:stroke-slate-200 text-slate-800 dark:text-slate-100 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors" data-theme="light">
+            <div class="flex flex-row items-center gap-1">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M8.0001 10.3998C9.32559 10.3998 10.4001 9.32529 10.4001 7.99982C10.4001 6.67436 9.32559 5.59985 8.0001 5.59985C6.67462 5.59985 5.6001 6.67436 5.6001 7.99982C5.6001 9.32529 6.67462 10.3998 8.0001 10.3998Z" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8 2V3.19998" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8 12.8V14" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M3.75806 3.75781L4.60406 4.6038" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M11.396 11.3958L12.242 12.2417" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M2 7.99976H3.2" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M12.8 7.99976H14.0001" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4.60406 11.3958L3.75806 12.2417" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M12.242 3.75781L11.396 4.6038" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+              <span class="text-xs font-medium">Light</span>
+            </div>
+            <span class="check-mark-icon light-theme">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M12.2121 5L5.87879 11.3333L3 8.45455" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+            </span>
+          </button>
+          <button class="desktop-theme-button flex flex-row items-center justify-between gap-1 px-2 py-2 stroke-slate-700 dark:stroke-slate-200 text-slate-800 dark:text-slate-100 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors rounded-b" data-theme="dark">
+            <div class="flex flex-row items-center gap-1">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M8 3C7.33696 3.66304 6.96447 4.56232 6.96447 5.5C6.96447 6.43768 7.33696 7.33696 8 8C8.66304 8.66304 9.56232 9.03553 10.5 9.03553C11.4377 9.03553 12.337 8.66304 13 8C13 8.9889 12.7068 9.9556 12.1573 10.7778C11.6079 11.6001 10.827 12.241 9.91342 12.6194C8.99979 12.9978 7.99446 13.0969 7.02455 12.9039C6.05465 12.711 5.16373 12.2348 4.46447 11.5355C3.76521 10.8363 3.289 9.94535 3.09608 8.97545C2.90315 8.00555 3.00217 7.00021 3.3806 6.08658C3.75904 5.17295 4.39991 4.39206 5.22215 3.84265C6.0444 3.29324 7.01109 3 8 3Z" stroke-width="1.11111" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+              <span class="text-xs font-medium">Dark</span>
+            </div>
+            <span class="check-mark-icon dark-theme">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M12.2121 5L5.87879 11.3333L3 8.45455" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+            </span>
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </nav>
+
+  <nav class="flex sm:hidden max-w-5xl px-4 mx-auto" aria-label="Mobile Top">
+    <div class="flex items-center justify-between w-full py-5">
+      <a href="/hc/user-guide/en" class="flex items-center min-w-0 h-10 text-lg font-semibold text-slate-900 dark:text-white">
+          <img src="/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBNEVwb0E9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--947d794f0cacca7844edffb4faf94798049ed9cb/square.png" class="w-auto h-10 ltr:mr-2 rtl:ml-2" draggable="false" />
+         <span class="text-lg font-semibold text-slate-900 truncate dark:text-white hidden">User Guide | Chatwoot</span>
+      </a>
+
+      <!-- Mobile Menu Component -->
+      
+<input type="checkbox" id="mobile-menu-toggle" class="peer/menu hidden" />
+
+<label for="mobile-menu-toggle" class="relative p-2 text-slate-700 dark:text-slate-200 cursor-pointer z-[60] hover:bg-slate-100 dark:hover:bg-slate-800 rounded-lg transition-colors" aria-label="Toggle menu">
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+    <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 12h16M4 6h16M4 18h16"/>
+</svg>
+
+</label>
+
+<div class="fixed inset-0 z-[1000] invisible select-none opacity-0 peer-checked/menu:visible peer-checked/menu:opacity-100 transition-all duration-300 sm:hidden">
+  <div class="w-full h-full bg-white dark:bg-slate-900 shadow-xl transition-transform duration-300 ease-out">
+    <div class="flex flex-col h-full">
+      <div class="flex items-center justify-end py-5 px-4 border-b border-slate-100 dark:border-slate-800">
+        <label for="mobile-menu-toggle" class="p-2 text-slate-700 dark:text-slate-200 cursor-pointer hover:bg-slate-100 dark:hover:bg-slate-800 rounded-lg transition-colors" aria-label="Close menu">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+    <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18 6L6 18M6 6l12 12"/>
+</svg>
+
+        </label>
+      </div>
+
+      <div class="flex-1 overflow-y-auto px-5 pb-5 pt-2 flex flex-col gap-4">
+
+        <!-- Theme Switcher Section -->
+        <div class="flex flex-col gap-2">
+          <h3 class="text-base font-medium text-slate-700 dark:text-slate-300 my-2">
+            Appearance
+          </h3>
+          <div id="mobile-appearance-dropdown" data-current-theme="" class="appearance-menu space-y-1">
+            <button class="mobile-theme-button group flex items-center gap-3 justify-start w-full py-2 hover:text-slate-700 dark:hover:text-slate-200 text-slate-800 dark:text-slate-100 transition-colors stroke-slate-800 dark:stroke-slate-100" data-theme="system">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 4H4C3.44772 4 3 4.44773 3 5.00002V10.0001C3 10.5524 3.44772 11.0002 4 11.0002H12C12.5523 11.0002 13 10.5524 13 10.0001V5.00002C13 4.44773 12.5523 4 12 4Z" stroke-width="1.00001" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M6 13H10" stroke-width="1.00001" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8 11V13" stroke-width="1.00001" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+              <span class="text-lg font-medium">System</span>
+              <span class="check-mark-icon system-theme">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M12.2121 5L5.87879 11.3333L3 8.45455" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+              </span>
+            </button>
+            <button class="mobile-theme-button group flex items-center gap-3 justify-start w-full py-2 hover:text-slate-700 dark:hover:text-slate-200 text-slate-800 dark:text-slate-100 transition-colors stroke-slate-800 dark:stroke-slate-100" data-theme="light">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M8.0001 10.3998C9.32559 10.3998 10.4001 9.32529 10.4001 7.99982C10.4001 6.67436 9.32559 5.59985 8.0001 5.59985C6.67462 5.59985 5.6001 6.67436 5.6001 7.99982C5.6001 9.32529 6.67462 10.3998 8.0001 10.3998Z" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8 2V3.19998" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8 12.8V14" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M3.75806 3.75781L4.60406 4.6038" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M11.396 11.3958L12.242 12.2417" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M2 7.99976H3.2" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M12.8 7.99976H14.0001" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4.60406 11.3958L3.75806 12.2417" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M12.242 3.75781L11.396 4.6038" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+              <span class="text-lg font-medium">Light</span>
+              <span class="check-mark-icon light-theme">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M12.2121 5L5.87879 11.3333L3 8.45455" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+              </span>
+            </button>
+            <button class="mobile-theme-button group flex items-center gap-3 justify-start py-2 hover:text-slate-700 dark:hover:text-slate-200 text-slate-800 dark:text-slate-100 transition-colors stroke-slate-800 dark:stroke-slate-100" data-theme="dark">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M8 3C7.33696 3.66304 6.96447 4.56232 6.96447 5.5C6.96447 6.43768 7.33696 7.33696 8 8C8.66304 8.66304 9.56232 9.03553 10.5 9.03553C11.4377 9.03553 12.337 8.66304 13 8C13 8.9889 12.7068 9.9556 12.1573 10.7778C11.6079 11.6001 10.827 12.241 9.91342 12.6194C8.99979 12.9978 7.99446 13.0969 7.02455 12.9039C6.05465 12.711 5.16373 12.2348 4.46447 11.5355C3.76521 10.8363 3.289 9.94535 3.09608 8.97545C2.90315 8.00555 3.00217 7.00021 3.3806 6.08658C3.75904 5.17295 4.39991 4.39206 5.22215 3.84265C6.0444 3.29324 7.01109 3 8 3Z" stroke-width="1.11111" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+              <span class="text-lg font-medium">Dark</span>
+              <span class="check-mark-icon dark-theme">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M12.2121 5L5.87879 11.3333L3 8.45455" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+              </span>
+            </button>
+          </div>
+        </div>
+
+
+        <!-- Locale Switcher -->
+
+        <span class="h-px bg-slate-100/70 dark:bg-slate-800/70 w-full"></span>
+
+        <!-- Homepage Link -->
+          <a href="https://www.chatwoot.com/" target="_blank" rel="noopener noreferrer nofollow" class="flex items-center gap-3 py-2 cursor-pointer stroke-slate-800 dark:stroke-slate-100 text-slate-800 dark:text-slate-100 hover:text-slate-700 dark:hover:text-slate-200 transition-colors">
+            <svg width="15" height="16" viewBox="0 0 15 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M6.5 3H3.5C2.94772 3 2.5 3.44772 2.5 4V12C2.5 12.5523 2.94772 13 3.5 13H11.5C12.0523 13 12.5 12.5523 12.5 12V9" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M9.5 3H12.3C12.4105 3 12.5 3.08954 12.5 3.2V6" stroke-linecap="round"/>
+<path d="M12 3.5L6 9.5" stroke-width="1.2" stroke-linecap="round"/>
+</svg>
+
+            <span class="text-lg font-medium">Visit website</span>
+          </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+    </div>
+  </nav>
+</header>
+
+        
+<div id="portal-bg" class="bg-white dark:bg-slate-900 shadow-inner">
+  <div id="portal-bg-gradient" class="pt-8 pb-8 md:pt-14 md:pb-6">
+    <div class="max-w-5xl px-4 md:px-8 mx-auto flex flex-col">
+      
+<div class="flex flex-row items-center gap-px mb-6">
+  <a
+    class="text-slate-500 dark:text-slate-200 text-sm gap-1 hover:cursor-pointer false leading-8 font-semibold"
+    href="/hc/user-guide/en" 
+  >
+    Home
+  </a>
+  <span class="w-4 h-4 [&>svg]:w-3 [&>svg]:h-3 flex items-center justify-center text-xs text-slate-500 dark:text-slate-300"><svg
+  class="w-4 h-4 fill-current text-slate-500 dark:text-slate-400"
+  width="24"
+  height="24"
+  fill="none"
+  viewBox="0 0 24 24"
+  xmlns="http://www.w3.org/2000/svg">
+    <path
+      d="M8.47 4.22a.75.75 0 0 0 0 1.06L15.19 12l-6.72 6.72a.75.75 0 1 0 1.06 1.06l7.25-7.25a.75.75 0 0 0 0-1.06L9.53 4.22a.75.75 0 0 0-1.06 0Z"
+    />
+</svg>
+</span>
+    <a class="text-slate-500 dark:text-slate-200 text-sm gap-1 whitespace-nowrap hover:cursor-pointer false leading-8 font-semibold" href="/hc/user-guide/en/categories/website-live-chat">
+    Website live chat
+    </a>
+    <span class="w-4 h-4 [&>svg]:w-3 [&>svg]:h-3 flex items-center justify-center text-xs text-slate-500 dark:text-slate-300"><svg
+  class="w-4 h-4 fill-current text-slate-500 dark:text-slate-400"
+  width="24"
+  height="24"
+  fill="none"
+  viewBox="0 0 24 24"
+  xmlns="http://www.w3.org/2000/svg">
+    <path
+      d="M8.47 4.22a.75.75 0 0 0 0 1.06L15.19 12l-6.72 6.72a.75.75 0 1 0 1.06 1.06l7.25-7.25a.75.75 0 0 0 0-1.06L9.53 4.22a.75.75 0 0 0-1.06 0Z"
+    />
+</svg>
+</span>
+    <span class="min-w-0 overflow-hidden text-sm font-semibold text-slate-800 dark:text-slate-100 text-ellipsis whitespace-nowrap">Website live chat settings explained</span>
+</div>
+<h1 class="text-3xl font-semibold leading-normal md:tracking-normal md:text-4xl text-slate-900 dark:text-white">
+  Website live chat settings explained
+</h1>
+<div class="flex flex-col items-start justify-between w-full pt-6 md:flex-row md:items-center">
+  <div class="flex items-start space-x-1">
+    <span class="flex items-center text-base font-medium text-slate-600 dark:text-slate-400">
+     Last updated on Dec 15, 2025
+    </span>
+  </div>
+</div>
+
+    </div>
+  </div>
+</div>
+
+<div class="flex max-w-5xl w-full px-4 md:px-8 mx-auto">
+  <article id="cw-article-content" class="article-content flex-grow flex-2 mx-auto text-slate-800 dark:text-slate-50 text-lg max-w-3xl prose-h1:text-2xl prose-h2:text-xl prose-h2:mt-0 prose-h3:text-lg prose-code:[&>p]:p-1 prose-code:[&>p]:rounded-sm prose-code:[&>p]:bg-black-100 dark:prose-code:[&>p]:bg-black-600 prose-code:after:content-none prose-code:before:content-none prose dark:prose-invert break-words w-full pt-8 pb-12">
+    <p>This document will help you fully set up your website live chat. It explains how to create and use the additional settings for a desired website inbox.</p>
+<h2>Compatibility and requirements<a href="https://www.chatwoot.com/docs/product#compatibility-and-requirements" title="Direct link to heading">​</a></h2>
+<p>The web dashboard and the live chat widget work with most modern web browsers. Here are the supported browser versions:</p>
+<ul>
+<li>
+<p>Mozilla Firefox: v52 onwards</p>
+</li>
+<li>
+<p>Google Chrome: v57 onwards</p>
+</li>
+<li>
+<p>Chromium: v57 onwards</p>
+</li>
+<li>
+<p>Apple Safari: v14.1 onwards</p>
+</li>
+<li>
+<p>Microsoft Edge: v16 onwards</p>
+</li>
+</ul>
+<p>Here are the supported mobile OS versions for the Chatwoot mobile app:</p>
+<ul>
+<li>
+<p>Android: v5.0 onwards</p>
+</li>
+<li>
+<p>iOS: v11.0 onwards</p>
+</li>
+</ul>
+<h2>How to create a website channel on Chatwoot?</h2>
+<p><strong>Step 1</strong>. Go to the Inboxes page. Go to Settings → Inboxes → &quot;Add Inbox&quot; button.</p>
+<p><img src="https://app.chatwoot.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBNnRTVHc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--c20bce3346e4c5302e34231b732d35756c5d8f7c/add-inbox-button-in-chatwoot.png" alt="" /></p>
+<p><strong>Step 2</strong>. Click on the &quot;Website&quot; icon.</p>
+<p><img src="https://app.chatwoot.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBN3BTVHc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--ca254101e5b84f709f7af7422bd82a888f947073/choose%20website%20inbox.png" alt="" /></p>
+<p><strong>Step 3</strong>. Enter your website name, URL, and other details as described below.</p>
+<p><img src="https://app.chatwoot.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBOEJTVHc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--15de72d163b99b8c4c03979f6cf65ceaa0890c40/website%20channel%20settings%20in%20chatwoot.png" alt="" /></p>
+<p>The available fields are explained below.</p>
+<ol>
+<li>
+<p><strong>Website name</strong></p>
+<p>Enter your website's name. For e.g., Example Inc.</p>
+</li>
+<li>
+<p><strong>Website domain</strong></p>
+<p>Enter your website's URL. For e.g., <a href="http://www.example.com/"><code>www.example.com</code></a></p>
+</li>
+<li>
+<p><strong>Widget color</strong></p>
+<p>Click the pallet and select a color for your website live chat widget.</p>
+</li>
+<li>
+<p><strong>Welcome heading</strong></p>
+<p>Write a greeting message for your customers. For e.g., Hello there 👋</p>
+</li>
+<li>
+<p><strong>Welcome tagline</strong></p>
+<p>For e.g.,We are here to help you with your questions. Ask us anything, or share your feedback.</p>
+</li>
+<li>
+<p><strong>Enable/disable channel greeting</strong></p>
+<p>Enable to Send Greeting message when customer starts conversation</p>
+</li>
+<li>
+<p><strong>Channel greeting message</strong></p>
+<p>Give a greeting to start the conversation. For e.g., Hi. How can we help you?</p>
+</li>
+</ol>
+<p>Once all details are entered, click the “Create Inbox” Button.</p>
+<p><strong>Step 4</strong>. &quot;Add agents&quot; to your website inbox.</p>
+<p><img src="https://app.chatwoot.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBK1ZTVHc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--bc3650f3167675552f06e58f14243f29159d3716/adding%20agents%20to%20inbox.png" alt="" /></p>
+<p>The conversations will be routed to agents only if they are associated with the inbox. Even if you are an Administrator, you need to add yourself as an agent to the Inbox to see the Inbox on your screen.</p>
+<p>Select the Agents from the drop-down and click on Add agents. If agents have not been added, follow the steps to <a href="https://app.chatwoot.com/hc/chatwoot-user-guide-cloud-version/en/setup-account/463">add agents</a>.</p>
+<p><strong>Step 5</strong>. Hooray! You have successfully created a website inbox. Now, add the widget to your website.</p>
+<p>Copy and paste the code snippet shown on the page to your website and start supporting your customers. You can click on the Copy button to copy and then <a href="https://www.chatwoot.com/docs/user-guide/setting-up-chatwootwidget#root-file-of-website">paste in the root file</a> of your website.</p>
+<p><img src="https://app.chatwoot.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBdzlUVHc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--2de82601616d737879b126aa57ef963e368dfaa1/website%20inbox%20is%20ready.png" alt="" /></p>
+<p>If you click the &quot;<strong>More settings</strong>&quot; Button, you will be taken to the Additional Settings for Inbox. If you click on the &quot;<strong>Take me there</strong>&quot; button, you will be taken to the newly created Inbox.</p>
+<p><strong>Step 6</strong>. If you want to update the agents with access to the inbox, go to Settings → Inboxes. You will be able to see your website inbox listed there. Click on Settings. You will be able to see the code as well as the list of agents who have access to the inbox.</p>
+<p><img src="https://app.chatwoot.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBeUpUVHc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--d927267e1314006286bb481ac4cfad56640250c4/website%20settings.png" alt="" /></p>
+<h2>Complete the website inbox setup</h2>
+<p>You already have a functional website inbox. Let's take a look at the additional Inbox settings.<a href="https://www.chatwoot.com/docs/product/channels/live-chat/create-website-channel#additional-inbox-settings" title="Direct link to heading">​</a></p>
+<p>On your Inboxes screen, click the gear icon to reach the Settings page. You will see the following screen:</p>
+<h3>Settings tab</h3>
+<p><img src="https://app.chatwoot.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBekJUVHc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--217e87f08cc9fedfd4f013077a28a7c0c7f1b3c0/updating%20website%20settings.png" alt="" /></p>
+<p>Scroll down to see more settings, where you can set up the various notifications you would like to receive when your website inbox starts functioning.</p>
+<p><img src="https://app.chatwoot.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBelZUVHc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--c57a9e3df4574d12a56cfcf79567f2702a7719a8/updating%20more%20website%20settings.png" alt="" /></p>
+<p>Here are a couple of examples for your understanding:</p>
+<p><strong>Enable email collect box</strong> is enabled by default. This means an automatic message to collect the e-mail id will be displayed once the customer starts a conversation. The customer/end user will receive a prompt to enter an e-mail id.</p>
+<p><strong>Enable CSAT</strong>. Once you enable this, your Customer Satisfaction survey will be launched every time a ticket is resolved. The CSAT results can be viewed later in the Reports section.</p>
+<p>Click the &quot;<strong>Update</strong>&quot; button to save the changes you have made.</p>
+<h3>Collaborators tab<a href="https://www.chatwoot.com/docs/product/channels/live-chat/create-website-channel#collaborators-tab" title="Direct link to heading"><strong>​</strong></a></h3>
+<p>Click on the &quot;Collaborators&quot; tab.</p>
+<p>Here, you can add Agents to the Inbox or delete Agents already added in the Inbox. You can also enable or disable the automatic assignment of new conversations to the agents added to this inbox.</p>
+<p><img src="https://app.chatwoot.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBMEZUVHc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--fb59fd3384c40aa182e8025c2ce50dbdd412679a/collaborators%20in%20website%20inbox.png" alt="" /></p>
+<p>Click on <code>Update</code> to save the changes.</p>
+<h3>Business Hours tab<a href="https://www.chatwoot.com/docs/product/channels/live-chat/create-website-channel#business-hours-tab" title="Direct link to heading"><strong>​</strong></a></h3>
+<p>Click on the &quot;Business Hours&quot; tab. In this section, you can set the working hours of your team.</p>
+<p><img src="https://app.chatwoot.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBMGxUVHc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--67f7632d1b08f2600a7e9e5b57437925dbbe8d8e/website%20business%20hours%20setting.png" alt="" /></p>
+<p>Check the check box for <code>Enable business availability for this inbox</code> if you have well-defined business hours. Once the box is checked, the a new section will open up, like shown below. You can write your message to be displayed to the customer during OFF business hours.</p>
+<p><strong>Note:</strong> <em>When Captain is enabled on an inbox, the unavailability message is automatically suppressed. Captain will handle conversations directly, even outside business hours. Unavailability message will only be sent if Captain hands off the conversation to a human agent or if Captain is not configured for the inbox.</em></p>
+<p>You can also select the available business hours for each day of the week, along with the proper time zone.</p>
+<p><img src="https://app.chatwoot.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBMUJUVHc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--b0121cc8955abbafb5ba02f2571be6512cf8e95d/business%20hour%20settings%20in%20chatwoot.png" alt="" /></p>
+<p>Click on the <code>Update Business Hour Setting</code> Button.</p>
+<h3>Pre Chat Form tab<a href="https://www.chatwoot.com/docs/product/channels/live-chat/create-website-channel#pre-chat-form-tab" title="Direct link to heading">​</a></h3>
+<p>Click on the &quot;Pre Chat Form&quot; tab.</p>
+<p>With this, you can <a href="https://www.chatwoot.com/blog/pre-chat-form-automations/">collect information about your customers</a> as soon as they enter your live chat window/website widget. You can use this to collect name, e-mail address, and more before beginning the chat.</p>
+<p><img src="https://app.chatwoot.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBMXBUVHc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--44b3215e97ab368f518d0edc68540dee5ad8c977/pre%20chat%20form%20settings%20in%20chatwoot.png" alt="" /></p>
+<p>The fields as seen are explained below:</p>
+<ol>
+<li>
+<p>Enable pre chat form</p>
+<p>Select Yes or No. Yes, if you want to use the prechat form. No if you're going to keep it disabled.</p>
+</li>
+<li>
+<p>Pre Chat Message</p>
+<p>Write a message to start a conversation with the customer. For e.g., Hi, We need some information to serve you better.</p>
+</li>
+<li>
+<p>Pre chat form fields</p>
+<p>Check the needed ones.<br />
+<strong>Imp:</strong> &quot;Name,&quot; &quot;Email&quot; and &quot;Phone&quot; are the only standard attributes for the pre chat form. The other fields are created through custom attributes. If you need custom fields in your form, <a href="https://app.chatwoot.com/hc/chatwoot-user-guide-cloud-version/en/features-explained/470">create them as custom attributes</a> first.</p>
+</li>
+</ol>
+<p>Click the &quot;Update&quot; button. Pre Chat Form is enabled now.</p>
+<h3>Configuration tab<a href="https://www.chatwoot.com/docs/product/channels/live-chat/create-website-channel#configuration-tab" title="Direct link to heading">​</a></h3>
+<p>Click on the “Configuration” tab. You can find the code snippet to be copied to the website here.</p>
+<p><img src="https://app.chatwoot.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBOEJUVHc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--9d1f59b59a73fa8c2b9b2bb5d43628d9aee98b5b/configuration%20settings%20tab%20in%20website%20inbox.png" alt="" /></p>
+<p>You can click on the <code>Copy</code> button to copy the code and <a href="https://www.chatwoot.com/docs/user-guide/setting-up-chatwootwidget#root-file-of-website">paste it into the root file</a> of your website.</p>
+<h3>Widget Builder tab<a href="https://www.chatwoot.com/docs/product/channels/live-chat/create-website-channel#widget-builder-tab" title="Direct link to heading"><strong>​</strong></a></h3>
+<p>You can customize your web widget with simple settings given on this page. You will be able to see your changes live.</p>
+<p><img src="https://app.chatwoot.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBOGxUVHc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--b7cc5f2ecd054b45fed9f15da31a074dfb8df860/chatwoot&#x27;s%20web%20widget%20builder.png" alt="" /></p>
+
+  </article>
+  <div class="flex-1" id="cw-hc-toc"></div>
+</div>
+<style>
+  .article-content li > p {
+    margin: 0;
+  }
+</style>
+
+      </main>
+    </div>
+    <script>
+      (function() {
+        let viewTracked = false;
+        const trackView = function() {
+          if (!viewTracked) {
+            viewTracked = true;
+            const img = new Image();
+            img.src = 'https://chatwoot.help/hc/user-guide/articles/1677580558-website-live-chat-settings-explained.png';
+          }
+        };
+        
+        const addTrackingListeners = function() {
+          const events = ['mouseenter', 'touchstart', 'focus'];
+          events.forEach(event => {
+            document.body.addEventListener(event, function() {
+              setTimeout(trackView, 5000);
+            }, { once: true });
+          });
+        };
+        addTrackingListeners();
+      })();
+    </script>
+  <script defer src="https://static.cloudflareinsights.com/beacon.min.js/v67327c56f0bb4ef8b305cae61679db8f1769101564043" integrity="sha512-rdcWY47ByXd76cbCFzznIcEaCN71jqkWBBqlwhF1SY7KubdLKZiEGeP7AyieKZlGP9hbY/MhGrwXzJC/HulNyg==" data-cf-beacon='{"version":"2024.11.0","token":"7fea5c869aa34b1a9387150586287aae","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+  <style>
+  html.dark {
+    --dynamic-portal-bg: color-mix(in srgb, #1462A8 20%, black);
+    --dynamic-portal-bg-gradient: linear-gradient(to bottom, transparent, #151718);
+    --dynamic-hover-bg-color: color-mix(in srgb, #1462A8 5%, #1B1B1B);
+  }
+
+  html.light {
+    --dynamic-portal-bg: color-mix(in srgb, #1462A8 20%, white);
+    --dynamic-portal-bg-gradient: linear-gradient(to bottom, transparent, white);
+    --dynamic-hover-bg-color: color-mix(in srgb, #1462A8 5%, #F9F9F9);
+  }
+
+  /* Portal background */
+  #portal-bg {
+    background: var(--dynamic-portal-bg);
+  }
+  /* Portal background gradient */
+  #portal-bg-gradient {
+    background-image: var(--dynamic-portal-bg-gradient);
+  }
+  /* Category block item hover color */
+  #category-item:hover {
+    background-color: var(--dynamic-hover-bg-color);
+  }
+
+  /* Header section */
+  #header-action-button:hover,
+  #toggle-appearance:hover,
+  #toggle-theme-button:hover {
+    color: var(--dynamic-hover-color);
+    stroke: var(--dynamic-hover-color);
+  }
+  #category-block:hover {
+    border-color: var(--dynamic-hover-color);
+  }
+  #category-block:hover #category-name  {
+    color: var(--dynamic-hover-color);
+  }
+  </style>
+
+  <script>
+    window.portalConfig = {
+      portalSlug: 'user-guide',
+      portalColor: '#1462A8',
+      theme: '',
+      customDomain: 'www.chatwoot.com',
+      hostURL: 'https://app.chatwoot.com',
+      localeCode: 'en',
+      searchTranslations: {
+        searchPlaceholder: 'Search for article by title or body...',
+        emptyPlaceholder: 'No results found.',
+        loadingPlaceholder: 'Searching...',
+        resultsTitle: 'Search results',
+      },
+      isPlainLayoutEnabled: 'false',
+      tocHeader: 'On this page'
+    };
+  </script>
+  
+    <script>
+      (function(d,t) {
+        var BASE_URL="https://app.chatwoot.com";
+        var g=d.createElement(t),s=d.getElementsByTagName(t)[0];
+        g.src=BASE_URL+"/packs/js/sdk.js";
+        g.async = true;
+        s.parentNode.insertBefore(g,s);
+        g.onload=function(){
+          window.chatwootSDK.run({
+            websiteToken: '4cWzuf9i9jxN9tbnv8K9STKU',
+            baseUrl: BASE_URL
+          })
+        }
+      })(document,"script");
+    </script>
+    
+</html>

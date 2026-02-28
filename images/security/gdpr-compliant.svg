@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 180" fill="none">
+  <!-- Background rectangle with rounded corners -->
+  <rect x="0" y="0" width="140" height="180" rx="16" ry="16" fill="#003F7F"/>
+
+  <!-- Bottom dark section -->
+  <rect x="0" y="120" width="140" height="60" rx="16" ry="16" fill="#1F2937"/>
+  <rect x="0" y="120" width="140" height="44" fill="#1F2937"/>
+
+  <!-- EU Stars in proper circular arrangement (12 stars) - 5-pointed stars -->
+  <!-- Star at 12 o'clock position -->
+  <g transform="translate(70 25)">
+    <polygon points="0,-6 1.7,-1.8 5.4,-1.8 2.2,0.6 3.4,4.8 0,3 -3.4,4.8 -2.2,0.6 -5.4,-1.8 -1.7,-1.8" fill="#FFDD00"/>
+  </g>
+
+  <!-- Star at 1 o'clock position -->
+  <g transform="translate(87 30)">
+    <polygon points="0,-6 1.7,-1.8 5.4,-1.8 2.2,0.6 3.4,4.8 0,3 -3.4,4.8 -2.2,0.6 -5.4,-1.8 -1.7,-1.8" fill="#FFDD00"/>
+  </g>
+
+  <!-- Star at 2 o'clock position -->
+  <g transform="translate(100 41)">
+    <polygon points="0,-6 1.7,-1.8 5.4,-1.8 2.2,0.6 3.4,4.8 0,3 -3.4,4.8 -2.2,0.6 -5.4,-1.8 -1.7,-1.8" fill="#FFDD00"/>
+  </g>
+
+  <!-- Star at 3 o'clock position -->
+  <g transform="translate(105 58)">
+    <polygon points="0,-6 1.7,-1.8 5.4,-1.8 2.2,0.6 3.4,4.8 0,3 -3.4,4.8 -2.2,0.6 -5.4,-1.8 -1.7,-1.8" fill="#FFDD00"/>
+  </g>
+
+  <!-- Star at 4 o'clock position -->
+  <g transform="translate(100 75)">
+    <polygon points="0,-6 1.7,-1.8 5.4,-1.8 2.2,0.6 3.4,4.8 0,3 -3.4,4.8 -2.2,0.6 -5.4,-1.8 -1.7,-1.8" fill="#FFDD00"/>
+  </g>
+
+  <!-- Star at 5 o'clock position -->
+  <g transform="translate(87 86)">
+    <polygon points="0,-6 1.7,-1.8 5.4,-1.8 2.2,0.6 3.4,4.8 0,3 -3.4,4.8 -2.2,0.6 -5.4,-1.8 -1.7,-1.8" fill="#FFDD00"/>
+  </g>
+
+  <!-- Star at 6 o'clock position -->
+  <g transform="translate(70 91)">
+    <polygon points="0,-6 1.7,-1.8 5.4,-1.8 2.2,0.6 3.4,4.8 0,3 -3.4,4.8 -2.2,0.6 -5.4,-1.8 -1.7,-1.8" fill="#FFDD00"/>
+  </g>
+
+  <!-- Star at 7 o'clock position -->
+  <g transform="translate(53 86)">
+    <polygon points="0,-6 1.7,-1.8 5.4,-1.8 2.2,0.6 3.4,4.8 0,3 -3.4,4.8 -2.2,0.6 -5.4,-1.8 -1.7,-1.8" fill="#FFDD00"/>
+  </g>
+
+  <!-- Star at 8 o'clock position -->
+  <g transform="translate(40 75)">
+    <polygon points="0,-6 1.7,-1.8 5.4,-1.8 2.2,0.6 3.4,4.8 0,3 -3.4,4.8 -2.2,0.6 -5.4,-1.8 -1.7,-1.8" fill="#FFDD00"/>
+  </g>
+
+  <!-- Star at 9 o'clock position -->
+  <g transform="translate(35 58)">
+    <polygon points="0,-6 1.7,-1.8 5.4,-1.8 2.2,0.6 3.4,4.8 0,3 -3.4,4.8 -2.2,0.6 -5.4,-1.8 -1.7,-1.8" fill="#FFDD00"/>
+  </g>
+
+  <!-- Star at 10 o'clock position -->
+  <g transform="translate(40 41)">
+    <polygon points="0,-6 1.7,-1.8 5.4,-1.8 2.2,0.6 3.4,4.8 0,3 -3.4,4.8 -2.2,0.6 -5.4,-1.8 -1.7,-1.8" fill="#FFDD00"/>
+  </g>
+
+  <!-- Star at 11 o'clock position -->
+  <g transform="translate(53 30)">
+    <polygon points="0,-6 1.7,-1.8 5.4,-1.8 2.2,0.6 3.4,4.8 0,3 -3.4,4.8 -2.2,0.6 -5.4,-1.8 -1.7,-1.8" fill="#FFDD00"/>
+  </g>
+
+  <!-- Padlock icon in center -->
+  <g transform="translate(70 58)">
+    <!-- Lock body -->
+    <rect x="-10" y="-3" width="20" height="15" rx="2" ry="2" fill="#FFFFFF"/>
+    <!-- Lock shackle -->
+    <path d="M-7 -3 C-7 -10 -4 -14 0 -14 C4 -14 7 -10 7 -3"
+          stroke="#FFFFFF" stroke-width="3" fill="none" stroke-linecap="round"/>
+  </g>
+
+  <!-- GDPR text -->
+  <text
+    x="70"
+    y="145"
+    text-anchor="middle"
+    fill="#FFFFFF"
+    font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif"
+    font-size="18"
+    font-weight="700"
+    letter-spacing="1"
+  >GDPR</text>
+
+  <!-- COMPLIANT text -->
+  <text
+    x="70"
+    y="162"
+    text-anchor="middle"
+    fill="#FFFFFF"
+    font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif"
+    font-size="11"
+    font-weight="600"
+    letter-spacing="1"
+  >COMPLIANT</text>
+</svg>

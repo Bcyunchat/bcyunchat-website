@@ -1,0 +1,1496 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+@font-face { font-family: 'Haskoy'; src: url('../../../../_nuxt/Haskoy-Regular.DOSYiNbJ.woff2') format('woff2'); font-weight: 400; }
+@font-face { font-family: 'Haskoy'; src: url('../../../../_nuxt/Haskoy-Medium.Dwq4AwOr.woff2') format('woff2'); font-weight: 500; }
+@font-face { font-family: 'Haskoy'; src: url('../../../../_nuxt/Haskoy-SemiBold.lXw-4p4_.woff2') format('woff2'); font-weight: 600; }
+@font-face { font-family: 'Haskoy'; src: url('../../../../_nuxt/Haskoy-Light.CVyuZxxZ.woff2') format('woff2'); font-weight: 300; }
+body { font-family: 'Haskoy', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
+</style>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="initial-scale=1">
+    <meta name= "turbolinks-cache-control" content= "no-cache">
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    
+    <script src="https://d3smg0hrzo6i7w.cloudfront.net/vite/assets/portal-BcTZYISb.js" crossorigin="anonymous" type="module"></script><link rel="modulepreload" href="https://d3smg0hrzo6i7w.cloudfront.net/vite/assets/_commonjsHelpers-BosuxZz1.js" as="script" crossorigin="anonymous">
+<link rel="modulepreload" href="https://d3smg0hrzo6i7w.cloudfront.net/vite/assets/_plugin-vue_export-helper-Ct0-attb.js" as="script" crossorigin="anonymous">
+<link rel="modulepreload" href="https://d3smg0hrzo6i7w.cloudfront.net/vite/assets/vue-dompurify-html-B9EYdvnm.js" as="script" crossorigin="anonymous">
+<link rel="modulepreload" href="https://d3smg0hrzo6i7w.cloudfront.net/vite/assets/module-Cu2JgH9m.js" as="script" crossorigin="anonymous">
+<link rel="modulepreload" href="https://d3smg0hrzo6i7w.cloudfront.net/vite/assets/utils.esm-CRXih5GK.js" as="script" crossorigin="anonymous">
+<link rel="modulepreload" href="https://d3smg0hrzo6i7w.cloudfront.net/vite/assets/useKeyboardNavigableList-D8YsYd7t.js" as="script" crossorigin="anonymous">
+<link rel="modulepreload" href="https://d3smg0hrzo6i7w.cloudfront.net/vite/assets/colorHelper-DkkSNPxc.js" as="script" crossorigin="anonymous">
+<link rel="modulepreload" href="https://d3smg0hrzo6i7w.cloudfront.net/vite/assets/Icon-2QukDJBp.js" as="script" crossorigin="anonymous"><link rel="stylesheet" href="https://d3smg0hrzo6i7w.cloudfront.net/vite/assets/portal-CaFWQ8AG.css" media="screen" />
+    <style>
+      .appearance-menu[data-current-theme="system"] .check-mark-icon:is(.light-theme, .dark-theme),
+      .appearance-menu[data-current-theme="dark"] .check-mark-icon:is(.light-theme, .system-theme),
+      .appearance-menu[data-current-theme="light"] .check-mark-icon:is(.dark-theme, .system-theme) {
+        display: none;
+      }
+    </style>
+    <meta name="csrf-param" content="authenticity_token" />
+<meta name="csrf-token" content="MbE-YhVc0m6msT7xQBvJF5pyhdOVaTv6Y6FPnG8UrATuNIZMwrGIQJlJW0MVTVALqISSqwWrD3Ygvkv0EDUe4g" />
+        <title>Features explained | User Guide | Chatwoot</title>
+  <meta name="title" content="Features explained | User Guide | Chatwoot">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="og:image" content="https://gen-img-cdn.chatwoot.com/og?clientRef=cw-content&title=Features+explained&portalName=User+Guide+%7C+Chatwoot">
+    <meta property="og:image" content="https://gen-img-cdn.chatwoot.com/og?clientRef=cw-content&title=Features+explained&portalName=User+Guide+%7C+Chatwoot">
+    <meta name="twitter:image" content="https://gen-img-cdn.chatwoot.com/og?clientRef=cw-content&title=Features+explained&portalName=User+Guide+%7C+Chatwoot">
+
+    
+      <link rel="icon" href="/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBNEVwb0E9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--947d794f0cacca7844edffb4faf94798049ed9cb/square.png">
+
+
+    <script>
+      if (localStorage.theme === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+        // we can use document.body here but that would mean pushing this script inside the body
+        // since the body is not created yet. This is done to avoid FOUC, at a tiny cost of Time to Interactive
+        document.documentElement.classList.add('dark')
+      } else {
+        document.documentElement.classList.remove('dark')
+        document.documentElement.classList.add('light')
+      }
+    </script>
+  </head>
+  <body>
+    <div id="portal" class="antialiased">
+      <main class="flex flex-col min-h-screen bg-white main-content dark:bg-slate-900" role="main">
+          <header class="sticky top-0 z-50 w-full bg-white shadow-sm dark:bg-slate-900">
+  <nav class="hidden sm:flex max-w-5xl px-4 mx-auto md:px-8" aria-label="Top">
+    <div class="flex items-center w-full py-5 overflow-hidden">
+      <a href="/hc/user-guide/en" class="flex items-center min-w-0 h-10">
+          <img src="/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBNEVwb0E9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--947d794f0cacca7844edffb4faf94798049ed9cb/square.png" class="w-auto h-10 ltr:mr-2 rtl:ml-2" draggable="false" />
+        <span class="text-lg font-semibold text-slate-900 truncate dark:text-white hidden lg:block">User Guide | Chatwoot</span>
+      </a>
+    </div>
+
+    <div class="flex items-center justify-between gap-2 sm:gap-5">
+        <div class="px-1 py-2 ltr:ml-8 rtl:mr-8 cursor-pointer block">
+          <div class="flex-grow flex-shrink-0">
+            <a id="header-action-button" target="_blank" rel="noopener noreferrer nofollow" href="https://www.chatwoot.com/" class="flex flex-row items-center gap-1 text-sm font-medium whitespace-nowrap text-slate-800 dark:text-slate-100 stroke-slate-700 dark:stroke-slate-200">
+              <svg width="15" height="16" viewBox="0 0 15 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M6.5 3H3.5C2.94772 3 2.5 3.44772 2.5 4V12C2.5 12.5523 2.94772 13 3.5 13H11.5C12.0523 13 12.5 12.5523 12.5 12V9" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M9.5 3H12.3C12.4105 3 12.5 3.08954 12.5 3.2V6" stroke-linecap="round"/>
+<path d="M12 3.5L6 9.5" stroke-width="1.2" stroke-linecap="round"/>
+</svg>
+
+              Website
+            </a>
+          </div>
+        </div>
+
+      <div class="relative flex-grow flex-shrink-0 px-1 py-2 cursor-pointer">
+        <button id="toggle-appearance" class="flex justify-between min-w-[76px] flex-row items-center stroke-slate-700 dark:stroke-slate-200 text-slate-800 dark:text-slate-100 gap-1" type="button">
+          <div data-theme="system" class="flex-row items-center gap-1 theme-button hidden">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 4H4C3.44772 4 3 4.44773 3 5.00002V10.0001C3 10.5524 3.44772 11.0002 4 11.0002H12C12.5523 11.0002 13 10.5524 13 10.0001V5.00002C13 4.44773 12.5523 4 12 4Z" stroke-width="1.00001" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M6 13H10" stroke-width="1.00001" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8 11V13" stroke-width="1.00001" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+            <span class="text-sm font-medium">System</span>
+          </div>
+          <div data-theme="light" class="flex-row items-center gap-1 theme-button hidden">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M8.0001 10.3998C9.32559 10.3998 10.4001 9.32529 10.4001 7.99982C10.4001 6.67436 9.32559 5.59985 8.0001 5.59985C6.67462 5.59985 5.6001 6.67436 5.6001 7.99982C5.6001 9.32529 6.67462 10.3998 8.0001 10.3998Z" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8 2V3.19998" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8 12.8V14" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M3.75806 3.75781L4.60406 4.6038" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M11.396 11.3958L12.242 12.2417" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M2 7.99976H3.2" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M12.8 7.99976H14.0001" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4.60406 11.3958L3.75806 12.2417" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M12.242 3.75781L11.396 4.6038" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+            <span class="text-sm font-medium">Light</span>
+          </div>
+          <div data-theme="dark" class="flex-row items-center gap-1 theme-button hidden">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M8 3C7.33696 3.66304 6.96447 4.56232 6.96447 5.5C6.96447 6.43768 7.33696 7.33696 8 8C8.66304 8.66304 9.56232 9.03553 10.5 9.03553C11.4377 9.03553 12.337 8.66304 13 8C13 8.9889 12.7068 9.9556 12.1573 10.7778C11.6079 11.6001 10.827 12.241 9.91342 12.6194C8.99979 12.9978 7.99446 13.0969 7.02455 12.9039C6.05465 12.711 5.16373 12.2348 4.46447 11.5355C3.76521 10.8363 3.289 9.94535 3.09608 8.97545C2.90315 8.00555 3.00217 7.00021 3.3806 6.08658C3.75904 5.17295 4.39991 4.39206 5.22215 3.84265C6.0444 3.29324 7.01109 3 8 3Z" stroke-width="1.11111" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+            <span class="text-sm font-medium">Dark</span>
+          </div>
+          <div class="flex items-center px-1 pointer-events-none">
+            <svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M3 4.5L6 7.5L9 4.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+          </div>
+        </button>
+        <div id="appearance-dropdown" 
+             data-current-theme="" 
+             class="appearance-menu absolute hidden flex-col w-32 h-auto bg-white border border-solid rounded dark:bg-slate-900 top-9 ltr:right-1 rtl:left-1 border-slate-100 dark:border-slate-800 shadow-lg transition-all duration-200 ease-out opacity-0 scale-95 data-[dropdown-open=true]:opacity-100 data-[dropdown-open=true]:scale-100 data-[dropdown-open=true]:flex" 
+             aria-hidden="true" 
+             data-dropdown="appearance-dropdown">
+          <button class="desktop-theme-button flex flex-row items-center justify-between gap-1 px-2 py-2 border-b border-solid border-slate-100 dark:border-slate-800 stroke-slate-700 dark:stroke-slate-200 text-slate-800 dark:text-slate-100 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors" data-theme="system">
+            <div class="flex flex-row items-center gap-1">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 4H4C3.44772 4 3 4.44773 3 5.00002V10.0001C3 10.5524 3.44772 11.0002 4 11.0002H12C12.5523 11.0002 13 10.5524 13 10.0001V5.00002C13 4.44773 12.5523 4 12 4Z" stroke-width="1.00001" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M6 13H10" stroke-width="1.00001" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8 11V13" stroke-width="1.00001" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+              <span class="text-xs font-medium">System</span>
+            </div>
+            <span class="check-mark-icon system-theme">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M12.2121 5L5.87879 11.3333L3 8.45455" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+            </span>
+          </button>
+          <button class="desktop-theme-button flex flex-row items-center justify-between gap-1 px-2 py-2 border-b border-solid border-slate-100 dark:border-slate-800 stroke-slate-700 dark:stroke-slate-200 text-slate-800 dark:text-slate-100 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors" data-theme="light">
+            <div class="flex flex-row items-center gap-1">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M8.0001 10.3998C9.32559 10.3998 10.4001 9.32529 10.4001 7.99982C10.4001 6.67436 9.32559 5.59985 8.0001 5.59985C6.67462 5.59985 5.6001 6.67436 5.6001 7.99982C5.6001 9.32529 6.67462 10.3998 8.0001 10.3998Z" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8 2V3.19998" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8 12.8V14" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M3.75806 3.75781L4.60406 4.6038" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M11.396 11.3958L12.242 12.2417" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M2 7.99976H3.2" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M12.8 7.99976H14.0001" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4.60406 11.3958L3.75806 12.2417" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M12.242 3.75781L11.396 4.6038" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+              <span class="text-xs font-medium">Light</span>
+            </div>
+            <span class="check-mark-icon light-theme">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M12.2121 5L5.87879 11.3333L3 8.45455" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+            </span>
+          </button>
+          <button class="desktop-theme-button flex flex-row items-center justify-between gap-1 px-2 py-2 stroke-slate-700 dark:stroke-slate-200 text-slate-800 dark:text-slate-100 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors rounded-b" data-theme="dark">
+            <div class="flex flex-row items-center gap-1">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M8 3C7.33696 3.66304 6.96447 4.56232 6.96447 5.5C6.96447 6.43768 7.33696 7.33696 8 8C8.66304 8.66304 9.56232 9.03553 10.5 9.03553C11.4377 9.03553 12.337 8.66304 13 8C13 8.9889 12.7068 9.9556 12.1573 10.7778C11.6079 11.6001 10.827 12.241 9.91342 12.6194C8.99979 12.9978 7.99446 13.0969 7.02455 12.9039C6.05465 12.711 5.16373 12.2348 4.46447 11.5355C3.76521 10.8363 3.289 9.94535 3.09608 8.97545C2.90315 8.00555 3.00217 7.00021 3.3806 6.08658C3.75904 5.17295 4.39991 4.39206 5.22215 3.84265C6.0444 3.29324 7.01109 3 8 3Z" stroke-width="1.11111" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+              <span class="text-xs font-medium">Dark</span>
+            </div>
+            <span class="check-mark-icon dark-theme">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M12.2121 5L5.87879 11.3333L3 8.45455" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+            </span>
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </nav>
+
+  <nav class="flex sm:hidden max-w-5xl px-4 mx-auto" aria-label="Mobile Top">
+    <div class="flex items-center justify-between w-full py-5">
+      <a href="/hc/user-guide/en" class="flex items-center min-w-0 h-10 text-lg font-semibold text-slate-900 dark:text-white">
+          <img src="/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBNEVwb0E9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--947d794f0cacca7844edffb4faf94798049ed9cb/square.png" class="w-auto h-10 ltr:mr-2 rtl:ml-2" draggable="false" />
+         <span class="text-lg font-semibold text-slate-900 truncate dark:text-white hidden">User Guide | Chatwoot</span>
+      </a>
+
+      <!-- Mobile Menu Component -->
+      
+<input type="checkbox" id="mobile-menu-toggle" class="peer/menu hidden" />
+
+<label for="mobile-menu-toggle" class="relative p-2 text-slate-700 dark:text-slate-200 cursor-pointer z-[60] hover:bg-slate-100 dark:hover:bg-slate-800 rounded-lg transition-colors" aria-label="Toggle menu">
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+    <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 12h16M4 6h16M4 18h16"/>
+</svg>
+
+</label>
+
+<div class="fixed inset-0 z-[1000] invisible select-none opacity-0 peer-checked/menu:visible peer-checked/menu:opacity-100 transition-all duration-300 sm:hidden">
+  <div class="w-full h-full bg-white dark:bg-slate-900 shadow-xl transition-transform duration-300 ease-out">
+    <div class="flex flex-col h-full">
+      <div class="flex items-center justify-end py-5 px-4 border-b border-slate-100 dark:border-slate-800">
+        <label for="mobile-menu-toggle" class="p-2 text-slate-700 dark:text-slate-200 cursor-pointer hover:bg-slate-100 dark:hover:bg-slate-800 rounded-lg transition-colors" aria-label="Close menu">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+    <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18 6L6 18M6 6l12 12"/>
+</svg>
+
+        </label>
+      </div>
+
+      <div class="flex-1 overflow-y-auto px-5 pb-5 pt-2 flex flex-col gap-4">
+
+        <!-- Theme Switcher Section -->
+        <div class="flex flex-col gap-2">
+          <h3 class="text-base font-medium text-slate-700 dark:text-slate-300 my-2">
+            Appearance
+          </h3>
+          <div id="mobile-appearance-dropdown" data-current-theme="" class="appearance-menu space-y-1">
+            <button class="mobile-theme-button group flex items-center gap-3 justify-start w-full py-2 hover:text-slate-700 dark:hover:text-slate-200 text-slate-800 dark:text-slate-100 transition-colors stroke-slate-800 dark:stroke-slate-100" data-theme="system">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 4H4C3.44772 4 3 4.44773 3 5.00002V10.0001C3 10.5524 3.44772 11.0002 4 11.0002H12C12.5523 11.0002 13 10.5524 13 10.0001V5.00002C13 4.44773 12.5523 4 12 4Z" stroke-width="1.00001" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M6 13H10" stroke-width="1.00001" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8 11V13" stroke-width="1.00001" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+              <span class="text-lg font-medium">System</span>
+              <span class="check-mark-icon system-theme">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M12.2121 5L5.87879 11.3333L3 8.45455" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+              </span>
+            </button>
+            <button class="mobile-theme-button group flex items-center gap-3 justify-start w-full py-2 hover:text-slate-700 dark:hover:text-slate-200 text-slate-800 dark:text-slate-100 transition-colors stroke-slate-800 dark:stroke-slate-100" data-theme="light">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M8.0001 10.3998C9.32559 10.3998 10.4001 9.32529 10.4001 7.99982C10.4001 6.67436 9.32559 5.59985 8.0001 5.59985C6.67462 5.59985 5.6001 6.67436 5.6001 7.99982C5.6001 9.32529 6.67462 10.3998 8.0001 10.3998Z" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8 2V3.19998" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8 12.8V14" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M3.75806 3.75781L4.60406 4.6038" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M11.396 11.3958L12.242 12.2417" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M2 7.99976H3.2" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M12.8 7.99976H14.0001" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4.60406 11.3958L3.75806 12.2417" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M12.242 3.75781L11.396 4.6038" stroke-width="1.19999" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+              <span class="text-lg font-medium">Light</span>
+              <span class="check-mark-icon light-theme">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M12.2121 5L5.87879 11.3333L3 8.45455" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+              </span>
+            </button>
+            <button class="mobile-theme-button group flex items-center gap-3 justify-start py-2 hover:text-slate-700 dark:hover:text-slate-200 text-slate-800 dark:text-slate-100 transition-colors stroke-slate-800 dark:stroke-slate-100" data-theme="dark">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M8 3C7.33696 3.66304 6.96447 4.56232 6.96447 5.5C6.96447 6.43768 7.33696 7.33696 8 8C8.66304 8.66304 9.56232 9.03553 10.5 9.03553C11.4377 9.03553 12.337 8.66304 13 8C13 8.9889 12.7068 9.9556 12.1573 10.7778C11.6079 11.6001 10.827 12.241 9.91342 12.6194C8.99979 12.9978 7.99446 13.0969 7.02455 12.9039C6.05465 12.711 5.16373 12.2348 4.46447 11.5355C3.76521 10.8363 3.289 9.94535 3.09608 8.97545C2.90315 8.00555 3.00217 7.00021 3.3806 6.08658C3.75904 5.17295 4.39991 4.39206 5.22215 3.84265C6.0444 3.29324 7.01109 3 8 3Z" stroke-width="1.11111" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+              <span class="text-lg font-medium">Dark</span>
+              <span class="check-mark-icon dark-theme">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M12.2121 5L5.87879 11.3333L3 8.45455" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+              </span>
+            </button>
+          </div>
+        </div>
+
+
+        <!-- Locale Switcher -->
+
+        <span class="h-px bg-slate-100/70 dark:bg-slate-800/70 w-full"></span>
+
+        <!-- Homepage Link -->
+          <a href="https://www.chatwoot.com/" target="_blank" rel="noopener noreferrer nofollow" class="flex items-center gap-3 py-2 cursor-pointer stroke-slate-800 dark:stroke-slate-100 text-slate-800 dark:text-slate-100 hover:text-slate-700 dark:hover:text-slate-200 transition-colors">
+            <svg width="15" height="16" viewBox="0 0 15 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M6.5 3H3.5C2.94772 3 2.5 3.44772 2.5 4V12C2.5 12.5523 2.94772 13 3.5 13H11.5C12.0523 13 12.5 12.5523 12.5 12V9" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M9.5 3H12.3C12.4105 3 12.5 3.08954 12.5 3.2V6" stroke-linecap="round"/>
+<path d="M12 3.5L6 9.5" stroke-width="1.2" stroke-linecap="round"/>
+</svg>
+
+            <span class="text-lg font-medium">Visit website</span>
+          </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+    </div>
+  </nav>
+</header>
+
+        
+<div id="portal-bg" class="bg-white dark:bg-slate-900">
+  <div id="portal-bg-gradient" class="pt-8 pb-8 md:pt-14 md:pb-6">
+    <div class="flex flex-col px-4 md:px-8 max-w-5xl w-full mx-auto gap-6 false">
+  <div class="flex items-center flex-row">
+    <a
+      class="text-slate-500 dark:text-slate-200 text-sm gap-1 false hover:cursor-pointer leading-8 font-semibold"
+      href="/hc/user-guide/en"
+    >
+      Home
+    </a>
+    <span class="w-4 h-4 [&>svg]:w-3 [&>svg]:h-3 flex items-center justify-center text-xs text-slate-500 dark:text-slate-300"><svg
+  class="w-4 h-4 fill-current text-slate-500 dark:text-slate-400"
+  width="24"
+  height="24"
+  fill="none"
+  viewBox="0 0 24 24"
+  xmlns="http://www.w3.org/2000/svg">
+    <path
+      d="M8.47 4.22a.75.75 0 0 0 0 1.06L15.19 12l-6.72 6.72a.75.75 0 1 0 1.06 1.06l7.25-7.25a.75.75 0 0 0 0-1.06L9.53 4.22a.75.75 0 0 0-1.06 0Z"
+    />
+</svg>
+</span>
+    <span class="text-sm text-slate-800 dark:text-slate-100 font-semibold">Features explained</span>
+  </div>
+  <div class="flex justify-start flex-col items-start w-full gap-2">
+    <div class="flex flex-col gap-2">
+      <span class="text-4xl">📚</span>
+      <h1 class="text-3xl font-bold tracking-wide leading-[52.5px] text-slate-900 dark:text-white">
+        Features explained
+      </h1>
+    </div>
+    <div class="flex flex-row items-center gap-1">
+        <div class="flex flex-row items-center gap-1">
+    <div class="flex items-center ltr:flex-row rtl:flex-row-reverse -space-x-2">
+          <img src="https://app.chatwoot.com/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBd3FodGc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--d218a325af0ef45061eefd352f8efb9ac84275e8/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdCem9MWm05eWJXRjBTU0lKYW5CbFp3WTZCa1ZVT2hOeVpYTnBlbVZmZEc5ZlptbHNiRnNIYVFINk1BPT0iLCJleHAiOm51bGwsInB1ciI6InZhcmlhdGlvbiJ9fQ==--533c3ad7218e24c4b0e8f8959dc1953ce1d279b9/1707423736896.jpeg" alt="Pranav Raj" class="w-5 h-5 rounded-full border border-solid border-white dark:border-slate-900">
+
+          <img src="https://app.chatwoot.com/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBDZz09IiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--4a2c0c8e787a381c0a809905e7cb172d5a40f589/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdCem9MWm05eWJXRjBTU0lKYW5CbFp3WTZCa1ZVT2hOeVpYTnBlbVZmZEc5ZlptbHNiRnNIYVFINk1BPT0iLCJleHAiOm51bGwsInB1ciI6InZhcmlhdGlvbiJ9fQ==--533c3ad7218e24c4b0e8f8959dc1953ce1d279b9/73185.jpeg" alt="Sojan" class="w-5 h-5 rounded-full border border-solid border-white dark:border-slate-900">
+
+          <img src="https://app.chatwoot.com/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBK3I3U1E9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--1d9a53409ea46f46268a87cb4a0bc52e6344da35/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdCem9MWm05eWJXRjBTU0lJYW5CbkJqb0dSVlE2RTNKbGMybDZaVjkwYjE5bWFXeHNXd2RwQWZvdyIsImV4cCI6bnVsbCwicHVyIjoidmFyaWF0aW9uIn19--fabd060060e055c9dd6a8996dc0b9ef8a3776cf5/shivam.jpg" alt="Shivam Mishra" class="w-5 h-5 rounded-full border border-solid border-white dark:border-slate-900">
+
+    </div>
+
+
+    <span class="text-base font-medium text-slate-600 dark:text-slate-400">
+        By Pranav Raj
+         and 4 others
+    </span>
+  </div>
+
+      <span class="text-slate-600 dark:text-slate-400">•</span>
+      <span class="flex items-center text-base text-slate-600 dark:text-slate-400 font-medium">  12 articles
+</span>
+    </div>
+  </div>
+</div>
+
+  </div>
+</div>
+<section class="max-w-5xl w-full mx-auto px-4 md:px-8 py-6 flex flex-col items-center justify-center flex-grow">
+  <div class="w-full flex flex-col gap-6 flex-grow">
+    <div id="category-block" class="border border-solid border-slate-100 dark:border-slate-800 rounded-lg">
+      <a
+        class="p-4 text-slate-800 dark:text-slate-50 flex justify-between content-center hover:cursor-pointer"
+        href="/hc/user-guide/articles/1677496066-how-to-add-labels"
+      >
+        <div class="flex flex-col gap-5">
+          <div class="flex flex-col gap-1">
+            <h3 id="category-name" class="text-lg text-slate-900 tracking-[0.28px] dark:text-slate-50 font-semibold ">How to add labels?</h3>
+            <p class="text-base font-normal text-slate-600 dark:text-slate-200 line-clamp-1 break-all">Labels in Chatwoot can help you easily categorize and prioritize conversations, making it easier to manage your
+workflow. By assigning a label to a conversation from the chat&#39;s side panel, you can quickly identify the topic or
+status of the conversation.
+
+Labels are account-specific, which means you can use them to create custom workflows that are unique to your
+organization. You can also customize the colors of your labels to help differentiate them, and display them on the
+sidebar for easy filtering.
+
+To add labels, follow the steps described below.
+
+Step 1. Click on Settings on Chatwoot home screen. Go to Labels → Add Label button.
+
+Step 2. Start designing your own label. As you add more labels, try to give them meaningful names as well as different
+colours to maintain distinction and clarity.
+
+The fields are described below.
+
+1.  Label Name
+    
+    Assign a name for the label to identify the category. For e.g.,: Premium_Customer, deliver-issues, bugs are a few
+    commonly used labels.
+    
+    Note: Only alphabets, numbers, hyphens and underscores can be used to name your labels.
+
+2.  Description
+    
+    Write a short description to convey what the label represents. This will help your team members to understand the
+    labels easily. For e.g., A possible description for the label Premium_Customer is &quot;This customer&#39;s issue is to be
+    resolved on priority.&quot;
+
+3.  Color
+    
+    Select a colour for the label for easy identification. After selection, click on the small square again.
+
+4.  Checkbox to show label on sidebar
+    
+    Check this if you want the label to be displayed on the sidebar. This will help in easy identification of the
+    conversations.
+
+Step 3. Click on Create. The Label added successfully message will be displayed. New Label has been created.
+
+Continue to create as many labels as you need. Labels can be used across teams.
+
+How to modify or delete a label?
+
+Step 1. Open the list of your label from Settings → Labels. Locate the label you want to edit. Click the Edit button
+(pencil icon) if you want to edit it. Click the delete button (red cross icon) if you want to delete it.
+
+Step 2. If you are editing the label, you will see a modal with prefilled information. You can edit the label name and
+its description. Click on Edit to save the changes. Click on Cancel if you want to discard the changes.
+</p>
+          </div>
+          <span class="text-sm text-slate-600 dark:text-slate-400 font-medium flex items-center">Last updated on Aug 12, 2024</span>
+        </div>
+      </a>
+    </div>
+    <div id="category-block" class="border border-solid border-slate-100 dark:border-slate-800 rounded-lg">
+      <a
+        class="p-4 text-slate-800 dark:text-slate-50 flex justify-between content-center hover:cursor-pointer"
+        href="/hc/user-guide/articles/1677497472-how-to-use-agent-bots"
+      >
+        <div class="flex flex-col gap-5">
+          <div class="flex flex-col gap-1">
+            <h3 id="category-name" class="text-lg text-slate-900 tracking-[0.28px] dark:text-slate-50 font-semibold ">How to use Agent bots?</h3>
+            <p class="text-base font-normal text-slate-600 dark:text-slate-200 line-clamp-1 break-all">AgentBot can seamlessly integrate with your Chatwoot inbox as a customer query handling bot. With Chatwoot, you can
+easily connect your custom bot logic to conversation handling via AgentBot&#39;s API.
+
+By connecting AgentBot to your inbox, all new conversations will automatically be assigned a &#39;bot&#39; status. Chatwoot will
+send conversation events to your bot URL as webhook events, allowing AgentBot to respond through the Chatwoot API in
+real-time.
+
+How does the AgentBot work?
+
+Explained below in a typical workflow of an AgentBot.
+
+1.  The AgentBot receives events such as widget_triggered, message_created, and message_updated based on customer
+    interactions.
+
+2.  The AgentBot processes the received information to generate an appropriate response.
+
+3.  The AgentBot can also utilize external system APIs to gather additional customer information, such as order status
+    or booking triggers.
+
+4.  The AgentBot can utilize services such as Rasa, Dialogflow, or Lex for intent detection.
+
+5.  The AgentBot can post the generated response back into the widget by utilizing Chatwoot APIs such as message_create.
+
+6.  The AgentBot can toggle a conversation status to open to hand off the conversation to a human agent.
+
+7.  It continues to monitor open conversations to provide contextual information to the support agent.
+
+How does the Human-Agent handoff work?
+
+When an agent bot is connected to an inbox, conversations are created with a &quot;pending&quot; status, allowing it to triage the
+conversation before passing it on to a human agent. If the bot determines that a human agent&#39;s assistance is needed, it
+can use the conversation update API to change the status to &quot;open.&quot;
+
+Sometimes the agents would want to push back a conversation which was handed off, back again into the bot queue. Agents
+can return a handed-off conversation to the bot queue by changing the status back to &quot;pending”.
+
+How can I use the AgentBot?
+
+Listed below are a few examples.
+
+1.  Businesses with high volume customer support queries can utilize an AgentBot to authenticate and filter queries,
+    reducing the workload on human agents and improving the efficiency of customer support.
+
+2.  E-commerce websites can integrate the AgentBot with their existing databases, providing customers with real-time
+    updates on order and shipping status, as well as answering other related queries.
+
+3.  News and content websites can use the AgentBot to send recommendations to users via card messages.
+
+4.  Hotel and movie booking websites can use the AgentBot to handle bookings, reservations and answering related
+    queries, providing customers with a seamless and convenient booking experience.
+
+Examples
+
+1.  Hotel booking implementation using Dialogflow.
+
+2.  Example implementation using Rasa.
+
+Also, look into interesting ways to leverage bot-message types on Chatwoot.
+
+Creating agent bots
+
+How to create agent bots in your Chatwoot account?
+
+You can create agent bots from the account settings. Go to Settings -&gt; Bots. You will see an option like the one below.
+
+Click on &quot;Add Bot&quot; to create a new bot. You will see an option to provide a name, avatar and a webhook URL.
+
+How to connect an inbox to a bot?
+
+Open the inbox where you want to link the bot. In Bot Configuration, pick the bot that should manage the conversations.
+After you click Save, you’ll start getting webhook events each time a new conversation or message is created.
+
+For more details about the events that are supported in the webhooks, please visit the Webhook documentation here.
+</p>
+          </div>
+          <span class="text-sm text-slate-600 dark:text-slate-400 font-medium flex items-center">Last updated on May 02, 2025</span>
+        </div>
+      </a>
+    </div>
+    <div id="category-block" class="border border-solid border-slate-100 dark:border-slate-800 rounded-lg">
+      <a
+        class="p-4 text-slate-800 dark:text-slate-50 flex justify-between content-center hover:cursor-pointer"
+        href="/hc/user-guide/articles/1677498364-understanding-contacts"
+      >
+        <div class="flex flex-col gap-5">
+          <div class="flex flex-col gap-1">
+            <h3 id="category-name" class="text-lg text-slate-900 tracking-[0.28px] dark:text-slate-50 font-semibold ">Understanding Contacts</h3>
+            <p class="text-base font-normal text-slate-600 dark:text-slate-200 line-clamp-1 break-all">The &quot;Contacts&quot; section in Chatwoot serves as a database of end-users or customers with whom you have interacted via the
+Chatwoot widget. You can also upload contacts manually.
+
+To view the Contacts screen, click on the “Contacts” tab from the left-sidebar of your dashboard. This is what a typical
+contacts screen looks like:
+
+How to add contacts?
+
+Contacts can be added to the list in 3 ways, as explained in the following sections.
+
+Manual upload
+
+You can manually upload contacts to your Chatwoot customer database in two ways.
+
+1.  Add a single contact
+    
+    Step 1. On the Contacts screen, click on the “New Contact” button from the top-right corner.
+    
+    Step 2. Start filling the contact details available with you. Click on “Submit”.
+
+2.  Import a database of contacts
+    
+    Step 1. On the Contacts screen, click on the “Import” button from the top-right corner.
+    
+    Step 2. Choose a CSV file from your system to upload it to the Chatwoot database. This is what a sample database
+    looks like:
+
+Pre-chat forms
+
+If you have a pre-chat form enabled, every time a customer gives their email and other details through it, Chatwoot will
+save them as a new contact.
+
+In the example shared above, Raji Nair will be autosaved as a contact when she fills the pre-chat form.
+
+Channel greeting
+
+Whenever a customer enters their email ID in the channel greeting message, it will be autosaved as a contact.
+
+Contacts grouped by labels
+
+You can filter your contacts by labels. Simply select a label from your list of “Tagged with”, as shown below.
+
+Sorting contacts
+
+To arrange your contacts, click the icon with two arrows in any column.
+
+The following explains the logic behind the sorting of each column’s label.
+
+  - Sorting by name: Sorts the list alphabetically.
+
+  - Sorting by email: Sorts the list alphabetically.
+
+  - Sorting by phone number: Orders the list in numerical order.
+
+  - Sorting by company name: Sorts the list alphabetically.
+
+  - Sorting by city: Sorts the list alphabetically.
+
+  - Sorting by country: Sorts the list alphabetically.
+
+  - Sorting by last activity: Sorts the list chronologically.
+
+Contact actions
+
+You can perform specific actions on a contact. To view these actions, click on the name of a contact. It will open a
+sidebar with the details of that contact and associated actions, as illustrated in the screenshot below.
+
+Action – Send a new message
+
+You can send outbound messages to a contact using the “New message” button as illustrated in the screenshot above.
+
+You can send outbound messages from your contact page to the following conversation channels.
+
+  - Website (only to HMAC identified contacts)
+
+  - Email
+
+  - SMS
+
+  - WhatsApp
+
+Contact Notes
+
+You can add notes and important information to a specific contact. You can use this to manually log a call, email, or
+meeting with the customer.
+
+To add notes:​
+
+1.  Click on Contacts menu item from the Chatwoot Dashboard.
+
+2.  Select a Contact from the list. (Click on the contact name)
+
+3.  Write down your note.
+
+4.  Click the &quot;Add&quot; button or press Cmd + Enter. Visit the individual contact page.
+
+You can also use rich text formatting on your notes and delete them as required.
+
+Filtering Contacts
+
+Use filters to group your contacts and categorize data. To start filtering contacts, follow the steps described below.
+
+Step 1. Click on the “Filter” button from the top of your contacts screen.
+
+Step 2. Select a filter from the dropdown and select “Equal to” or “Not equal to” as applicable.
+
+You can apply advanced filters to your contacts. The following filters are available:
+
+1.  Contact Name
+
+2.  Contact Email
+
+3.  Phone number
+
+4.  Contact Identifier
+
+5.  Country
+
+6.  City
+
+7.  Created at
+
+8.  Last activity
+
+9.  Custom attributes added to your account
+
+Step 3. Add more filters using AND / OR operators if you need to.
+
+Step 4. Press on “Submit” button. You will be redirected back to the Contacts screen, and you will see only the contacts
+that are qualified by your selected filters.
+
+Saving a filter as contact segment
+
+A filtered list of contacts shows an option to “Save Filter” at the top of your screen. Saving a filter can help you
+revisit it with a single click.
+
+Step 1. Click on the “Save filter” button.
+
+Step 2. Name your filter and click on the “Save filter” button. Here is an example:
+
+To access a contact segment later on, click on it from the sidebar of your contacts.
+
+Editing or reverting a filter
+
+To edit or clear the filters and go back to the original list, follow these steps:
+
+Step 1. Click on the “Filter” button.
+
+Step 2. The popup will open up. Here, you can edit the existing filters using the drop-downs. You can also add filters,
+or clear them all to revert to the original contacts list.
+
+Hit “Submit”.
+</p>
+          </div>
+          <span class="text-sm text-slate-600 dark:text-slate-400 font-medium flex items-center">Last updated on Feb 25, 2024</span>
+        </div>
+      </a>
+    </div>
+    <div id="category-block" class="border border-solid border-slate-100 dark:border-slate-800 rounded-lg">
+      <a
+        class="p-4 text-slate-800 dark:text-slate-50 flex justify-between content-center hover:cursor-pointer"
+        href="/hc/user-guide/articles/1677501325-how-to-create-saved-reply-templates-with-canned-responses"
+      >
+        <div class="flex flex-col gap-5">
+          <div class="flex flex-col gap-1">
+            <h3 id="category-name" class="text-lg text-slate-900 tracking-[0.28px] dark:text-slate-50 font-semibold ">How to create saved reply templates 
+with Canned Responses?</h3>
+            <p class="text-base font-normal text-slate-600 dark:text-slate-200 line-clamp-1 break-all">Canned responses let you save frequently sent messages as templates. Whenever you need to use a saved reply in a
+conversation, you can access canned responses by typing / followed by a shortcode.
+
+You can use canned responses to save replies to frequently asked questions, which will help reduce an agent&#39;s response
+time and productivity. All canned responses are available for all agents in the account.
+
+P.S. We have curated a bunch of editable, templated replies for you to create your Canned Responses with. Check it out.
+
+How to create a canned response?
+
+Any agent/admin in the account can create/modify a canned response. To add a new canned response, follow the steps
+described below.
+
+Step 1. From the sidebar, click on Settings → Canned Responses → Add canned response. By default, there are no canned
+responses available in the account.
+
+Step 2. A modal will open up, as shown below.
+
+The fields shown in the modal are described below.
+
+1.  Short Code
+    
+    Write a short code you can easily remember later to use. The minimum length required is 2 characters. Every
+    shortcode is unique.
+
+2.  Content
+    
+    Type in the message you want to save as a template.
+
+Once you enter the details, click the Submit button. If the request is successful, a message &quot;Canned Response added
+successfully&quot; will be displayed.
+
+How to modify or delete a canned response?
+
+Step 1. Open the list of your canned responses from Settings → Canned Responses. Locate the canned response you want to
+edit. Click the Edit button (pencil icon) if you want to edit it. Click the delete button (red cross icon) if you want
+to delete it.
+
+Step 2. If you are editing the canned response, you will see a modal with prefilled information. You can edit both the
+shortcode and the message. Click on Submit to save the changes. Click on Cancel if you want to discard the changes.
+
+How to use a canned response in a conversation?
+
+To access canned responses while you chat with a customer, enter / in the text editor. This will display a list of all
+the canned responses. You can choose from the list or simply type in the shortcode if you remember it. Then, press
+the Enter key, and your text editor will be populated with the reply.
+</p>
+          </div>
+          <span class="text-sm text-slate-600 dark:text-slate-400 font-medium flex items-center">Last updated on Aug 07, 2024</span>
+        </div>
+      </a>
+    </div>
+    <div id="category-block" class="border border-solid border-slate-100 dark:border-slate-800 rounded-lg">
+      <a
+        class="p-4 text-slate-800 dark:text-slate-50 flex justify-between content-center hover:cursor-pointer"
+        href="/hc/user-guide/articles/1677502327-how-to-create-and-use-custom-attributes"
+      >
+        <div class="flex flex-col gap-5">
+          <div class="flex flex-col gap-1">
+            <h3 id="category-name" class="text-lg text-slate-900 tracking-[0.28px] dark:text-slate-50 font-semibold ">How to create and use custom attributes?</h3>
+            <p class="text-base font-normal text-slate-600 dark:text-slate-200 line-clamp-1 break-all">Chatwoot allows you to track additional information about your conversations and contacts beyond the standard data
+attributes like name, email, and location. These additional pieces of information are called custom attributes and can
+be anything you want to track. Listed below are a few examples of custom attributes.
+
+  - Subscription plan
+
+  - Subscribed date
+
+  - Signup date
+
+  - Most ordered item
+
+  - Ordered product link
+
+  - Last transaction date
+
+Custom data attributes allow you to attach additional information to a conversation or customer, such as purchase
+history or account status. This information can be used to better understand and segment your customer base.
+
+The only difference between custom and standard attributes is standard data attributes automatically get updated.
+
+How to create a custom attribute?
+
+Step 1. Go to Settings → Custom Attributes. Click on the “Add Custom Attribute” button.
+
+Step 2. A modal will open up, asking details about the new custom attribute. Fill these details in. Here is an example:
+
+These are the inputs required to create the custom attribute:
+
+1.  Applies to
+    
+    Attribute type (Conversation/Contact).
+
+2.  Display name
+    
+    Act as a label while rendering custom attribute.
+
+3.  Key
+    
+    Unique identifier attached to the custom attribute.
+
+4.  Description
+    
+    Description of the custom attribute.
+
+5.  Type
+    
+    Text, Number, Link, Date, List, and Checkbox.
+
+Note: You cannot create a custom attribute with the same key twice in the account.
+
+Step 3. Once you enter the details, click the ”Create” button. If the request is successful, a message &quot;Custom attribute
+added successfully&quot; will be displayed.
+
+How to use a conversation custom attribute?
+
+You can add conversation custom attributes to a conversation from the conversation sidebar. Follow the steps described
+below.
+
+Step 1. On your dashboard, when you open a particular conversation, you’ll find a section that reads “Conversation
+Information”. Click on the + sign to expand it.
+
+Step 2. You’ll see an option that reads “Add Attributes” followed by a dropdown of all the Custom Attributes on your
+account. Use the search bar to narrow down on the name of the attribute you’re looking for. Or click on one to select
+it. If you need to create a new one instead, use the “Create new attribute” button from the same dropdown.
+
+Step 3. Based on the type of attribute you added (list, checkbox, text, etc.), populate it at your will. Here are a
+couple of examples:
+
+To edit/delete/copy an attribute, hover on it to see the options.
+
+How to use a contact custom attribute?
+
+There two ways to set custom attributes for contacts.
+
+Set attributes via SDK method
+
+To set a contact custom attribute, call setCustomAttributes method as follows.
+
+window.$chatwoot.setCustomAttributes({
+  key: value,
+  // Key is a unique identifier which is already defined while creating a custom attribute
+  // Value should be based on type (Currently support Number, Date, String and Number)
+  // Double-check that your keys always have a JSON-valid value
+  // You need to flatten nested JSON structure while using this function
+});
+
+Example:
+
+window.$chatwoot.setCustomAttributes({
+  key: value,
+  // Key is a unique identifier which is already defined while creating a custom attribute
+  // Value should be based on type (Currently support Number, Date, String and Number)
+  // Double-check that your keys always have a JSON-valid value
+  // You need to flatten nested JSON structure while using this function
+});
+
+You can view these attributes in the contact/conversation sidepanel.
+
+To delete a custom attribute, use deleteCustomAttribute as follows.
+
+window.$chatwoot.deleteCustomAttribute(&quot;attribute-key&quot;);
+
+Example:
+
+window.$chatwoot.deleteCustomAttribute(&quot;signUpDate&quot;);
+
+Note: Prior to version v1.22, all the attributes rendered as text. Please create new definition to display the value
+properly.
+
+Set attributes via contact side panel
+
+For adding Contact Attributes, follow the same procedure as described above for conversation custom attributes, but use
+the Contact Attributes section of your chat sidebar instead. This is what it would look like:
+
+Based on the type of attribute you added (list, checkbox, text, etc.), populate it at your will. Here is an example:
+</p>
+          </div>
+          <span class="text-sm text-slate-600 dark:text-slate-400 font-medium flex items-center">Last updated on Apr 10, 2024</span>
+        </div>
+      </a>
+    </div>
+    <div id="category-block" class="border border-solid border-slate-100 dark:border-slate-800 rounded-lg">
+      <a
+        class="p-4 text-slate-800 dark:text-slate-50 flex justify-between content-center hover:cursor-pointer"
+        href="/hc/user-guide/articles/1677503828-how-to-enable-csat-surveys"
+      >
+        <div class="flex flex-col gap-5">
+          <div class="flex flex-col gap-1">
+            <h3 id="category-name" class="text-lg text-slate-900 tracking-[0.28px] dark:text-slate-50 font-semibold ">How to enable CSAT surveys?</h3>
+            <p class="text-base font-normal text-slate-600 dark:text-slate-200 line-clamp-1 break-all">The CSAT(customer satisfaction) score generally represents how happy customers are with your product/service or a
+specific experience. It enables your customers to rate their satisfaction with your customer service on a numerical
+scale. Once you collect a significant number of scores, you can calculate your average score over specific periods of
+time.
+
+As a Chatwoot member, this entire workflow shall be extremely easy for you. You can simply enable CSAT surveys for your
+inboxes. When an agent resolves the conversation, Chatwoot sends a survey to your customers for rating and feedback.
+It&#39;s calculated by asking a question, such as &quot;Rate your conversation&quot; There&#39;s a corresponding survey emoji scale. After
+submitting the rating, the customer can give more optional feedback.
+
+You can later view your comprehensive CSAT report on your dashboard, which keeps updating in real-time.
+
+This is how a CSAT survey looks in a website inbox:
+
+This is how a CSAT survey looks in other inboxes:
+
+How to enable CSAT surveys?
+
+CSAT is disabled by default. You can enable CSAT surveys for any inbox to let Chatwoot collect feedback on your behalf.
+
+1.  Navigate to Settings → Inboxes.
+
+2.  Click on the gear icon next to the inbox you wish to configure.
+
+3.  Go to the CSAT tab.
+
+4.  Toggle the Enable CSAT option to Enabled.
+
+5.  Click the Update button to save your settings.
+
+Customization Options
+
+Chatwoot now offers enhanced customization for CSAT surveys:
+
+Display Type
+
+1.  Emoji Scale: Smiley faces.
+
+2.  Star Rating: A 5-star scale.
+
+Survey Message
+
+Customize the message that accompanies the survey. For example: &quot;Please rate your support experience.&quot; The message can
+be up to 200 characters.
+
+Survey Rules
+
+  - Send survey if the conversation contains specific labels ⇾ The survey will be sent if the conversation contains any
+    of the selected labels.
+
+  - Send survey if the conversation does not contain specific labels ⇾ The survey will be sent only if none of the
+    selected labels are present in the conversation.
+
+Also, see:
+
+  - How to interpret CSAT surveys?
+
+  - The 10 crucial customer service KPIs, and how to track them?
+</p>
+          </div>
+          <span class="text-sm text-slate-600 dark:text-slate-400 font-medium flex items-center">Last updated on May 21, 2025</span>
+        </div>
+      </a>
+    </div>
+    <div id="category-block" class="border border-solid border-slate-100 dark:border-slate-800 rounded-lg">
+      <a
+        class="p-4 text-slate-800 dark:text-slate-50 flex justify-between content-center hover:cursor-pointer"
+        href="/hc/user-guide/articles/1682679737-how-to-assign-a-priority"
+      >
+        <div class="flex flex-col gap-5">
+          <div class="flex flex-col gap-1">
+            <h3 id="category-name" class="text-lg text-slate-900 tracking-[0.28px] dark:text-slate-50 font-semibold ">How to assign a priority</h3>
+            <p class="text-base font-normal text-slate-600 dark:text-slate-200 line-clamp-1 break-all">Prioritizing conversations is essential for managing your workload effectively, ensuring that you address urgent issues
+promptly while still handling less critical matters efficiently. Chatwoot&#39;s priority feature allows you to assign a
+priority level to each conversation, making it easy to identify which conversations require immediate attention and
+which ones can wait.
+
+There are four options available to you:
+
+1.  Low
+
+2.  Medium
+
+3.  High
+
+4.  Urgent
+
+You can quickly assign a priority to each conversation based on its importance and urgency.
+
+Setting a priority
+
+You can assign a priority from the sidebar, just like you assign teams and labels, see the screenshot below for the
+steps.
+
+Once assigned you can see the priority in the conversation list, as well as an activity in your conversation area as
+shown below
+
+You can also set the priority from the context menu, just right click on the conversation and set the priority.
+
+You can also set the priority from the command palette. Open the command palette using CMD + K or Ctrl + K and type
+&quot;Assign priority&quot; and hit enter. You will find the list of options, select the one that is most relevant and hit enter
+again.
+
+Tips to make the most out of the feature
+
+1.  Use the &quot;Urgent&quot; priority judiciously. It should be assigned to the most pressing issues where it is supposed to be
+    handled over everything else.
+
+2.  Use automation rules to assign priority based on conditions. For example, you can automatically mark any
+    conversation as urgent if an email subject contains the word security
+
+FAQs
+
+Do you support custom priorities?
+
+Chatwoot does not allow for customized or overly specific priorities. We intentionally designed it this way to avoid the
+pitfalls of excessive complexity, which can make it more challenging to establish priorities effectively and ultimately
+lead to lesser or no extra value over the current system. The best workaround this is to use labels or custom
+attributes.
+
+Does conversation priority work with automation rules?
+
+Yes, it is possible to assign a priority via automation rules, a priority change condition also exists on the automation
+rules.
+
+Can I create a macro with priority?
+
+Yes, just create a new one or edit an existing macro, and add the step &quot;Change Priority&quot; and save it.
+</p>
+          </div>
+          <span class="text-sm text-slate-600 dark:text-slate-400 font-medium flex items-center">Last updated on Aug 15, 2023</span>
+        </div>
+      </a>
+    </div>
+    <div id="category-block" class="border border-solid border-slate-100 dark:border-slate-800 rounded-lg">
+      <a
+        class="p-4 text-slate-800 dark:text-slate-50 flex justify-between content-center hover:cursor-pointer"
+        href="/hc/user-guide/articles/1695209306-how-to-use-the-omnichannel-message-signature"
+      >
+        <div class="flex flex-col gap-5">
+          <div class="flex flex-col gap-1">
+            <h3 id="category-name" class="text-lg text-slate-900 tracking-[0.28px] dark:text-slate-50 font-semibold ">How to use omnichannel message signature?</h3>
+            <p class="text-base font-normal text-slate-600 dark:text-slate-200 line-clamp-1 break-all">A personal message signature serves as a comprehensive sign-off that you can include at the end or in the footer of your
+messages. In Chatwoot, you can use your message signature across all inboxes and not be limited to emails only.
+
+To create and use yours, follow the simple steps described below.
+
+Crafting your personalized message signature
+
+Every agent in Chatwoot can make their own message signature. Follow the following steps.
+
+Step 1. Click your profile icon from the bottom left of your dashboard, and go to &#39;Personal Settings&#39;.
+
+Step 2. Scroll down to the second section of the page called &#39;Personal message signature&#39;. Use the rich text editor here
+to craft your signature. Utilize the various formatting options, emoji, and image upload option to craft a valuable
+signature.
+
+Step 3. Click the &#39;Save message signature&#39; button to lock your settings.
+
+Using your message signature
+
+You can fully control the behavior of your message signature from Chatwoot dashboard. Your signature is enabled by
+default. When chatting with a customer, you have the following three options.
+
+Send the message
+
+You can type your message, and go about your regular workflow. The message signature will automatically keep getting
+appended to all of your messages.
+
+Edit signature before sending
+
+If you need to edit the signature––say, remove your phone number, or delete the signature altogether––you can do it
+using the message text editor. Once done, hit the &#39;Send&#39; button.
+
+Disable signature
+
+If you don&#39;t want to append the signature with your messages, simply disable it using the same signature button.
+
+Important: Inbox-wise signature capabilities
+
+Message signatures vary in appearance across different inboxes because of the distinct limitations imposed by various
+channel APIs. Specifically, in-line images will be visible exclusively in Email, website live chat, and API inboxes,
+where both text and images are supported. Conversely, all other inboxes will only accommodate the textual components of
+the signature.
+</p>
+          </div>
+          <span class="text-sm text-slate-600 dark:text-slate-400 font-medium flex items-center">Last updated on Apr 10, 2024</span>
+        </div>
+      </a>
+    </div>
+    <div id="category-block" class="border border-solid border-slate-100 dark:border-slate-800 rounded-lg">
+      <a
+        class="p-4 text-slate-800 dark:text-slate-50 flex justify-between content-center hover:cursor-pointer"
+        href="/hc/user-guide/articles/1732243644-preventing-agent-collision"
+      >
+        <div class="flex flex-col gap-5">
+          <div class="flex flex-col gap-1">
+            <h3 id="category-name" class="text-lg text-slate-900 tracking-[0.28px] dark:text-slate-50 font-semibold ">Preventing Agent Collision</h3>
+            <p class="text-base font-normal text-slate-600 dark:text-slate-200 line-clamp-1 break-all">This guide provides a detailed overview of how to prevent agent collision in Chatwoot.
+
+What is agent collision?
+
+Agent collision happens when more than one customer service agent tries to reply to the same ticket (conversation in
+Chatwoot) at the same time. This can confuse the customer because they might get multiple, sometimes conflicting,
+responses. It also wastes time and effort for the company, as two or more agents are working on the same task instead of
+helping other customers.
+
+To prevent this, companies need systems that show when a ticket is already being handled or assign tickets to specific
+agents. This ensures smoother communication with customers and better use of agents’ time.
+
+How do Chatwoot prevent Agent collision?
+
+At Chatwoot, we address agent collision with two straightforward solutions.
+
+Assignee for a conversation: Chatwoot makes it easy to assign conversations to yourself. This way, everyone knows who is
+handling the conversation, avoiding confusion and making sure only one agent is working on it at a time.
+
+Typing Indicators: Agents can see when someone else is typing in the same conversation. This helps them know when
+another agent is already responding, so they don’t waste time or send duplicate replies.
+</p>
+          </div>
+          <span class="text-sm text-slate-600 dark:text-slate-400 font-medium flex items-center">Last updated on Nov 22, 2024</span>
+        </div>
+      </a>
+    </div>
+    <div id="category-block" class="border border-solid border-slate-100 dark:border-slate-800 rounded-lg">
+      <a
+        class="p-4 text-slate-800 dark:text-slate-50 flex justify-between content-center hover:cursor-pointer"
+        href="/hc/user-guide/articles/1741923706-manage-team-access-control-with-flexible-role_based-permissions"
+      >
+        <div class="flex flex-col gap-5">
+          <div class="flex flex-col gap-1">
+            <h3 id="category-name" class="text-lg text-slate-900 tracking-[0.28px] dark:text-slate-50 font-semibold ">Manage team access control with flexible role-based permissions</h3>
+            <p class="text-base font-normal text-slate-600 dark:text-slate-200 line-clamp-1 break-all">Custom roles are reusable permission sets you can assign to teammates in your Chatwoot workspace. This makes it easy to
+update permissions for multiple team members at once.
+
+Create a new custom role
+
+To create a new role, go to Settings &gt; Custom Roles, and click Add custom role.
+
+Enter a name, description and required permissions for your role:
+
+Write a clear description that tells teammates exactly what permissions and abilities this role grants them in Chatwoot.
+
+Then save your new role.
+
+Assign roles to your teammates
+
+To assign a role to a teammate, go to Settings &gt; Agents and click Edit button next to the teammate whose role you want
+to change.
+
+To assign a role to your teammate, click the drop down under Roles and select the desired role.
+
+Note: Your teammate must be linked to an inbox before making these changes.
+
+Then save your changes.
+
+Edit or Delete Custom Roles
+
+To edit a role, go to Settings &gt; Custom Roles, and click Edit button next to the role you want to edit.
+
+Edit the role&#39;s name, description, and permissions.
+
+To delete a role, go to Settings &gt; Custom Roles, and click Delete button next to the role you want to delete.
+
+Confirm to delete the role.
+
+Permission Levels Overview
+
+Here are the available permission levels and their corresponding access scopes:
+
+Permission Level Breakdown:
+
+  - Manage All Conversations: Full access to all conversations in assigned inboxes
+
+  - Manage Unassigned &amp; Own Conversations: Access to personal assignments and unassigned conversations only
+
+  - Manage Participating Conversations: Access limited to personally assigned and participated conversations
+
+  - Manage Contacts: Full access to contact management features
+
+  - Manage Reports: Access to view reports
+
+  - Manage Knowledge Base: Full access to create, edit, and manage knowledge base content
+
+These permission levels can be combined to create custom roles that match your team&#39;s specific needs.
+</p>
+          </div>
+          <span class="text-sm text-slate-600 dark:text-slate-400 font-medium flex items-center">Last updated on Mar 14, 2025</span>
+        </div>
+      </a>
+    </div>
+    <div id="category-block" class="border border-solid border-slate-100 dark:border-slate-800 rounded-lg">
+      <a
+        class="p-4 text-slate-800 dark:text-slate-50 flex justify-between content-center hover:cursor-pointer"
+        href="/hc/user-guide/articles/1768303449-whats_app-csat-surveys-in-chatwoot"
+      >
+        <div class="flex flex-col gap-5">
+          <div class="flex flex-col gap-1">
+            <h3 id="category-name" class="text-lg text-slate-900 tracking-[0.28px] dark:text-slate-50 font-semibold ">WhatsApp CSAT Surveys using Templates</h3>
+            <p class="text-base font-normal text-slate-600 dark:text-slate-200 line-clamp-1 break-all">Customer Satisfaction (CSAT) surveys help you understand how happy customers are with the support they receive on
+WhatsApp. Chatwoot now supports CSAT surveys via WhatsApp message templates, so surveys can be sent reliably even after
+the 24-hour WhatsApp messaging window.
+
+When a conversation is resolved, Chatwoot can automatically send a short survey to the customer on WhatsApp asking them
+to rate their experience.
+
+The survey message contains:
+
+  - A short text message (for example: asking for feedback)
+
+  - A button that opens the CSAT rating page
+
+Customers tap the button and submit their rating in just a few seconds.
+
+Why does WhatsApp require a template?
+
+WhatsApp only allows free‑form messages within 24 hours of a customer’s last message.
+
+There is a high chance that CSAT surveys are usually sent after a conversation ends, they must be sent using a WhatsApp
+message template approved by WhatsApp.
+
+Chatwoot takes care of this automatically:
+
+  - A template is created for your CSAT message
+
+  - The template is sent to WhatsApp for approval
+
+  - Once approved, it is used to send CSAT surveys
+
+You don’t need to manually create or manage templates.
+
+You can use CSAT Template surveys if You are using a WhatsApp Cloud or Whastapp Twilio inbox in Chatwoot
+
+How to enable CSAT for a WhatsApp inbox
+
+Follow these steps to turn on CSAT surveys.
+
+Step 1: Open your WhatsApp inbox settings
+
+1.  Go to Settings → Inboxes
+
+2.  Select your WhatsApp inbox
+
+3.  Open the CSAT tab
+
+Step 2: Enable CSAT
+
+Turn on the Enable CSAT toggle.
+
+Once enabled, Chatwoot will prepare a WhatsApp template for your survey.
+
+Step 3: Customize the survey message
+
+Fill in the following fields:
+
+  - Message: The text customers will see before rating.
+
+  - Button text The label shown on the button.
+
+  - Language: Choose the language for your WhatsApp audience.
+
+A live preview is shown on the right so you can see how it will look on WhatsApp.
+
+Template approval status
+
+After saving, you may see one of these statuses:
+
+  - Pending approval
+    WhatsApp is reviewing your CSAT template. This can take some time.
+
+  - Approved
+    The template is approved and CSAT surveys will be sent automatically.
+
+  - Rejected
+    WhatsApp rejected the template. You can update the message and try again.
+
+Once approved, no further action is required.
+
+What happens when a conversation is resolved?
+
+When a conversation ends:
+
+1.  Chatwoot checks if the conversation matches your survey rules
+
+2.  If yes, the CSAT survey is sent using the approved WhatsApp template
+
+3.  The customer taps the button and submits their rating
+
+Surveys are sent only once per conversation.
+
+Updating your CSAT message later
+
+WhatsApp does not allow editing an approved template.
+
+So when you change any of the following:
+
+  - Survey message text
+
+  - Button text
+
+  - Language
+
+Chatwoot will show a confirmation message explaining that:
+
+  - The old template will be replaced
+
+  - A new template will be created and sent for approval
+
+After approval, the new template will be used automatically.
+
+Good practices for WhatsApp CSAT
+
+  - Keep the message short and friendly
+
+  - Use clear button text like “Rate now” or “Give feedback”
+
+  - Send surveys only for meaningful conversations using labels
+
+  - Avoid changing templates too frequently to reduce approval delays
+</p>
+          </div>
+          <span class="text-sm text-slate-600 dark:text-slate-400 font-medium flex items-center">Last updated on Jan 13, 2026</span>
+        </div>
+      </a>
+    </div>
+    <div id="category-block" class="border border-solid border-slate-100 dark:border-slate-800 rounded-lg">
+      <a
+        class="p-4 text-slate-800 dark:text-slate-50 flex justify-between content-center hover:cursor-pointer"
+        href="/hc/user-guide/articles/1768536939-review-notes-for-csat"
+      >
+        <div class="flex flex-col gap-5">
+          <div class="flex flex-col gap-1">
+            <h3 id="category-name" class="text-lg text-slate-900 tracking-[0.28px] dark:text-slate-50 font-semibold ">Review Notes for CSAT</h3>
+            <p class="text-base font-normal text-slate-600 dark:text-slate-200 line-clamp-1 break-all">Review Notes help teams add internal context to CSAT responses so scores are interpreted correctly. They are designed
+for managers and leads who review CSAT data regularly and need more than just a rating and a short customer comment.
+
+This guide explains when to use Review Notes, how to add them, and how they show up in reports and exports.
+
+When to use Review Notes
+
+Use Review Notes when the CSAT rating or feedback does not tell the full story.
+
+Common examples:
+
+  - A low score caused by delivery delays or external dependencies
+
+  - A customer frustration unrelated to the support interaction itself
+
+  - A neutral or average score despite a well-handled conversation
+
+  - Repeated feedback patterns across similar issues or customers
+
+Review Notes help separate support quality from situational factors, so teams do not draw the wrong conclusions from raw
+scores.
+
+Who can see Review Notes
+
+  - Review Notes are internal-only
+
+  - They are visible to admins and people with report_manage access permission.
+
+  - Customers never see these notes
+
+How to add a Review Note
+
+1.  Go to Reports → CSAT
+
+2.  Find the CSAT response you want to review
+
+3.  Click on the response to view the rating and customer comment
+
+4.  Add a Review Note below the CSAT feedback
+
+5.  Save the note
+
+You can update or refine Review Notes later as more context becomes available.
+
+What to include in a Review Note
+
+A good Review Note focuses on context and learning, not justification.
+
+Examples of useful notes:
+
+  - Why the score may be lower or higher than expected
+
+  - External factors that influenced the customer’s perception
+
+  - Observations about timelines, communication gaps, or expectations
+
+  - Signals that point to a broader product or process issue
+
+Avoid restating the customer’s comment. The goal is to capture internal insight that is not obvious from the feedback
+alone.
+
+Using Review Notes in analysis
+
+Review Notes are most effective when used consistently.
+
+They help teams:
+
+  - Identify recurring themes across multiple CSAT responses
+
+  - Distinguish agent performance from systemic issues
+
+  - Prepare more accurate retrospectives and leadership reviews
+
+  - Make better decisions based on patterns, not isolated scores
+
+Review Notes in exports
+
+When exporting CSAT reports, Review Notes are included as an additional column in the export. This allows offline
+analysis, sharing with leadership, and long-term tracking.
+
+Availability
+
+Review Notes are available on:
+
+  - Cloud: Business and Enterprise plans
+
+  - Self-hosted: Available in all self-hosted paid plans
+
+Review Notes are intentionally simple. They are meant to capture judgment and context where numbers fall short. As CSAT
+reporting evolves, Review Notes will continue to play a central role in making feedback actionable.
+</p>
+          </div>
+          <span class="text-sm text-slate-600 dark:text-slate-400 font-medium flex items-center">Last updated on Jan 16, 2026</span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+      </main>
+    </div>
+  <script defer src="https://static.cloudflareinsights.com/beacon.min.js/v67327c56f0bb4ef8b305cae61679db8f1769101564043" integrity="sha512-rdcWY47ByXd76cbCFzznIcEaCN71jqkWBBqlwhF1SY7KubdLKZiEGeP7AyieKZlGP9hbY/MhGrwXzJC/HulNyg==" data-cf-beacon='{"version":"2024.11.0","token":"7fea5c869aa34b1a9387150586287aae","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+  <style>
+  html.dark {
+    --dynamic-portal-bg: color-mix(in srgb, #1462A8 20%, black);
+    --dynamic-portal-bg-gradient: linear-gradient(to bottom, transparent, #151718);
+    --dynamic-hover-bg-color: color-mix(in srgb, #1462A8 5%, #1B1B1B);
+  }
+
+  html.light {
+    --dynamic-portal-bg: color-mix(in srgb, #1462A8 20%, white);
+    --dynamic-portal-bg-gradient: linear-gradient(to bottom, transparent, white);
+    --dynamic-hover-bg-color: color-mix(in srgb, #1462A8 5%, #F9F9F9);
+  }
+
+  /* Portal background */
+  #portal-bg {
+    background: var(--dynamic-portal-bg);
+  }
+  /* Portal background gradient */
+  #portal-bg-gradient {
+    background-image: var(--dynamic-portal-bg-gradient);
+  }
+  /* Category block item hover color */
+  #category-item:hover {
+    background-color: var(--dynamic-hover-bg-color);
+  }
+
+  /* Header section */
+  #header-action-button:hover,
+  #toggle-appearance:hover,
+  #toggle-theme-button:hover {
+    color: var(--dynamic-hover-color);
+    stroke: var(--dynamic-hover-color);
+  }
+  #category-block:hover {
+    border-color: var(--dynamic-hover-color);
+  }
+  #category-block:hover #category-name  {
+    color: var(--dynamic-hover-color);
+  }
+  </style>
+
+  <script>
+    window.portalConfig = {
+      portalSlug: 'user-guide',
+      portalColor: '#1462A8',
+      theme: '',
+      customDomain: 'www.chatwoot.com',
+      hostURL: 'https://app.chatwoot.com',
+      localeCode: 'en',
+      searchTranslations: {
+        searchPlaceholder: 'Search for article by title or body...',
+        emptyPlaceholder: 'No results found.',
+        loadingPlaceholder: 'Searching...',
+        resultsTitle: 'Search results',
+      },
+      isPlainLayoutEnabled: 'false',
+      tocHeader: 'On this page'
+    };
+  </script>
+  
+    <script>
+      (function(d,t) {
+        var BASE_URL="https://app.chatwoot.com";
+        var g=d.createElement(t),s=d.getElementsByTagName(t)[0];
+        g.src=BASE_URL+"/packs/js/sdk.js";
+        g.async = true;
+        s.parentNode.insertBefore(g,s);
+        g.onload=function(){
+          window.chatwootSDK.run({
+            websiteToken: '4cWzuf9i9jxN9tbnv8K9STKU',
+            baseUrl: BASE_URL
+          })
+        }
+      })(document,"script");
+    </script>
+    
+</html>

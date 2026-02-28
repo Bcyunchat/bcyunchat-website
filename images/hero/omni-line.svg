@@ -1,0 +1,22 @@
+<svg width="2065" height="1295" viewBox="0 0 2065 1295" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M12.7871 1294.89L13.5742 992.722C13.6604 959.65 38.9659 932.888 70.152 932.888H732.271M2029.32 30.3877H1066.08C1014 30.3877 971.785 75.1592 971.785 130.388V860.888C971.785 898.443 943.076 928.888 907.663 928.888H814.309" stroke="#DAECFF" stroke-width="24"/>
+<path d="M31.6465 1289.89V1008.39C31.6465 975.25 56.9773 948.387 88.2245 948.387H731.8M2030.27 48.3132H1071.8C1028.06 48.3132 992.596 85.9213 992.596 132.313V865.439C992.596 912.199 956.588 949.958 912.497 949.433L824.682 948.387" stroke="#B5D5FF" stroke-width="24"/>
+<path d="M49.5625 1292.39V1022.42C49.5625 989.076 75.1998 962.128 106.642 962.424L741.7 968.387M2031.21 66.76L1078.98 66.7598C1043.57 66.7598 1014.86 97.2045 1014.86 134.76V868.387C1014.86 923.616 972.643 968.387 920.564 968.387H811.952" stroke="#FFE0A1" stroke-width="24"/>
+<g filter="url(#filter0_d_1583_19433)">
+<rect x="1973" y="8" width="80" height="80" rx="40" fill="#FCFCFD" shape-rendering="crispEdges"/>
+<rect x="1969" y="4" width="88" height="88" rx="44" stroke="#FFE0A1" stroke-width="8" shape-rendering="crispEdges"/>
+<path d="M2026.33 38L2008 56.3333L1999.67 48" stroke="#FFBA1A" stroke-width="3.33333" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<defs>
+<filter id="filter0_d_1583_19433" x="1961" y="0" width="104" height="104" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="4"/>
+<feGaussianBlur stdDeviation="2"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.482438 0 0 0 0 0.482438 0 0 0 0 0.482438 0 0 0 0.25 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_1583_19433"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_1583_19433" result="shape"/>
+</filter>
+</defs>
+</svg>
